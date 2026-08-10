@@ -24,3 +24,6 @@ Thumbs.db
 
 # Selenium/Playwright caches (if created)
 cache/
+
+logs/
+*.log
