@@ -1,0 +1,26 @@
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+
+# Selenium/Playwright caches (if created)
+cache/

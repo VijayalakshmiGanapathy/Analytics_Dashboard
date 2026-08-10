@@ -1,0 +1,2185 @@
+{
+  "generated_at": "2026-07-25T16:51:54.265308",
+  "seed": 0,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_2fh91x5c",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 0,
+  "rules_available": 467,
+  "rules_injectable": 11,
+  "rules_skipped": 0,
+  "rules_injected": 11,
+  "total_mutations": 89,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD0066-DM-001",
+      "rule_id": "SD0066",
+      "rule_message": "Invalid ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0024",
+      "row_index": 23,
+      "csv_line": 25,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "ZZZSD0066"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 23
+    },
+    {
+      "error_id": "INJ-SD0066-DM-002",
+      "rule_id": "SD0066",
+      "rule_message": "Invalid ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0056",
+      "row_index": 55,
+      "csv_line": 57,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "ZZZSD0066"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 55
+    },
+    {
+      "error_id": "INJ-SD0066-DM-003",
+      "rule_id": "SD0066",
+      "rule_message": "Invalid ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0048",
+      "row_index": 47,
+      "csv_line": 49,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "ZZZSD0066"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 47
+    },
+    {
+      "error_id": "INJ-SD0066-DM-004",
+      "rule_id": "SD0066",
+      "rule_message": "Invalid ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0031",
+      "row_index": 30,
+      "csv_line": 32,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "ZZZSD0066"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 30
+    },
+    {
+      "error_id": "INJ-SD0066-DM-005",
+      "rule_id": "SD0066",
+      "rule_message": "Invalid ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0003",
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "ZZZSD0066"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD0066-DM-006",
+      "rule_id": "SD0066",
+      "rule_message": "Invalid ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0078",
+      "row_index": 77,
+      "csv_line": 79,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "ZZZSD0066"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD0071-DM-001",
+      "rule_id": "SD0071",
+      "rule_message": "Invalid ARM/ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0069",
+      "row_index": 68,
+      "csv_line": 70,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "ZZZSD0071"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD,ARM (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 68
+    },
+    {
+      "error_id": "INJ-SD0071-DM-002",
+      "rule_id": "SD0071",
+      "rule_message": "Invalid ARM/ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0047",
+      "row_index": 46,
+      "csv_line": 48,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "ZZZSD0071"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD,ARM (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 46
+    },
+    {
+      "error_id": "INJ-SD0071-DM-003",
+      "rule_id": "SD0071",
+      "rule_message": "Invalid ARM/ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0084",
+      "row_index": 83,
+      "csv_line": 85,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "ZZZSD0071"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD,ARM (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 83
+    },
+    {
+      "error_id": "INJ-SD0071-DM-004",
+      "rule_id": "SD0071",
+      "rule_message": "Invalid ARM/ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0061",
+      "row_index": 60,
+      "csv_line": 62,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "ZZZSD0071"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD,ARM (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 60
+    },
+    {
+      "error_id": "INJ-SD0071-DM-005",
+      "rule_id": "SD0071",
+      "rule_message": "Invalid ARM/ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0055",
+      "row_index": 54,
+      "csv_line": 56,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "ZZZSD0071"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD,ARM (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 54
+    },
+    {
+      "error_id": "INJ-SD0071-DM-006",
+      "rule_id": "SD0071",
+      "rule_message": "Invalid ARM/ARMCD",
+      "category": "DM02",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0093",
+      "row_index": 92,
+      "csv_line": 94,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "ZZZSD0071"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TA.ARMCD,ARM (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 92
+    },
+    {
+      "error_id": "INJ-SD1121-DM-001",
+      "rule_id": "SD1121",
+      "rule_message": "Neither AGE nor AGETXT values are populated",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0001",
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "23",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD1121-DM-002",
+      "rule_id": "SD1121",
+      "rule_message": "Neither AGE nor AGETXT values are populated",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0039",
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "25",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "failed_self_validation",
+      "failure_reason": "guard no longer holds: ARMCD not in (SCRNFAIL,NOTASSGN,)",
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD1121-DM-003",
+      "rule_id": "SD1121",
+      "rule_message": "Neither AGE nor AGETXT values are populated",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0059",
+      "row_index": 58,
+      "csv_line": 60,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "23",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 58
+    },
+    {
+      "error_id": "INJ-SD1121-DM-004",
+      "rule_id": "SD1121",
+      "rule_message": "Neither AGE nor AGETXT values are populated",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0003",
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "27",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD1121-DM-005",
+      "rule_id": "SD1121",
+      "rule_message": "Neither AGE nor AGETXT values are populated",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0084",
+      "row_index": 83,
+      "csv_line": 85,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "26",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 83
+    },
+    {
+      "error_id": "INJ-SD1121-DM-006",
+      "rule_id": "SD1121",
+      "rule_message": "Neither AGE nor AGETXT values are populated",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0051",
+      "row_index": 50,
+      "csv_line": 52,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "22",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 50
+    },
+    {
+      "error_id": "INJ-SD1133-DM-001",
+      "rule_id": "SD1133",
+      "rule_message": "Inconsistent value for ACTARM",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0002",
+      "row_index": 100,
+      "csv_line": 102,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ACTARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD1133-DM-002",
+      "rule_id": "SD1133",
+      "rule_message": "Inconsistent value for ACTARM",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0028",
+      "row_index": 101,
+      "csv_line": 103,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ACTARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 27
+    },
+    {
+      "error_id": "INJ-SD1133-DM-003",
+      "rule_id": "SD1133",
+      "rule_message": "Inconsistent value for ACTARM",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 102,
+      "csv_line": 104,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ACTARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1133-DM-004",
+      "rule_id": "SD1133",
+      "rule_message": "Inconsistent value for ACTARM",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0078",
+      "row_index": 103,
+      "csv_line": 105,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ACTARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD1133-DM-005",
+      "rule_id": "SD1133",
+      "rule_message": "Inconsistent value for ACTARM",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0047",
+      "row_index": 104,
+      "csv_line": 106,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ACTARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 46
+    },
+    {
+      "error_id": "INJ-SD1133-DM-006",
+      "rule_id": "SD1133",
+      "rule_message": "Inconsistent value for ACTARM",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0050",
+      "row_index": 105,
+      "csv_line": 107,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ACTARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 49
+    },
+    {
+      "error_id": "INJ-SD1134-DM-001",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0066",
+      "row_index": 106,
+      "csv_line": 108,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 65
+    },
+    {
+      "error_id": "INJ-SD1134-DM-002",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0001",
+      "row_index": 107,
+      "csv_line": 109,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE3",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD1134-DM-003",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0065",
+      "row_index": 108,
+      "csv_line": 110,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE3",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 64
+    },
+    {
+      "error_id": "INJ-SD1134-DM-004",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 109,
+      "csv_line": 111,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE3",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1134-DM-005",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0025",
+      "row_index": 110,
+      "csv_line": 112,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE1",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1134-DM-006",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0084",
+      "row_index": 111,
+      "csv_line": 113,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE1",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 83
+    },
+    {
+      "error_id": "INJ-SD1134-DM-007",
+      "rule_id": "SD1134",
+      "rule_message": "Inconsistent value for ACTARMCD",
+      "category": "DM01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0051",
+      "row_index": 112,
+      "csv_line": 114,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE1",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ACTARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 50
+    },
+    {
+      "error_id": "INJ-SD0070-DM-003",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0071",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "187 rows",
+          "injected": "184 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD0070-DM-004",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0074",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "184 rows",
+          "injected": "181 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD0070-DM-005",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0015",
+      "row_index": 29,
+      "csv_line": 31,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "181 rows",
+          "injected": "178 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 29
+    },
+    {
+      "error_id": "INJ-SD0070-DM-006",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0043",
+      "row_index": 79,
+      "csv_line": 81,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "178 rows",
+          "injected": "175 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 79
+    },
+    {
+      "error_id": "INJ-SD0070-DM-008",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0069",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "175 rows",
+          "injected": "173 rows (2 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD0070-DM-010",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0077",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "173 rows",
+          "injected": "170 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD0070-DM-011",
+      "rule_id": "SD0070",
+      "rule_message": "No Exposure record found for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0065",
+      "row_index": 122,
+      "csv_line": 124,
+      "seq_value": "1",
+      "variables_modified": {
+        "EX": {
+          "original": "170 rows",
+          "injected": "167 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD0079-DM-003",
+      "rule_id": "SD0079",
+      "rule_message": "EX record is present, when subject is not assigned to an arm",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0039",
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "NOTASSGN"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs EX.USUBJID (set_source_expect_target); EX.USUBJID='COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0039' (expected 'Y')",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD0079-DM-004",
+      "rule_id": "SD0079",
+      "rule_message": "EX record is present, when subject is not assigned to an arm",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0037",
+      "row_index": 36,
+      "csv_line": 38,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "NOTASSGN"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs EX.USUBJID (set_source_expect_target); EX.USUBJID='COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0037' (expected 'Y')",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 36
+    },
+    {
+      "error_id": "INJ-SD0084-DM-001",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0043",
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "21",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD0084-DM-002",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0028",
+      "row_index": 27,
+      "csv_line": 29,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "27",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 27
+    },
+    {
+      "error_id": "INJ-SD0084-DM-003",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0010",
+      "row_index": 9,
+      "csv_line": 11,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "19",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 9
+    },
+    {
+      "error_id": "INJ-SD0084-DM-004",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0095",
+      "row_index": 94,
+      "csv_line": 96,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "21",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 94
+    },
+    {
+      "error_id": "INJ-SD0084-DM-005",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0041",
+      "row_index": 40,
+      "csv_line": 42,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "25",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD0084-DM-006",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0068",
+      "row_index": 67,
+      "csv_line": 69,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "25",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 67
+    },
+    {
+      "error_id": "INJ-SD0084-DM-007",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0078",
+      "row_index": 77,
+      "csv_line": 79,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "24",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD0084-DM-008",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0035",
+      "row_index": 34,
+      "csv_line": 36,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "26",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 34
+    },
+    {
+      "error_id": "INJ-SD0084-DM-009",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0094",
+      "row_index": 93,
+      "csv_line": 95,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "23",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 93
+    },
+    {
+      "error_id": "INJ-SD0084-DM-010",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0006",
+      "row_index": 5,
+      "csv_line": 7,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "26",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5
+    },
+    {
+      "error_id": "INJ-SD0084-DM-011",
+      "rule_id": "SD0084",
+      "rule_message": "Negative or zero value for AGE",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0025",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": null,
+      "variables_modified": {
+        "AGE": {
+          "original": "26",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1033-DM-001",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 113,
+      "csv_line": 115,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1033-DM-002",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0015",
+      "row_index": 114,
+      "csv_line": 116,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD1033-DM-003",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0025",
+      "row_index": 115,
+      "csv_line": 117,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1033-DM-004",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0091",
+      "row_index": 116,
+      "csv_line": 118,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 90
+    },
+    {
+      "error_id": "INJ-SD1033-DM-005",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0095",
+      "row_index": 117,
+      "csv_line": 119,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 94
+    },
+    {
+      "error_id": "INJ-SD1033-DM-006",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0049",
+      "row_index": 118,
+      "csv_line": 120,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 48
+    },
+    {
+      "error_id": "INJ-SD1033-TA-007",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TA",
+      "usubjid": null,
+      "row_index": 9,
+      "csv_line": 11,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD1033-TV-008",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 27,
+      "csv_line": 29,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1033-TV-009",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 28,
+      "csv_line": 30,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 25
+    },
+    {
+      "error_id": "INJ-SD1033-TV-010",
+      "rule_id": "SD1033",
+      "rule_message": "Inconsistent value for ARM",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 29,
+      "csv_line": 31,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": "INCONSISTENT ARM"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARM changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-SD1034-DM-001",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0022",
+      "row_index": 119,
+      "csv_line": 121,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 21
+    },
+    {
+      "error_id": "INJ-SD1034-DM-002",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0081",
+      "row_index": 120,
+      "csv_line": 122,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 80
+    },
+    {
+      "error_id": "INJ-SD1034-DM-003",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0047",
+      "row_index": 121,
+      "csv_line": 123,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1034-DM-004",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0084",
+      "row_index": 122,
+      "csv_line": 124,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1034-DM-005",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0004",
+      "row_index": 123,
+      "csv_line": 125,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3
+    },
+    {
+      "error_id": "INJ-SD1034-DM-006",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0045",
+      "row_index": 124,
+      "csv_line": 126,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 44
+    },
+    {
+      "error_id": "INJ-SD1034-DM-007",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0091",
+      "row_index": 125,
+      "csv_line": 127,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 90
+    },
+    {
+      "error_id": "INJ-SD1034-DM-008",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0079",
+      "row_index": 126,
+      "csv_line": 128,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 78
+    },
+    {
+      "error_id": "INJ-SD1034-TA-009",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TA",
+      "usubjid": null,
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1034-TV-010",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 30,
+      "csv_line": 32,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5
+    },
+    {
+      "error_id": "INJ-SD1034-TV-011",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 31,
+      "csv_line": 33,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD1034-TV-012",
+      "rule_id": "SD1034",
+      "rule_message": "Inconsistent value for ARMCD",
+      "category": "DM02",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ARMCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 26
+    },
+    {
+      "error_id": "INJ-SD1004-DM-001",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0072",
+      "row_index": 71,
+      "csv_line": 73,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 71
+    },
+    {
+      "error_id": "INJ-SD1004-DM-002",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0094",
+      "row_index": 93,
+      "csv_line": 95,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 93
+    },
+    {
+      "error_id": "INJ-SD1004-DM-003",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0057",
+      "row_index": 56,
+      "csv_line": 58,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 56
+    },
+    {
+      "error_id": "INJ-SD1004-DM-004",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0054",
+      "row_index": 53,
+      "csv_line": 55,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 53
+    },
+    {
+      "error_id": "INJ-SD1004-DM-005",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0051",
+      "row_index": 50,
+      "csv_line": 52,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 50
+    },
+    {
+      "error_id": "INJ-SD1004-DM-006",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0049",
+      "row_index": 118,
+      "csv_line": 120,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE2",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1004-DM-007",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 113,
+      "csv_line": 115,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1004-DM-008",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0063",
+      "row_index": 62,
+      "csv_line": 64,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 62
+    },
+    {
+      "error_id": "INJ-SD1004-DM-009",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0095",
+      "row_index": 117,
+      "csv_line": 119,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1004-DM-010",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0065",
+      "row_index": 108,
+      "csv_line": 110,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1004-DM-011",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 102,
+      "csv_line": 104,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1004-DM-012",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0041",
+      "row_index": 40,
+      "csv_line": 42,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD1004-DM-013",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0002",
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD1004-TA-014",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "TA",
+      "usubjid": null,
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD1004-TV-015",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE1",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1004-TV-016",
+      "rule_id": "SD1004",
+      "rule_message": "Invalid value for ARMCD",
+      "category": "DM02",
+      "primitive": "set_invalid_value",
+      "domain": "TV",
+      "usubjid": null,
+      "row_index": 23,
+      "csv_line": 25,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "DOSE3",
+          "injected": "TOOLONGARMCODEVALUE12345"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 23
+    }
+  ],
+  "summary_by_rule": {
+    "SD0066": 6,
+    "SD0071": 6,
+    "SD1121": 6,
+    "SD1133": 6,
+    "SD1134": 7,
+    "SD0070": 7,
+    "SD0079": 2,
+    "SD0084": 11,
+    "SD1033": 10,
+    "SD1034": 12,
+    "SD1004": 16
+  },
+  "summary_by_category": {
+    "DM02": 57,
+    "DM01": 30,
+    "INT1": 2
+  },
+  "summary_by_domain": {
+    "DM": 78,
+    "TA": 3,
+    "TV": 8
+  },
+  "summary_status": {
+    "injected": 88,
+    "overwritten": 0,
+    "failed_self_validation": 1
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors.",
+    "0 mutations overwritten by later rules; 1 failed self-validation. See per-record status."
+  ]
+}

@@ -1,0 +1,169 @@
+"""
+batch_manager.py
+
+Reads batch information from the working rules workbook and
+prepares folder structure for TrialGen automation.
+"""
+
+from pathlib import Path
+
+import pandas as pd
+
+from config import (
+    DATA_FOLDER,
+    BATCH_WORKBOOK,
+    BATCH_SHEET_NAME,
+    RUN_MODE,
+    SINGLE_BATCH,
+    ORIGINAL_DATA_FOLDER,
+)
+
+
+class BatchManager:
+
+    def __init__(
+        self,
+        run_mode=None,
+        batch=None,
+    ):
+
+        self.df = pd.read_excel(
+            BATCH_WORKBOOK,
+            sheet_name=BATCH_SHEET_NAME,
+        )
+
+        self.df.columns = (
+            self.df.columns
+            .str.strip()
+        )
+
+        self.run_mode = (
+            run_mode
+            or RUN_MODE
+        )
+
+        self.single_batch = (
+            batch
+            or SINGLE_BATCH
+        )
+
+    # ==========================================================
+    # Get Batch List
+    # ==========================================================
+
+    def get_batches(self):
+
+        batches = (
+            self.df["Batch"]
+            .dropna()
+            .astype(str)
+            .str.strip()
+            .unique()
+            .tolist()
+        )
+
+        if self.run_mode.lower() == "single":
+
+            if self.single_batch not in batches:
+
+                raise ValueError(
+                    f"Batch '{self.single_batch}' not found."
+                )
+
+            return [self.single_batch]
+
+        return sorted(batches)
+
+    # ==========================================================
+    # Batch Configuration
+    # ==========================================================
+
+    def get_batch_info(
+        self,
+        batch_name,
+    ):
+
+        batch_df = self.df[
+            self.df["Batch"]
+            .astype(str)
+            .str.strip()
+            == batch_name
+        ]
+
+        if batch_df.empty:
+
+            raise ValueError(
+                f"Batch '{batch_name}' not found."
+            )
+
+        host_generator_key = (
+            batch_df[
+                "Host Generator Key"
+            ]
+            .iloc[0]
+        )
+
+        rule_ids = (
+            batch_df["Rule ID"]
+            .dropna()
+            .astype(str)
+            .str.strip()
+            .str.upper()
+            .unique()
+            .tolist()
+        )
+
+        batch_folder = (
+            DATA_FOLDER /
+            batch_name
+        )
+
+        original_data = (
+            batch_folder /
+            ORIGINAL_DATA_FOLDER
+        )
+
+        log_folder = (
+            batch_folder /
+            "logs"
+        )
+
+        batch_folder.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+
+        original_data.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+
+        log_folder.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+
+        zip_file = (
+            batch_folder /
+            f"trialgen_{batch_name}.zip"
+        )
+
+        return {
+
+            "batch_name": batch_name,
+
+            "batch_folder": batch_folder,
+
+            "original_data": original_data,
+
+            "log_folder": log_folder,
+
+            "zip_file": zip_file,
+
+            "host_generator_key": host_generator_key,
+
+            "rule_ids": rule_ids,
+
+            "rule_count": len(rule_ids),
+
+        }

@@ -1,0 +1,5242 @@
+{
+  "study_id": "P261-402-USL261",
+  "generated_at": "2026-07-25T11:32:20.872775+00:00",
+  "summary": {
+    "total_enrolled": 95,
+    "subjects_with_deviations": 71,
+    "total_deviations": 193,
+    "deviation_rate_pct": 74.7,
+    "overall_visit_compliance_pct": 48.4,
+    "overall_dose_compliance_pct": 90.0
+  },
+  "protocol_deviations": {
+    "by_category": {
+      "MINOR": 193
+    },
+    "by_decod": {
+      "VISIT OCCURRED OUTSIDE VISIT WINDOW": 104,
+      "MISSED ASSESSMENT": 17,
+      "MISSED DOSE": 72
+    },
+    "by_arm": {
+      "USL261 5 mg intranasal PRN per seizure cluster": 193
+    },
+    "by_visit": {},
+    "deviations_leading_to_discontinuation": 0,
+    "subject_level": [
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0007",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 7 occurred 14 days early (Day 716 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-04-03",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0019",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0022",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Vital signs assessment not performed at VISIT 3",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2024-10-07",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 4 occurred 0 days late (Day 270 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-12-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 5 occurred 12 days late (Day 377 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-04-08",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Vital signs assessment not performed at VISIT 6",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-09-18",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0025",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-07-21",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-07-21",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0039",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 10 days late (Day 280 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-01-10",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 14 days early (Day 526 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-13",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0049",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 2 days late (Day 182 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-21",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 3 days late (Day 368 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-02-23",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 6 occurred 5 days early (Day 535 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-09",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0059",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 5 days early (Day 265 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-11-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Vital signs assessment not performed at VISIT 4",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2024-11-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 5 occurred 1 days early (Day 364 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-05",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 7 occurred 8 days early (Day 722 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-02-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Missed MIDAZOLAM dose on 2026-05-10",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2026-05-10",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "6",
+            "term": "Visit VISIT 8 occurred 22 days early (Day 1073 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-02-12",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 6
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0082",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-04-22",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-04-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-28",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0083",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-05-26",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-05-26",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0090",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-09-14",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-09-14",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-11-01",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-11-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Vital signs assessment not performed at VISIT 4",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-01-26",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0015",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-06-02",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-06-02",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0020",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-05-29",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-05-29",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-06-13",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-06-13",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0050",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2025-01-11",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-01-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 5 days early (Day 535 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-15",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2025-11-24",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-11-24",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 7 occurred 7 days late (Day 737 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-03-05",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Missed MIDAZOLAM dose on 2026-10-08",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2026-10-08",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 5
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0051",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 6 days early (Day 174 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-23",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-09-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-09-28",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0087",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 0 days late (Day 180 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-10",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-12-08",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-12-08",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0096",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Vital signs assessment not performed at VISIT 4",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-01-04",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 8 days early (Day 357 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-04-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2025-07-29",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-07-29",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0006",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 7 occurred 13 days early (Day 717 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-04-02",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 9 occurred 12 days early (Day 1418 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-03-03",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0018",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0045",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0057",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 4 days late (Day 184 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-08",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0071",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0097",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0030",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0052",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2025-01-01",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-01-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 7 days early (Day 533 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-05",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Vital signs assessment not performed at VISIT 6",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-08-05",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0056",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 3 days late (Day 183 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 4 occurred 8 days late (Day 278 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-11-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 5 occurred 9 days late (Day 374 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 6 occurred 12 days late (Day 552 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Visit VISIT 7 occurred 11 days early (Day 719 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-02-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "6",
+            "term": "Missed MIDAZOLAM dose on 2027-01-09",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2027-01-09",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 6
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0069",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-03-23",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-23",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-03-23",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-23",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2024-03-24",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-24",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0070",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2025-02-07",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-02-07",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 3 days early (Day 362 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-04-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 6 occurred 13 days early (Day 527 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-13",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0073",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 1 days early (Day 269 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-12-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-12-22",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-12-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Vital signs assessment not performed at VISIT 5",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-03-04",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Vital signs assessment not performed at VISIT 8",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2027-03-20",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0011",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-04-23",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-23",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0024",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 9 days late (Day 189 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 6 days late (Day 371 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-04-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 7 occurred 8 days early (Day 722 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-04-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Missed MIDAZOLAM dose on 2027-05-06",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2027-05-06",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Missed MIDAZOLAM dose on 2027-10-12",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2027-10-12",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "6",
+            "term": "Visit VISIT 9 occurred 10 days early (Day 1420 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-03-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "7",
+            "term": "Visit FINAL VISIT occurred 1 days early (Day 1459 vs planned Day 1460)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-04-17",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 7
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0066",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-07-14",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-07-14",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0079",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0005",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 8 days early (Day 172 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-09-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-11-15",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-11-15",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 4 occurred 2 days late (Day 272 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-01-03",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Missed MIDAZOLAM dose on 2025-01-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-01-28",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0017",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 14 days early (Day 166 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-08",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-08-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-08-28",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0021",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0027",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 14 days early (Day 256 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 11 days late (Day 376 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-02-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 6 occurred 4 days early (Day 536 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 7 occurred 8 days late (Day 738 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-02-19",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0034",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0041",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 1 days late (Day 181 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-16",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0054",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 3 days early (Day 177 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-09-28",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Vital signs assessment not performed at VISIT 6",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-09-19",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Vital signs assessment not performed at VISIT 7",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2026-04-11",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0081",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0098",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 3 days late (Day 183 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-17",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 7 occurred 13 days late (Day 743 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-04-30",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0012",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-04-25",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-04-26",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-26",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0053",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 6 occurred 1 days early (Day 539 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-03",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 7 occurred 12 days early (Day 718 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-03-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2026-05-05",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2026-05-05",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0060",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0075",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-07-22",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-07-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 4 occurred 13 days early (Day 257 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-12",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0091",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0026",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 14 days early (Day 166 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-21",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 12 days late (Day 552 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2026-10-18",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2026-10-18",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0036",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0058",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0067",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Vital signs assessment not performed at VISIT 4",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2024-11-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 3 days late (Day 368 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-02-21",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 6 occurred 6 days early (Day 534 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-06",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 8 occurred 24 days early (Day 1071 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-01-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Visit VISIT 9 occurred 11 days early (Day 1419 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-01-08",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 5
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0077",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0008",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 6 days late (Day 186 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-03",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2025-07-21",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-07-21",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 6 occurred 9 days late (Day 549 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-10-01",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 7 occurred 7 days early (Day 723 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-03-24",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0038",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2025-06-03",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-06-03",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0055",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 5 days early (Day 175 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-08-04",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 4 occurred 2 days late (Day 272 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-11-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 5 occurred 1 days early (Day 364 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-02-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Missed MIDAZOLAM dose on 2025-06-02",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-06-02",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Visit VISIT 8 occurred 3 days early (Day 1092 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-02-07",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "6",
+            "term": "Visit VISIT 9 occurred 27 days early (Day 1403 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-12-15",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 6
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0068",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-07-12",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-07-12",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-11-08",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-11-08",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0080",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 5 days early (Day 175 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-22",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2025-08-10",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-08-10",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0085",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-09-08",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-09-08",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 3 occurred 3 days early (Day 177 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-09-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 4 occurred 10 days early (Day 260 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-12-18",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 5 occurred 9 days early (Day 356 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-24",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0092",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 5 occurred 3 days early (Day 362 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-29",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0028",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-03-18",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-18",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0062",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-08-02",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-08-02",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 3 days early (Day 362 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-04-08",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2025-05-08",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-05-08",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0063",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-04-13",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-13",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-07-15",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-07-15",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 3 occurred 1 days early (Day 179 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-09-07",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0023",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 11 days early (Day 169 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-08",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 4 occurred 8 days early (Day 262 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-01-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Vital signs assessment not performed at VISIT 4",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-01-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 7 occurred 2 days late (Day 732 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-04-24",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Visit VISIT 8 occurred 1 days early (Day 1094 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-04-21",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 5
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0033",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 6 occurred 6 days early (Day 534 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-04",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2027-09-11",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2027-09-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 9 occurred 14 days early (Day 1416 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-02-03",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0037",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0043",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 14 days early (Day 256 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-12-29",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 10 days early (Day 355 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-04-07",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Vital signs assessment not performed at VISIT 5",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2025-04-07",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 6 occurred 8 days late (Day 548 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-10-17",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Visit VISIT 7 occurred 2 days early (Day 728 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-04-15",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "6",
+            "term": "Vital signs assessment not performed at VISIT 8",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2027-03-23",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "7",
+            "term": "Missed MIDAZOLAM dose on 2027-10-10",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2027-10-10",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "8",
+            "term": "Visit VISIT 9 occurred 15 days late (Day 1445 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-04-01",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 8
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0078",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0084",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0089",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2025-05-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-05-28",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0013",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0031",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-05-01",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-05-01",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0086",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0002",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 10 days early (Day 170 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-10-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 2 days late (Day 542 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-10-18",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 8 occurred 25 days early (Day 1070 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-03-30",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0042",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 13 days early (Day 167 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-07-29",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2025-06-04",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-06-04",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0044",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0047",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-05-03",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-05-03",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0076",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0100",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 5 occurred 13 days late (Day 378 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-30",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 7 occurred 8 days early (Day 722 vs planned Day 730)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2026-03-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 8 occurred 12 days early (Day 1083 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-03-05",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0001",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-03-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-28",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-03-29",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-29",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0010",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-06-04",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-06-04",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 3 occurred 13 days early (Day 167 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-09-26",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0016",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-04-28",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-28",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-05-03",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-05-03",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0035",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-03-29",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-29",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-07-01",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-07-01",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0046",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0061",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-08-21",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-08-21",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Vital signs assessment not performed at VISIT 3",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2024-09-13",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 6 occurred 4 days late (Day 544 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-09",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0064",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-03-26",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-03-29",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-29",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2024-03-31",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-31",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0088",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 3 occurred 1 days late (Day 181 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-09-20",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0094",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 6 occurred 5 days early (Day 535 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-08-09",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 8 occurred 19 days late (Day 1114 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-03-11",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 9 occurred 10 days late (Day 1440 vs planned Day 1430)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2028-01-31",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 3
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0003",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 5 days early (Day 265 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-11-29",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 7 days late (Day 547 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-09-07",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Missed MIDAZOLAM dose on 2026-10-19",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2026-10-19",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Visit VISIT 8 occurred 15 days early (Day 1080 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-02-22",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0004",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [],
+        "total_deviations": 0
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0032",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 14 days early (Day 256 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-11-13",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 5 occurred 1 days early (Day 364 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-01",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0048",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-03-10",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-03-10",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2024-04-18",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-04-18",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 3 occurred 9 days early (Day 171 vs planned Day 180)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-07-19",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Vital signs assessment not performed at VISIT 3",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2024-07-19",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 4
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0065",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 2 days early (Day 268 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-12-26",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2025-04-06",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2025-04-06",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0072",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-05-05",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-05-05",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0074",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Missed MIDAZOLAM dose on 2024-12-15",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2024-12-15",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 1
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0095",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 4 occurred 5 days late (Day 275 vs planned Day 270)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2024-11-12",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Visit VISIT 6 occurred 8 days early (Day 532 vs planned Day 540)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-07-27",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "3",
+            "term": "Visit VISIT 8 occurred 13 days late (Day 1108 vs planned Day 1095)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2027-02-23",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "4",
+            "term": "Missed MIDAZOLAM dose on 2027-08-05",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2027-08-05",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "5",
+            "term": "Vital signs assessment not performed at VISIT 9",
+            "decod": "MISSED ASSESSMENT",
+            "cat": "MINOR",
+            "scat": "ASSESSMENT",
+            "start_dtc": "2028-01-25",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 5
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0099",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "deviations": [
+          {
+            "seq": "1",
+            "term": "Visit VISIT 5 occurred 11 days late (Day 376 vs planned Day 365)",
+            "decod": "VISIT OCCURRED OUTSIDE VISIT WINDOW",
+            "cat": "MINOR",
+            "scat": "VISIT WINDOW",
+            "start_dtc": "2025-03-25",
+            "end_dtc": null,
+            "visit": null
+          },
+          {
+            "seq": "2",
+            "term": "Missed MIDAZOLAM dose on 2026-05-22",
+            "decod": "MISSED DOSE",
+            "cat": "MINOR",
+            "scat": "DOSING",
+            "start_dtc": "2026-05-22",
+            "end_dtc": null,
+            "visit": null
+          }
+        ],
+        "total_deviations": 2
+      }
+    ]
+  },
+  "visit_compliance": {
+    "planned_visits": [
+      "ENROLLMENT",
+      "VISIT 2",
+      "VISIT 3",
+      "VISIT 4",
+      "VISIT 5",
+      "VISIT 6",
+      "VISIT 7",
+      "VISIT 8",
+      "VISIT 9",
+      "FINAL VISIT"
+    ],
+    "per_visit": {
+      "ENROLLMENT": {
+        "planned": 95,
+        "attended": 94,
+        "compliance_pct": 98.9,
+        "planned_study_day": 1.0,
+        "median_actual_study_day": 1.0,
+        "within_window_pct": 100.0,
+        "out_of_window_count": 0
+      },
+      "VISIT 2": {
+        "planned": 95,
+        "attended": 70,
+        "compliance_pct": 73.7,
+        "planned_study_day": 90.0,
+        "median_actual_study_day": 90.0,
+        "within_window_pct": 54.3,
+        "out_of_window_count": 32
+      },
+      "VISIT 3": {
+        "planned": 95,
+        "attended": 66,
+        "compliance_pct": 69.5,
+        "planned_study_day": 180.0,
+        "median_actual_study_day": 182.0,
+        "within_window_pct": 30.3,
+        "out_of_window_count": 46
+      },
+      "VISIT 4": {
+        "planned": 95,
+        "attended": 57,
+        "compliance_pct": 60.0,
+        "planned_study_day": 270.0,
+        "median_actual_study_day": 272.0,
+        "within_window_pct": 28.1,
+        "out_of_window_count": 41
+      },
+      "VISIT 5": {
+        "planned": 95,
+        "attended": 50,
+        "compliance_pct": 52.6,
+        "planned_study_day": 365.0,
+        "median_actual_study_day": 366.0,
+        "within_window_pct": 32.0,
+        "out_of_window_count": 34
+      },
+      "VISIT 6": {
+        "planned": 95,
+        "attended": 37,
+        "compliance_pct": 38.9,
+        "planned_study_day": 540.0,
+        "median_actual_study_day": 539.0,
+        "within_window_pct": 16.2,
+        "out_of_window_count": 31
+      },
+      "VISIT 7": {
+        "planned": 95,
+        "attended": 31,
+        "compliance_pct": 32.6,
+        "planned_study_day": 730.0,
+        "median_actual_study_day": 725.0,
+        "within_window_pct": 16.1,
+        "out_of_window_count": 26
+      },
+      "VISIT 8": {
+        "planned": 95,
+        "attended": 28,
+        "compliance_pct": 29.5,
+        "planned_study_day": 1095.0,
+        "median_actual_study_day": 1092.0,
+        "within_window_pct": 14.3,
+        "out_of_window_count": 24
+      },
+      "VISIT 9": {
+        "planned": 95,
+        "attended": 22,
+        "compliance_pct": 23.2,
+        "planned_study_day": 1430.0,
+        "median_actual_study_day": 1421.0,
+        "within_window_pct": 4.5,
+        "out_of_window_count": 21
+      },
+      "FINAL VISIT": {
+        "planned": 95,
+        "attended": 5,
+        "compliance_pct": 5.3,
+        "planned_study_day": 1460.0,
+        "median_actual_study_day": 1454.0,
+        "within_window_pct": 40.0,
+        "out_of_window_count": 3
+      }
+    },
+    "per_subject": [
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0007",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 7,
+        "compliance_pct": 70.0,
+        "missed_visits": [
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0019",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0022",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 6,
+        "compliance_pct": 60.0,
+        "missed_visits": [
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0025",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0039",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 6,
+        "compliance_pct": 60.0,
+        "missed_visits": [
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0049",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 6,
+        "compliance_pct": 60.0,
+        "missed_visits": [
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0059",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0082",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0083",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0090",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0015",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 2,
+        "compliance_pct": 20.0,
+        "missed_visits": [
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0020",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0050",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0051",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0087",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0096",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 8,
+        "compliance_pct": 80.0,
+        "missed_visits": [
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0006",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0018",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0045",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0057",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0071",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0097",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0030",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0052",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 6,
+        "compliance_pct": 60.0,
+        "missed_visits": [
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0056",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 8,
+        "compliance_pct": 80.0,
+        "missed_visits": [
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0069",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 0,
+        "compliance_pct": 0.0,
+        "missed_visits": [
+          "ENROLLMENT",
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0070",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 6,
+        "compliance_pct": 60.0,
+        "missed_visits": [
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0073",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 8,
+        "compliance_pct": 80.0,
+        "missed_visits": [
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0011",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0024",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 10,
+        "compliance_pct": 100.0,
+        "missed_visits": []
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0066",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0079",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 2,
+        "compliance_pct": 20.0,
+        "missed_visits": [
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0005",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0017",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0021",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0027",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0034",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0041",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0054",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0081",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0098",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 8,
+        "compliance_pct": 80.0,
+        "missed_visits": [
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0012",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0053",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 7,
+        "compliance_pct": 70.0,
+        "missed_visits": [
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0060",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0075",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0091",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0026",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0036",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0058",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0067",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 10,
+        "compliance_pct": 100.0,
+        "missed_visits": []
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0077",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0008",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 10,
+        "compliance_pct": 100.0,
+        "missed_visits": []
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0038",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0055",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0068",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0080",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 6,
+        "compliance_pct": 60.0,
+        "missed_visits": [
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0085",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 8,
+        "compliance_pct": 80.0,
+        "missed_visits": [
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0092",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0028",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0062",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0063",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0023",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0033",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 10,
+        "compliance_pct": 100.0,
+        "missed_visits": []
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0037",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0043",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0078",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 2,
+        "compliance_pct": 20.0,
+        "missed_visits": [
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0084",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0089",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0013",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0031",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0086",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 8,
+        "compliance_pct": 80.0,
+        "missed_visits": [
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0002",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0042",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0044",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0047",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0076",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0100",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0001",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0010",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0016",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0035",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 2,
+        "compliance_pct": 20.0,
+        "missed_visits": [
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0046",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0061",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0064",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0088",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0094",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 10,
+        "compliance_pct": 100.0,
+        "missed_visits": []
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0003",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0004",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 1,
+        "compliance_pct": 10.0,
+        "missed_visits": [
+          "VISIT 2",
+          "VISIT 3",
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0032",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0048",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0065",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 5,
+        "compliance_pct": 50.0,
+        "missed_visits": [
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0072",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 3,
+        "compliance_pct": 30.0,
+        "missed_visits": [
+          "VISIT 4",
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0074",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 4,
+        "compliance_pct": 40.0,
+        "missed_visits": [
+          "VISIT 5",
+          "VISIT 6",
+          "VISIT 7",
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0095",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 9,
+        "compliance_pct": 90.0,
+        "missed_visits": [
+          "FINAL VISIT"
+        ]
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0099",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "visits_planned": 10,
+        "visits_attended": 7,
+        "compliance_pct": 70.0,
+        "missed_visits": [
+          "VISIT 8",
+          "VISIT 9",
+          "FINAL VISIT"
+        ]
+      }
+    ]
+  },
+  "dose_compliance": {
+    "per_subject": [
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0007",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-07-28",
+        "last_dose_dtc": "2026-07-04",
+        "exposure_days": 706,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0019",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-02-21",
+        "last_dose_dtc": "2024-03-03",
+        "exposure_days": 11,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0022",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-06-10",
+        "last_dose_dtc": "2025-11-07",
+        "exposure_days": 515,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0025",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-05-12",
+        "last_dose_dtc": "2024-07-11",
+        "exposure_days": 60,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0039",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-06-20",
+        "last_dose_dtc": "2025-11-24",
+        "exposure_days": 522,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0049",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-06",
+        "last_dose_dtc": "2025-10-05",
+        "exposure_days": 517,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0059",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-08-13",
+        "last_dose_dtc": "2027-08-29",
+        "exposure_days": 1111,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0082",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-03-31",
+        "last_dose_dtc": "2024-05-09",
+        "exposure_days": 39,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0083",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-06-28",
+        "last_dose_dtc": "2025-01-16",
+        "exposure_days": 202,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE01-0090",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-06-11",
+        "last_dose_dtc": "2025-05-10",
+        "exposure_days": 333,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0015",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-03-15",
+        "last_dose_dtc": "2024-07-04",
+        "exposure_days": 111,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0020",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-04-21",
+        "last_dose_dtc": "2024-06-06",
+        "exposure_days": 46,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0050",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 5,
+        "compliance_pct": 62.5,
+        "first_dose_dtc": "2024-08-05",
+        "last_dose_dtc": "2027-08-21",
+        "exposure_days": 1111,
+        "total_dose": 25.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0051",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-24",
+        "last_dose_dtc": "2025-04-26",
+        "exposure_days": 367,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0087",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-06-01",
+        "last_dose_dtc": "2025-04-30",
+        "exposure_days": 333,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE02-0096",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-09-21",
+        "last_dose_dtc": "2027-09-14",
+        "exposure_days": 1088,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0006",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-09-22",
+        "last_dose_dtc": "2027-10-08",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0018",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-05",
+        "last_dose_dtc": "2024-05-14",
+        "exposure_days": 9,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0045",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-24",
+        "last_dose_dtc": "2024-06-06",
+        "exposure_days": 43,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0057",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-09-14",
+        "last_dose_dtc": "2027-09-30",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0071",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-28",
+        "last_dose_dtc": "2025-01-11",
+        "exposure_days": 228,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE03-0097",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-03-09",
+        "last_dose_dtc": "2024-03-16",
+        "exposure_days": 7,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0030",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-16",
+        "last_dose_dtc": "2024-10-01",
+        "exposure_days": 168,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0052",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-05-09",
+        "last_dose_dtc": "2025-11-12",
+        "exposure_days": 552,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0056",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-03",
+        "last_dose_dtc": "2026-08-31",
+        "exposure_days": 789,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0069",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 5,
+        "compliance_pct": 62.5
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0070",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-06-06",
+        "last_dose_dtc": "2025-08-11",
+        "exposure_days": 431,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE04-0073",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-08-04",
+        "last_dose_dtc": "2027-04-08",
+        "exposure_days": 977,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0011",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-09",
+        "last_dose_dtc": "2024-04-26",
+        "exposure_days": 17,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0024",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-09-26",
+        "last_dose_dtc": "2026-11-29",
+        "exposure_days": 794,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0066",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-03-13",
+        "last_dose_dtc": "2024-09-01",
+        "exposure_days": 172,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE05-0079",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-06",
+        "last_dose_dtc": "2024-09-13",
+        "exposure_days": 130,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0005",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-05-14",
+        "last_dose_dtc": "2024-12-22",
+        "exposure_days": 222,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0017",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-03-22",
+        "last_dose_dtc": "2024-09-24",
+        "exposure_days": 186,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0021",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-06-15",
+        "last_dose_dtc": "2025-02-12",
+        "exposure_days": 242,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0027",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-07-21",
+        "last_dose_dtc": "2027-08-06",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0034",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-03",
+        "last_dose_dtc": "2024-06-20",
+        "exposure_days": 48,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0041",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-03-18",
+        "last_dose_dtc": "2024-10-04",
+        "exposure_days": 200,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0054",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-09-11",
+        "last_dose_dtc": "2027-09-27",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0081",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-30",
+        "last_dose_dtc": "2024-11-17",
+        "exposure_days": 201,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE06-0098",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-08-25",
+        "last_dose_dtc": "2027-02-16",
+        "exposure_days": 905,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0012",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-04-21",
+        "last_dose_dtc": "2024-04-24",
+        "exposure_days": 3,
+        "total_dose": 25.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0053",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-04",
+        "last_dose_dtc": "2026-08-24",
+        "exposure_days": 781,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0060",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-06-23",
+        "last_dose_dtc": "2025-06-11",
+        "exposure_days": 353,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0075",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-03-05",
+        "last_dose_dtc": "2024-11-04",
+        "exposure_days": 244,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE07-0091",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-06",
+        "last_dose_dtc": "2024-04-07",
+        "exposure_days": 1,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0026",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-08-15",
+        "last_dose_dtc": "2027-08-31",
+        "exposure_days": 1111,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0036",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-30",
+        "last_dose_dtc": "2025-02-08",
+        "exposure_days": 284,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0058",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-02-19",
+        "last_dose_dtc": "2024-04-26",
+        "exposure_days": 67,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0067",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-07-28",
+        "last_dose_dtc": "2027-08-13",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE08-0077",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-20",
+        "last_dose_dtc": "2024-11-25",
+        "exposure_days": 189,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0008",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-09-07",
+        "last_dose_dtc": "2027-09-23",
+        "exposure_days": 1111,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0038",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-04",
+        "last_dose_dtc": "2025-07-28",
+        "exposure_days": 389,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0055",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-07-20",
+        "last_dose_dtc": "2027-02-27",
+        "exposure_days": 952,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0068",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-04-24",
+        "last_dose_dtc": "2025-01-26",
+        "exposure_days": 277,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0080",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-07",
+        "last_dose_dtc": "2025-10-15",
+        "exposure_days": 465,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0085",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2025-02-14",
+        "last_dose_dtc": "2027-09-23",
+        "exposure_days": 951,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE09-0092",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-05-14",
+        "last_dose_dtc": "2025-03-01",
+        "exposure_days": 291,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0028",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-03-15",
+        "last_dose_dtc": "2024-03-23",
+        "exposure_days": 8,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0062",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-06-07",
+        "last_dose_dtc": "2025-07-03",
+        "exposure_days": 391,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE10-0063",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-05-14",
+        "last_dose_dtc": "2024-11-15",
+        "exposure_days": 185,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0023",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-09-29",
+        "last_dose_dtc": "2027-10-15",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0033",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-08-26",
+        "last_dose_dtc": "2027-04-05",
+        "exposure_days": 952,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0037",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-06-24",
+        "last_dose_dtc": "2025-06-28",
+        "exposure_days": 369,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0043",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-09-24",
+        "last_dose_dtc": "2027-05-04",
+        "exposure_days": 952,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0078",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-03",
+        "last_dose_dtc": "2024-07-26",
+        "exposure_days": 114,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0084",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-02-29",
+        "last_dose_dtc": "2024-03-03",
+        "exposure_days": 3,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE11-0089",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-06-11",
+        "last_dose_dtc": "2025-04-08",
+        "exposure_days": 301,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0013",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-18",
+        "last_dose_dtc": "2024-05-23",
+        "exposure_days": 35,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0031",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-30",
+        "last_dose_dtc": "2024-05-02",
+        "exposure_days": 2,
+        "total_dose": 20.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE12-0086",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-07-11",
+        "last_dose_dtc": "2027-03-29",
+        "exposure_days": 991,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0002",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-10-01",
+        "last_dose_dtc": "2027-10-17",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0042",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-22",
+        "last_dose_dtc": "2027-08-07",
+        "exposure_days": 1111,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0044",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-13",
+        "last_dose_dtc": "2024-06-13",
+        "exposure_days": 61,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0047",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-18",
+        "last_dose_dtc": "2024-06-09",
+        "exposure_days": 52,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0076",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-06",
+        "last_dose_dtc": "2024-05-15",
+        "exposure_days": 39,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE13-0100",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-08-24",
+        "last_dose_dtc": "2027-09-09",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0001",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-03-30",
+        "last_dose_dtc": "2024-04-01",
+        "exposure_days": 2,
+        "total_dose": 25.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0010",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-27",
+        "last_dose_dtc": "2025-06-07",
+        "exposure_days": 315,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0016",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-04-30",
+        "last_dose_dtc": "2024-05-14",
+        "exposure_days": 14,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0035",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-04-17",
+        "last_dose_dtc": "2024-08-08",
+        "exposure_days": 113,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0046",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-15",
+        "last_dose_dtc": "2024-04-25",
+        "exposure_days": 10,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0061",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2025-01-27",
+        "last_dose_dtc": "2027-09-06",
+        "exposure_days": 952,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0064",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 5,
+        "compliance_pct": 62.5,
+        "first_dose_dtc": "2024-03-23",
+        "last_dose_dtc": "2024-04-03",
+        "exposure_days": 11,
+        "total_dose": 25.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0088",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-08-30",
+        "last_dose_dtc": "2027-09-15",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE14-0094",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-07-30",
+        "last_dose_dtc": "2027-08-15",
+        "exposure_days": 1111,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0003",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-08-16",
+        "last_dose_dtc": "2027-09-01",
+        "exposure_days": 1111,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0004",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-02-05",
+        "last_dose_dtc": "2024-02-25",
+        "exposure_days": 20,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0032",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 8,
+        "compliance_pct": 100.0,
+        "first_dose_dtc": "2024-04-20",
+        "last_dose_dtc": "2025-03-22",
+        "exposure_days": 336,
+        "total_dose": 40.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0048",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 6,
+        "compliance_pct": 75.0,
+        "first_dose_dtc": "2024-02-19",
+        "last_dose_dtc": "2024-07-05",
+        "exposure_days": 137,
+        "total_dose": 30.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0065",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-05-19",
+        "last_dose_dtc": "2025-02-19",
+        "exposure_days": 276,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0072",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-10",
+        "last_dose_dtc": "2024-10-01",
+        "exposure_days": 174,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0074",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-04-24",
+        "last_dose_dtc": "2024-11-12",
+        "exposure_days": 202,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0095",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-20",
+        "last_dose_dtc": "2027-02-27",
+        "exposure_days": 952,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      },
+      {
+        "usubjid": "P261-402-USL261-USA_SITE15-0099",
+        "arm": "USL261 5 mg intranasal PRN per seizure cluster",
+        "planned_doses": 8,
+        "administered_doses": 7,
+        "compliance_pct": 87.5,
+        "first_dose_dtc": "2024-07-07",
+        "last_dose_dtc": "2026-09-13",
+        "exposure_days": 798,
+        "total_dose": 35.0,
+        "dose_unit": "mg"
+      }
+    ],
+    "summary": {
+      "mean_compliance_pct": 90.0,
+      "subjects_below_80pct": [
+        "P261-402-USL261-USA_SITE01-0059",
+        "P261-402-USL261-USA_SITE01-0082",
+        "P261-402-USL261-USA_SITE01-0090",
+        "P261-402-USL261-USA_SITE02-0020",
+        "P261-402-USL261-USA_SITE02-0050",
+        "P261-402-USL261-USA_SITE04-0069",
+        "P261-402-USL261-USA_SITE05-0024",
+        "P261-402-USL261-USA_SITE06-0005",
+        "P261-402-USL261-USA_SITE07-0012",
+        "P261-402-USL261-USA_SITE09-0008",
+        "P261-402-USL261-USA_SITE09-0055",
+        "P261-402-USL261-USA_SITE09-0068",
+        "P261-402-USL261-USA_SITE10-0062",
+        "P261-402-USL261-USA_SITE10-0063",
+        "P261-402-USL261-USA_SITE14-0001",
+        "P261-402-USL261-USA_SITE14-0016",
+        "P261-402-USL261-USA_SITE14-0035",
+        "P261-402-USL261-USA_SITE14-0064",
+        "P261-402-USL261-USA_SITE15-0048"
+      ]
+    }
+  },
+  "screen_failures": {
+    "total": 5,
+    "by_reason": {
+      "ELIGIBILITY CRITERIA NOT MET": 5,
+      "INFORMED CONSENT OBTAINED": 5
+    },
+    "by_ie_criterion": {
+      "EXCL03": {
+        "test": "Subject has severe hepatic impairment (ALT/AST > 5x ULN)",
+        "category": "EXCLUSION",
+        "failed_count": 2
+      },
+      "EXCL04": {
+        "test": "Subject has uncontrolled concurrent illness",
+        "category": "EXCLUSION",
+        "failed_count": 1
+      },
+      "EXCL05": {
+        "test": "Subject has participated in another clinical trial within 30 days",
+        "category": "EXCLUSION",
+        "failed_count": 2
+      }
+    },
+    "by_site": {
+      "USA_SITE02": 1,
+      "USA_SITE04": 1,
+      "USA_SITE06": 1,
+      "USA_SITE08": 1,
+      "USA_SITE12": 1
+    }
+  }
+}

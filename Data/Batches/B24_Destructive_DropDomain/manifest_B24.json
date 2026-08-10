@@ -1,0 +1,292 @@
+{
+  "generated_at": "2026-07-25T17:43:26.168201",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_uf2wr64u",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 10,
+  "rules_skipped": 0,
+  "rules_injected": 10,
+  "total_mutations": 10,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1020-DM-001",
+      "rule_id": "SD1020",
+      "rule_message": "Missing DM dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "DM",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "100 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1107-LB-001",
+      "rule_id": "SD1107",
+      "rule_message": "Missing LB dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "LB",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "4151 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1108-VS-001",
+      "rule_id": "SD1108",
+      "rule_message": "Missing VS dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "VS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "5126 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1109-EX-001",
+      "rule_id": "SD1109",
+      "rule_message": "Missing EX dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "EX",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "185 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1110-DS-001",
+      "rule_id": "SD1110",
+      "rule_message": "Missing DS dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "DS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "288 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1111-SE-001",
+      "rule_id": "SD1111",
+      "rule_message": "Missing SE dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "SE",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "227 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1112-TA-001",
+      "rule_id": "SD1112",
+      "rule_message": "Missing TA dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "TA",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "6 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1113-TE-001",
+      "rule_id": "SD1113",
+      "rule_message": "Missing TE dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "TE",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "3 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1115-TS-001",
+      "rule_id": "SD1115",
+      "rule_message": "Missing TS dataset",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "45 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1270-PC-001",
+      "rule_id": "SD1270",
+      "rule_message": "Missing PC dataset, when PP dataset is present",
+      "category": "DI1/DV1",
+      "primitive": "drop_domain",
+      "domain": "PC",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "__domain__": {
+          "original": "297 rows",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    }
+  ],
+  "summary_by_rule": {
+    "SD1020": 1,
+    "SD1107": 1,
+    "SD1108": 1,
+    "SD1109": 1,
+    "SD1110": 1,
+    "SD1111": 1,
+    "SD1112": 1,
+    "SD1113": 1,
+    "SD1115": 1,
+    "SD1270": 1
+  },
+  "summary_by_category": {
+    "DI1/DV1": 10
+  },
+  "summary_by_domain": {
+    "DM": 1,
+    "LB": 1,
+    "VS": 1,
+    "EX": 1,
+    "DS": 1,
+    "SE": 1,
+    "TA": 1,
+    "TE": 1,
+    "TS": 1,
+    "PC": 1
+  },
+  "summary_status": {
+    "injected": 10,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

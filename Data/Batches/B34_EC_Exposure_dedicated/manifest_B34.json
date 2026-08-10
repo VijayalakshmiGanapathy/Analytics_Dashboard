@@ -1,0 +1,3710 @@
+{
+  "generated_at": "2026-07-25T18:05:09.277063",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_oaxie2fq",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 3,
+  "rules_skipped": 0,
+  "rules_injected": 3,
+  "total_mutations": 153,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1279-EC-001",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 2380,
+      "csv_line": 2382,
+      "seq_value": "57",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2380
+    },
+    {
+      "error_id": "INJ-SD1279-EC-002",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0017",
+      "row_index": 3218,
+      "csv_line": 3220,
+      "seq_value": "58",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3218
+    },
+    {
+      "error_id": "INJ-SD1279-EC-003",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 2586,
+      "csv_line": 2588,
+      "seq_value": "76",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2586
+    },
+    {
+      "error_id": "INJ-SD1279-EC-004",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 1076,
+      "csv_line": 1078,
+      "seq_value": "39",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1076
+    },
+    {
+      "error_id": "INJ-SD1279-EC-005",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 6268,
+      "csv_line": 6270,
+      "seq_value": "92",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6268
+    },
+    {
+      "error_id": "INJ-SD1279-EC-006",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 7493,
+      "csv_line": 7495,
+      "seq_value": "87",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7493
+    },
+    {
+      "error_id": "INJ-SD1279-EC-007",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 5684,
+      "csv_line": 5686,
+      "seq_value": "34",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5684
+    },
+    {
+      "error_id": "INJ-SD1279-EC-008",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 5864,
+      "csv_line": 5866,
+      "seq_value": "83",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5864
+    },
+    {
+      "error_id": "INJ-SD1279-EC-009",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0027",
+      "row_index": 1707,
+      "csv_line": 1709,
+      "seq_value": "81",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1707
+    },
+    {
+      "error_id": "INJ-SD1279-EC-010",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 7571,
+      "csv_line": 7573,
+      "seq_value": "165",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7571
+    },
+    {
+      "error_id": "INJ-SD1279-EC-011",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 2089,
+      "csv_line": 2091,
+      "seq_value": "98",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2089
+    },
+    {
+      "error_id": "INJ-SD1279-EC-012",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 5808,
+      "csv_line": 5810,
+      "seq_value": "27",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5808
+    },
+    {
+      "error_id": "INJ-SD1279-EC-013",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 2532,
+      "csv_line": 2534,
+      "seq_value": "22",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2532
+    },
+    {
+      "error_id": "INJ-SD1279-EC-014",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 810,
+      "csv_line": 812,
+      "seq_value": "84",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 810
+    },
+    {
+      "error_id": "INJ-SD1279-EC-015",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 6260,
+      "csv_line": 6262,
+      "seq_value": "84",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6260
+    },
+    {
+      "error_id": "INJ-SD1279-EC-016",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0017",
+      "row_index": 3254,
+      "csv_line": 3256,
+      "seq_value": "94",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3254
+    },
+    {
+      "error_id": "INJ-SD1279-EC-017",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0017",
+      "row_index": 3184,
+      "csv_line": 3186,
+      "seq_value": "24",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3184
+    },
+    {
+      "error_id": "INJ-SD1279-EC-018",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 6205,
+      "csv_line": 6207,
+      "seq_value": "29",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6205
+    },
+    {
+      "error_id": "INJ-SD1279-EC-019",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0026",
+      "row_index": 1489,
+      "csv_line": 1491,
+      "seq_value": "1",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1489
+    },
+    {
+      "error_id": "INJ-SD1279-EC-020",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 6611,
+      "csv_line": 6613,
+      "seq_value": "97",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6611
+    },
+    {
+      "error_id": "INJ-SD1279-EC-021",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 3689,
+      "csv_line": 3691,
+      "seq_value": "94",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3689
+    },
+    {
+      "error_id": "INJ-SD1279-EC-022",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 6575,
+      "csv_line": 6577,
+      "seq_value": "61",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6575
+    },
+    {
+      "error_id": "INJ-SD1279-EC-023",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 1401,
+      "csv_line": 1403,
+      "seq_value": "81",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1401
+    },
+    {
+      "error_id": "INJ-SD1279-EC-024",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 5831,
+      "csv_line": 5833,
+      "seq_value": "50",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "failed_self_validation",
+      "failure_reason": "guard no longer holds: ECDOSE == '' and ECOCCUR != 'N' and ECSTAT != 'NOT DONE'",
+      "clean_row_index": 5831
+    },
+    {
+      "error_id": "INJ-SD1279-EC-025",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 6978,
+      "csv_line": 6980,
+      "seq_value": "6",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6978
+    },
+    {
+      "error_id": "INJ-SD1279-EC-026",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 7004,
+      "csv_line": 7006,
+      "seq_value": "32",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7004
+    },
+    {
+      "error_id": "INJ-SD1279-EC-027",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 2548,
+      "csv_line": 2550,
+      "seq_value": "38",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2548
+    },
+    {
+      "error_id": "INJ-SD1279-EC-028",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 1086,
+      "csv_line": 1088,
+      "seq_value": "49",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1086
+    },
+    {
+      "error_id": "INJ-SD1279-EC-029",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 6649,
+      "csv_line": 6651,
+      "seq_value": "135",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6649
+    },
+    {
+      "error_id": "INJ-SD1279-EC-030",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 7069,
+      "csv_line": 7071,
+      "seq_value": "97",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7069
+    },
+    {
+      "error_id": "INJ-SD1279-EC-031",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 5660,
+      "csv_line": 5662,
+      "seq_value": "10",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5660
+    },
+    {
+      "error_id": "INJ-SD1279-EC-032",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 5696,
+      "csv_line": 5698,
+      "seq_value": "46",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5696
+    },
+    {
+      "error_id": "INJ-SD1279-EC-033",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 6116,
+      "csv_line": 6118,
+      "seq_value": "71",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6116
+    },
+    {
+      "error_id": "INJ-SD1279-EC-034",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 2592,
+      "csv_line": 2594,
+      "seq_value": "82",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2592
+    },
+    {
+      "error_id": "INJ-SD1279-EC-035",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 7472,
+      "csv_line": 7474,
+      "seq_value": "66",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7472
+    },
+    {
+      "error_id": "INJ-SD1279-EC-036",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 6066,
+      "csv_line": 6068,
+      "seq_value": "21",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6066
+    },
+    {
+      "error_id": "INJ-SD1279-EC-037",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 797,
+      "csv_line": 799,
+      "seq_value": "71",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 797
+    },
+    {
+      "error_id": "INJ-SD1279-EC-038",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 6191,
+      "csv_line": 6193,
+      "seq_value": "15",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6191
+    },
+    {
+      "error_id": "INJ-SD1279-EC-039",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 2573,
+      "csv_line": 2575,
+      "seq_value": "63",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2573
+    },
+    {
+      "error_id": "INJ-SD1279-EC-040",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 6675,
+      "csv_line": 6677,
+      "seq_value": "161",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6675
+    },
+    {
+      "error_id": "INJ-SD1279-EC-041",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 3659,
+      "csv_line": 3661,
+      "seq_value": "64",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3659
+    },
+    {
+      "error_id": "INJ-SD1279-EC-042",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0026",
+      "row_index": 1564,
+      "csv_line": 1566,
+      "seq_value": "76",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1564
+    },
+    {
+      "error_id": "INJ-SD1279-EC-043",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 1068,
+      "csv_line": 1070,
+      "seq_value": "31",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1068
+    },
+    {
+      "error_id": "INJ-SD1279-EC-044",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 6255,
+      "csv_line": 6257,
+      "seq_value": "79",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6255
+    },
+    {
+      "error_id": "INJ-SD1279-EC-045",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 6217,
+      "csv_line": 6219,
+      "seq_value": "41",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6217
+    },
+    {
+      "error_id": "INJ-SD1279-EC-046",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 1443,
+      "csv_line": 1445,
+      "seq_value": "123",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1443
+    },
+    {
+      "error_id": "INJ-SD1279-EC-047",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 2123,
+      "csv_line": 2125,
+      "seq_value": "132",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2123
+    },
+    {
+      "error_id": "INJ-SD1279-EC-048",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 1183,
+      "csv_line": 1185,
+      "seq_value": "146",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1183
+    },
+    {
+      "error_id": "INJ-SD1279-EC-049",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 1090,
+      "csv_line": 1092,
+      "seq_value": "53",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1090
+    },
+    {
+      "error_id": "INJ-SD1279-EC-050",
+      "rule_id": "SD1279",
+      "rule_message": "ECDOSTXT is null when ECDOSE is null and ECOCCUR does not equal 'N'",
+      "category": "INT1",
+      "primitive": "blank_field",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 6596,
+      "csv_line": 6598,
+      "seq_value": "82",
+      "variables_modified": {
+        "ECDOSTXT": {
+          "original": "PLACEBO",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6596
+    },
+    {
+      "error_id": "INJ-SD1247-EC-001",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0077",
+      "row_index": 4427,
+      "csv_line": 4429,
+      "seq_value": "43",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4427
+    },
+    {
+      "error_id": "INJ-SD1247-EC-002",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0004",
+      "row_index": 3902,
+      "csv_line": 3904,
+      "seq_value": "36",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3902
+    },
+    {
+      "error_id": "INJ-SD1247-EC-003",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0058",
+      "row_index": 6384,
+      "csv_line": 6386,
+      "seq_value": "25",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6384
+    },
+    {
+      "error_id": "INJ-SD1247-EC-004",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0084",
+      "row_index": 6696,
+      "csv_line": 6698,
+      "seq_value": "14",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6696
+    },
+    {
+      "error_id": "INJ-SD1247-EC-005",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0042",
+      "row_index": 4960,
+      "csv_line": 4962,
+      "seq_value": "38",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4960
+    },
+    {
+      "error_id": "INJ-SD1247-EC-006",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 3509,
+      "csv_line": 3511,
+      "seq_value": "81",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3509
+    },
+    {
+      "error_id": "INJ-SD1247-EC-007",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0099",
+      "row_index": 2894,
+      "csv_line": 2896,
+      "seq_value": "82",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2894
+    },
+    {
+      "error_id": "INJ-SD1247-EC-008",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-GBR_SITE01-0068",
+      "row_index": 3114,
+      "csv_line": 3116,
+      "seq_value": "108",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3114
+    },
+    {
+      "error_id": "INJ-SD1247-EC-009",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0089",
+      "row_index": 7795,
+      "csv_line": 7797,
+      "seq_value": "74",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7795
+    },
+    {
+      "error_id": "INJ-SD1247-EC-010",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 3751,
+      "csv_line": 3753,
+      "seq_value": "53",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3751
+    },
+    {
+      "error_id": "INJ-SD1247-EC-011",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 5873,
+      "csv_line": 5875,
+      "seq_value": "4",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5873
+    },
+    {
+      "error_id": "INJ-SD1247-EC-012",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0006",
+      "row_index": 35,
+      "csv_line": 37,
+      "seq_value": "36",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 35
+    },
+    {
+      "error_id": "INJ-SD1247-EC-013",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0077",
+      "row_index": 4458,
+      "csv_line": 4460,
+      "seq_value": "74",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4458
+    },
+    {
+      "error_id": "INJ-SD1247-EC-014",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 5898,
+      "csv_line": 5900,
+      "seq_value": "29",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5898
+    },
+    {
+      "error_id": "INJ-SD1247-EC-015",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 5831,
+      "csv_line": 5833,
+      "seq_value": "50",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5831
+    },
+    {
+      "error_id": "INJ-SD1247-EC-016",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0050",
+      "row_index": 2209,
+      "csv_line": 2211,
+      "seq_value": "54",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2209
+    },
+    {
+      "error_id": "INJ-SD1247-EC-017",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0042",
+      "row_index": 4931,
+      "csv_line": 4933,
+      "seq_value": "9",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4931
+    },
+    {
+      "error_id": "INJ-SD1247-EC-018",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0091",
+      "row_index": 562,
+      "csv_line": 564,
+      "seq_value": "84",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 562
+    },
+    {
+      "error_id": "INJ-SD1247-EC-019",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0004",
+      "row_index": 3910,
+      "csv_line": 3912,
+      "seq_value": "44",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3910
+    },
+    {
+      "error_id": "INJ-SD1247-EC-020",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0013",
+      "row_index": 4795,
+      "csv_line": 4797,
+      "seq_value": "129",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4795
+    },
+    {
+      "error_id": "INJ-SD1247-EC-021",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0011",
+      "row_index": 4647,
+      "csv_line": 4649,
+      "seq_value": "149",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4647
+    },
+    {
+      "error_id": "INJ-SD1247-EC-022",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0037",
+      "row_index": 5570,
+      "csv_line": 5572,
+      "seq_value": "24",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5570
+    },
+    {
+      "error_id": "INJ-SD1247-EC-023",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0007",
+      "row_index": 4470,
+      "csv_line": 4472,
+      "seq_value": "8",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4470
+    },
+    {
+      "error_id": "INJ-SD1247-EC-024",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0073",
+      "row_index": 2742,
+      "csv_line": 2744,
+      "seq_value": "30",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2742
+    },
+    {
+      "error_id": "INJ-SD1247-EC-025",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0029",
+      "row_index": 294,
+      "csv_line": 296,
+      "seq_value": "35",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 294
+    },
+    {
+      "error_id": "INJ-SD1247-EC-026",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 907,
+      "csv_line": 909,
+      "seq_value": "81",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 907
+    },
+    {
+      "error_id": "INJ-SD1247-EC-027",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 3746,
+      "csv_line": 3748,
+      "seq_value": "48",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3746
+    },
+    {
+      "error_id": "INJ-SD1247-EC-028",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0058",
+      "row_index": 6366,
+      "csv_line": 6368,
+      "seq_value": "7",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6366
+    },
+    {
+      "error_id": "INJ-SD1247-EC-029",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 5982,
+      "csv_line": 5984,
+      "seq_value": "42",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5982
+    },
+    {
+      "error_id": "INJ-SD1247-EC-030",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 904,
+      "csv_line": 906,
+      "seq_value": "78",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 904
+    },
+    {
+      "error_id": "INJ-SD1247-EC-031",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0077",
+      "row_index": 4399,
+      "csv_line": 4401,
+      "seq_value": "15",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4399
+    },
+    {
+      "error_id": "INJ-SD1247-EC-032",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 1949,
+      "csv_line": 1951,
+      "seq_value": "126",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1949
+    },
+    {
+      "error_id": "INJ-SD1247-EC-033",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0063",
+      "row_index": 5258,
+      "csv_line": 5260,
+      "seq_value": "23",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5258
+    },
+    {
+      "error_id": "INJ-SD1247-EC-034",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0091",
+      "row_index": 504,
+      "csv_line": 506,
+      "seq_value": "26",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 504
+    },
+    {
+      "error_id": "INJ-SD1247-EC-035",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 5959,
+      "csv_line": 5961,
+      "seq_value": "19",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5959
+    },
+    {
+      "error_id": "INJ-SD1247-EC-036",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 3840,
+      "csv_line": 3842,
+      "seq_value": "142",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3840
+    },
+    {
+      "error_id": "INJ-SD1247-EC-037",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0046",
+      "row_index": 4155,
+      "csv_line": 4157,
+      "seq_value": "58",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4155
+    },
+    {
+      "error_id": "INJ-SD1247-EC-038",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0084",
+      "row_index": 6686,
+      "csv_line": 6688,
+      "seq_value": "4",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6686
+    },
+    {
+      "error_id": "INJ-SD1247-EC-039",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0029",
+      "row_index": 263,
+      "csv_line": 265,
+      "seq_value": "4",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 263
+    },
+    {
+      "error_id": "INJ-SD1247-EC-040",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0077",
+      "row_index": 4462,
+      "csv_line": 4464,
+      "seq_value": "78",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4462
+    },
+    {
+      "error_id": "INJ-SD1247-EC-041",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 680,
+      "csv_line": 682,
+      "seq_value": "86",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 680
+    },
+    {
+      "error_id": "INJ-SD1247-EC-042",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0036",
+      "row_index": 4888,
+      "csv_line": 4890,
+      "seq_value": "54",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4888
+    },
+    {
+      "error_id": "INJ-SD1247-EC-043",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 5944,
+      "csv_line": 5946,
+      "seq_value": "4",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5944
+    },
+    {
+      "error_id": "INJ-SD1247-EC-044",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0011",
+      "row_index": 4508,
+      "csv_line": 4510,
+      "seq_value": "10",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4508
+    },
+    {
+      "error_id": "INJ-SD1247-EC-045",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0062",
+      "row_index": 2266,
+      "csv_line": 2268,
+      "seq_value": "41",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2266
+    },
+    {
+      "error_id": "INJ-SD1247-EC-046",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0029",
+      "row_index": 281,
+      "csv_line": 283,
+      "seq_value": "22",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "60.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 281
+    },
+    {
+      "error_id": "INJ-SD1247-EC-047",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0073",
+      "row_index": 2750,
+      "csv_line": 2752,
+      "seq_value": "38",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2750
+    },
+    {
+      "error_id": "INJ-SD1247-EC-048",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0077",
+      "row_index": 4398,
+      "csv_line": 4400,
+      "seq_value": "14",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "40.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4398
+    },
+    {
+      "error_id": "INJ-SD1247-EC-049",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0089",
+      "row_index": 7737,
+      "csv_line": 7739,
+      "seq_value": "16",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7737
+    },
+    {
+      "error_id": "INJ-SD1247-EC-050",
+      "rule_id": "SD1247",
+      "rule_message": "ECDOSE is not greater than 0 when ECOCCUR does not equal 'N' and ECDOSTXT is null",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 1870,
+      "csv_line": 1872,
+      "seq_value": "47",
+      "variables_modified": {
+        "ECDOSE": {
+          "original": "20.0",
+          "injected": "0"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1870
+    },
+    {
+      "error_id": "INJ-SD1135-EC-001",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0053",
+      "row_index": 5640,
+      "csv_line": 5642,
+      "seq_value": "46",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "46",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5640
+    },
+    {
+      "error_id": "INJ-SD1135-EC-002",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0026",
+      "row_index": 1581,
+      "csv_line": 1583,
+      "seq_value": "93",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "93",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1581
+    },
+    {
+      "error_id": "INJ-SD1135-EC-003",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 3491,
+      "csv_line": 3493,
+      "seq_value": "63",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "63",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3491
+    },
+    {
+      "error_id": "INJ-SD1135-EC-004",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 5937,
+      "csv_line": 5939,
+      "seq_value": "68",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "68",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5937
+    },
+    {
+      "error_id": "INJ-SD1135-EC-005",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 1382,
+      "csv_line": 1384,
+      "seq_value": "62",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "62",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1382
+    },
+    {
+      "error_id": "INJ-SD1135-EC-006",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 7558,
+      "csv_line": 7560,
+      "seq_value": "152",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "152",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7558
+    },
+    {
+      "error_id": "INJ-SD1135-EC-007",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 5192,
+      "csv_line": 5194,
+      "seq_value": "53",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "53",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5192
+    },
+    {
+      "error_id": "INJ-SD1135-EC-008",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 3507,
+      "csv_line": 3509,
+      "seq_value": "79",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "79",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3507
+    },
+    {
+      "error_id": "INJ-SD1135-EC-009",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0036",
+      "row_index": 4912,
+      "csv_line": 4914,
+      "seq_value": "78",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "78",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4912
+    },
+    {
+      "error_id": "INJ-SD1135-EC-010",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0090",
+      "row_index": 5454,
+      "csv_line": 5456,
+      "seq_value": "51",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "51",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5454
+    },
+    {
+      "error_id": "INJ-SD1135-EC-011",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0052",
+      "row_index": 5593,
+      "csv_line": 5595,
+      "seq_value": "21",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "21",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5593
+    },
+    {
+      "error_id": "INJ-SD1135-EC-012",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0011",
+      "row_index": 4575,
+      "csv_line": 4577,
+      "seq_value": "77",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "77",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4575
+    },
+    {
+      "error_id": "INJ-SD1135-EC-013",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 2037,
+      "csv_line": 2039,
+      "seq_value": "46",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "46",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2037
+    },
+    {
+      "error_id": "INJ-SD1135-EC-014",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 3856,
+      "csv_line": 3858,
+      "seq_value": "158",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "158",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3856
+    },
+    {
+      "error_id": "INJ-SD1135-EC-015",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0017",
+      "row_index": 3259,
+      "csv_line": 3261,
+      "seq_value": "99",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "99",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3259
+    },
+    {
+      "error_id": "INJ-SD1135-EC-016",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 7050,
+      "csv_line": 7052,
+      "seq_value": "78",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "78",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7050
+    },
+    {
+      "error_id": "INJ-SD1135-EC-017",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 2391,
+      "csv_line": 2393,
+      "seq_value": "68",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "68",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2391
+    },
+    {
+      "error_id": "INJ-SD1135-EC-018",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 2416,
+      "csv_line": 2418,
+      "seq_value": "93",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "93",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2416
+    },
+    {
+      "error_id": "INJ-SD1135-EC-019",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ARG_SITE01-0025",
+      "row_index": 152,
+      "csv_line": 154,
+      "seq_value": "2",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "2",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 152
+    },
+    {
+      "error_id": "INJ-SD1135-EC-020",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 7494,
+      "csv_line": 7496,
+      "seq_value": "88",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "88",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7494
+    },
+    {
+      "error_id": "INJ-SD1135-EC-021",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 5752,
+      "csv_line": 5754,
+      "seq_value": "102",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "102",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5752
+    },
+    {
+      "error_id": "INJ-SD1135-EC-022",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0090",
+      "row_index": 5501,
+      "csv_line": 5503,
+      "seq_value": "98",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "98",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5501
+    },
+    {
+      "error_id": "INJ-SD1135-EC-023",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 6075,
+      "csv_line": 6077,
+      "seq_value": "30",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "30",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6075
+    },
+    {
+      "error_id": "INJ-SD1135-EC-024",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE02-0053",
+      "row_index": 5631,
+      "csv_line": 5633,
+      "seq_value": "37",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "37",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5631
+    },
+    {
+      "error_id": "INJ-SD1135-EC-025",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0042",
+      "row_index": 4926,
+      "csv_line": 4928,
+      "seq_value": "4",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "4",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4926
+    },
+    {
+      "error_id": "INJ-SD1135-EC-026",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 7080,
+      "csv_line": 7082,
+      "seq_value": "108",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "108",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7080
+    },
+    {
+      "error_id": "INJ-SD1135-EC-027",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0047",
+      "row_index": 2640,
+      "csv_line": 2642,
+      "seq_value": "9",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "9",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2640
+    },
+    {
+      "error_id": "INJ-SD1135-EC-028",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0057",
+      "row_index": 5091,
+      "csv_line": 5093,
+      "seq_value": "69",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "69",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5091
+    },
+    {
+      "error_id": "INJ-SD1135-EC-029",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 2125,
+      "csv_line": 2127,
+      "seq_value": "134",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "134",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2125
+    },
+    {
+      "error_id": "INJ-SD1135-EC-030",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 618,
+      "csv_line": 620,
+      "seq_value": "24",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "24",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 618
+    },
+    {
+      "error_id": "INJ-SD1135-EC-031",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 5935,
+      "csv_line": 5937,
+      "seq_value": "66",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "66",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5935
+    },
+    {
+      "error_id": "INJ-SD1135-EC-032",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 741,
+      "csv_line": 743,
+      "seq_value": "15",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "15",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 741
+    },
+    {
+      "error_id": "INJ-SD1135-EC-033",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 752,
+      "csv_line": 754,
+      "seq_value": "26",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "26",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 752
+    },
+    {
+      "error_id": "INJ-SD1135-EC-034",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0084",
+      "row_index": 6701,
+      "csv_line": 6703,
+      "seq_value": "19",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "19",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6701
+    },
+    {
+      "error_id": "INJ-SD1135-EC-035",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 3623,
+      "csv_line": 3625,
+      "seq_value": "28",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "28",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3623
+    },
+    {
+      "error_id": "INJ-SD1135-EC-036",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 2055,
+      "csv_line": 2057,
+      "seq_value": "64",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "64",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2055
+    },
+    {
+      "error_id": "INJ-SD1135-EC-037",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0065",
+      "row_index": 4276,
+      "csv_line": 4278,
+      "seq_value": "54",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "54",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4276
+    },
+    {
+      "error_id": "INJ-SD1135-EC-038",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0049",
+      "row_index": 996,
+      "csv_line": 998,
+      "seq_value": "48",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "48",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 996
+    },
+    {
+      "error_id": "INJ-SD1135-EC-039",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 2072,
+      "csv_line": 2074,
+      "seq_value": "81",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "81",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2072
+    },
+    {
+      "error_id": "INJ-SD1135-EC-040",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 3858,
+      "csv_line": 3860,
+      "seq_value": "160",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "160",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3858
+    },
+    {
+      "error_id": "INJ-SD1135-EC-041",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0051",
+      "row_index": 6322,
+      "csv_line": 6324,
+      "seq_value": "13",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "13",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6322
+    },
+    {
+      "error_id": "INJ-SD1135-EC-042",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 3566,
+      "csv_line": 3568,
+      "seq_value": "138",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "138",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3566
+    },
+    {
+      "error_id": "INJ-SD1135-EC-043",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE01-0011",
+      "row_index": 4528,
+      "csv_line": 4530,
+      "seq_value": "30",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "30",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4528
+    },
+    {
+      "error_id": "INJ-SD1135-EC-044",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 6157,
+      "csv_line": 6159,
+      "seq_value": "112",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "112",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6157
+    },
+    {
+      "error_id": "INJ-SD1135-EC-045",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 661,
+      "csv_line": 663,
+      "seq_value": "67",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "67",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 661
+    },
+    {
+      "error_id": "INJ-SD1135-EC-046",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 3560,
+      "csv_line": 3562,
+      "seq_value": "132",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "132",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3560
+    },
+    {
+      "error_id": "INJ-SD1135-EC-047",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 5959,
+      "csv_line": 5961,
+      "seq_value": "19",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "19",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5959
+    },
+    {
+      "error_id": "INJ-SD1135-EC-048",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-FRA_SITE01-0099",
+      "row_index": 2853,
+      "csv_line": 2855,
+      "seq_value": "41",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "41",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2853
+    },
+    {
+      "error_id": "INJ-SD1135-EC-049",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EC",
+      "usubjid": "GB001-2001-ITA_SITE01-0041",
+      "row_index": 3382,
+      "csv_line": 3384,
+      "seq_value": "122",
+      "variables_modified": {
+        "ECSTDY": {
+          "original": "122",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3382
+    },
+    {
+      "error_id": "INJ-SD1135-EX-050",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-DEU_SITE01-0062",
+      "row_index": 33,
+      "csv_line": 35,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDY": {
+          "original": "1",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 33
+    },
+    {
+      "error_id": "INJ-SD1135-EX-051",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-FRA_SITE01-0073",
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDY": {
+          "original": "1",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD1135-EX-052",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ARG_SITE01-0022",
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDY": {
+          "original": "1",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD1135-EX-053",
+      "rule_id": "SD1135",
+      "rule_message": "Negative value of Study Day variable",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ARG_SITE01-0006",
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXSTDY": {
+          "original": "78",
+          "injected": "-1"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    }
+  ],
+  "summary_by_rule": {
+    "SD1279": 50,
+    "SD1247": 50,
+    "SD1135": 53
+  },
+  "summary_by_category": {
+    "INT1": 153
+  },
+  "summary_by_domain": {
+    "EC": 149,
+    "EX": 4
+  },
+  "summary_status": {
+    "injected": 152,
+    "overwritten": 0,
+    "failed_self_validation": 1
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors.",
+    "0 mutations overwritten by later rules; 1 failed self-validation. See per-record status."
+  ]
+}

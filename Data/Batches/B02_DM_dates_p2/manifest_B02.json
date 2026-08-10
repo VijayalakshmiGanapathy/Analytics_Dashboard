@@ -1,0 +1,1170 @@
+{
+  "generated_at": "2026-07-25T16:49:36.181518",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_z2_rujta",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 8,
+  "rules_skipped": 0,
+  "rules_injected": 8,
+  "total_mutations": 47,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD2005-DM-001",
+      "rule_id": "SD2005",
+      "rule_message": "Missing value for DTHDTC, when DTHFL is populated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0052",
+      "row_index": 6,
+      "csv_line": 8,
+      "seq_value": null,
+      "variables_modified": {
+        "DTHDTC": {
+          "original": "2024-08-18",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6
+    },
+    {
+      "error_id": "INJ-SD1366-DM-001",
+      "rule_id": "SD1366",
+      "rule_message": "RFENDTC is populated when ARMNRS is not null",
+      "category": "DTC1",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0058",
+      "row_index": 52,
+      "csv_line": 54,
+      "seq_value": null,
+      "variables_modified": {
+        "RFENDTC": {
+          "original": "",
+          "injected": "2024-01-01"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 52
+    },
+    {
+      "error_id": "INJ-SD1373-DM-001",
+      "rule_id": "SD1373",
+      "rule_message": "RFSTDTC is populated for subject who did not receive treatment",
+      "category": "DTC1",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0075",
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": null,
+      "variables_modified": {
+        "RFSTDTC": {
+          "original": "",
+          "injected": "2024-01-01"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD1342-DM-001",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0055",
+      "row_index": 92,
+      "csv_line": 94,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-05-11",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 92
+    },
+    {
+      "error_id": "INJ-SD1342-DM-002",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0067",
+      "row_index": 7,
+      "csv_line": 9,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-03-11",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7
+    },
+    {
+      "error_id": "INJ-SD1342-DM-003",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0084",
+      "row_index": 54,
+      "csv_line": 56,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-04-23",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 54
+    },
+    {
+      "error_id": "INJ-SD1342-DM-004",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0057",
+      "row_index": 41,
+      "csv_line": 43,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-04-01",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 41
+    },
+    {
+      "error_id": "INJ-SD1342-DM-005",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0031",
+      "row_index": 81,
+      "csv_line": 83,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-05-13",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 81
+    },
+    {
+      "error_id": "INJ-SD1342-DM-006",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0097",
+      "row_index": 69,
+      "csv_line": 71,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-03-29",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 69
+    },
+    {
+      "error_id": "INJ-SD1342-DM-007",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0072",
+      "row_index": 20,
+      "csv_line": 22,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-05-11",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 20
+    },
+    {
+      "error_id": "INJ-SD1342-DM-008",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0085",
+      "row_index": 97,
+      "csv_line": 99,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-01-29",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 97
+    },
+    {
+      "error_id": "INJ-SD1342-DM-009",
+      "rule_id": "SD1342",
+      "rule_message": "Missing value for RFXSTDTC, when RFXENDTC is provided",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0081",
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-02-29",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD1343-DM-001",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0095",
+      "row_index": 76,
+      "csv_line": 78,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-04-13",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 76
+    },
+    {
+      "error_id": "INJ-SD1343-DM-002",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0040",
+      "row_index": 40,
+      "csv_line": 42,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-04-08",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD1343-DM-003",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0051",
+      "row_index": 64,
+      "csv_line": 66,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-02-11",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 64
+    },
+    {
+      "error_id": "INJ-SD1343-DM-004",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0041",
+      "row_index": 82,
+      "csv_line": 84,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-03-22",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 82
+    },
+    {
+      "error_id": "INJ-SD1343-DM-005",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0050",
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-05-03",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD1343-DM-006",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0027",
+      "row_index": 47,
+      "csv_line": 49,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-02-23",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 47
+    },
+    {
+      "error_id": "INJ-SD1343-DM-007",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0073",
+      "row_index": 35,
+      "csv_line": 37,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-02-20",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 35
+    },
+    {
+      "error_id": "INJ-SD1343-DM-008",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0010",
+      "row_index": 56,
+      "csv_line": 58,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-03-07",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 56
+    },
+    {
+      "error_id": "INJ-SD1343-DM-009",
+      "rule_id": "SD1343",
+      "rule_message": "Missing value for RFXSTDTC, when subject is treated",
+      "category": "DTC1",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0014",
+      "row_index": 88,
+      "csv_line": 90,
+      "seq_value": null,
+      "variables_modified": {
+        "RFXSTDTC": {
+          "original": "2024-04-28",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 88
+    },
+    {
+      "error_id": "INJ-SD1334-DM-001",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0017",
+      "row_index": 58,
+      "csv_line": 60,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-07",
+          "injected": "2024-04-02"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 58
+    },
+    {
+      "error_id": "INJ-SD1334-DM-002",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0082",
+      "row_index": 75,
+      "csv_line": 77,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-13",
+          "injected": "2024-04-18"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 75
+    },
+    {
+      "error_id": "INJ-SD1334-DM-003",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0042",
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-01-24",
+          "injected": "2024-02-07"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-SD1334-DM-004",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0064",
+      "row_index": 72,
+      "csv_line": 74,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-04-13",
+          "injected": "2024-05-17"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 72
+    },
+    {
+      "error_id": "INJ-SD1334-DM-005",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0052",
+      "row_index": 6,
+      "csv_line": 8,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-01-25",
+          "injected": "2024-02-14"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6
+    },
+    {
+      "error_id": "INJ-SD1334-DM-006",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-ESP_SITE01-0065",
+      "row_index": 25,
+      "csv_line": 27,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-04-06",
+          "injected": "2024-05-09"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 25
+    },
+    {
+      "error_id": "INJ-SD1334-DM-007",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0066",
+      "row_index": 67,
+      "csv_line": 69,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-02-20",
+          "injected": "2024-03-13"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 67
+    },
+    {
+      "error_id": "INJ-SD1334-DM-008",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0086",
+      "row_index": 44,
+      "csv_line": 46,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-13",
+          "injected": "2024-04-15"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 44
+    },
+    {
+      "error_id": "INJ-SD1334-DM-009",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0063",
+      "row_index": 34,
+      "csv_line": 36,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-02-11",
+          "injected": "2024-03-15"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 34
+    },
+    {
+      "error_id": "INJ-SD1334-DM-010",
+      "rule_id": "SD1334",
+      "rule_message": "RFICDTC is after RFSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0079",
+      "row_index": 96,
+      "csv_line": 98,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-02-25",
+          "injected": "2024-03-22"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 96
+    },
+    {
+      "error_id": "INJ-SD1335-DM-003",
+      "rule_id": "SD1335",
+      "rule_message": "RFICDTC is after RFXSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0054",
+      "row_index": 71,
+      "csv_line": 73,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-23",
+          "injected": "2024-04-26"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 71
+    },
+    {
+      "error_id": "INJ-SD1335-DM-004",
+      "rule_id": "SD1335",
+      "rule_message": "RFICDTC is after RFXSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0036",
+      "row_index": 14,
+      "csv_line": 16,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-28",
+          "injected": "2024-05-07"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD1335-DM-005",
+      "rule_id": "SD1335",
+      "rule_message": "RFICDTC is after RFXSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0068",
+      "row_index": 94,
+      "csv_line": 96,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-13",
+          "injected": "2024-04-03"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 94
+    },
+    {
+      "error_id": "INJ-SD1335-DM-006",
+      "rule_id": "SD1335",
+      "rule_message": "RFICDTC is after RFXSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0002",
+      "row_index": 87,
+      "csv_line": 89,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-04-14",
+          "injected": "2024-05-19"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 87
+    },
+    {
+      "error_id": "INJ-SD1335-DM-008",
+      "rule_id": "SD1335",
+      "rule_message": "RFICDTC is after RFXSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0083",
+      "row_index": 49,
+      "csv_line": 51,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-02-22",
+          "injected": "2024-03-09"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 49
+    },
+    {
+      "error_id": "INJ-SD1335-DM-010",
+      "rule_id": "SD1335",
+      "rule_message": "RFICDTC is after RFXSTDTC",
+      "category": "DTC1",
+      "primitive": "invert_date_order",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0046",
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": null,
+      "variables_modified": {
+        "RFICDTC": {
+          "original": "2024-03-23",
+          "injected": "2024-04-18"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD1349-DM-001",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0030",
+      "row_index": 30,
+      "csv_line": 32,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 30
+    },
+    {
+      "error_id": "INJ-SD1349-DM-002",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0041",
+      "row_index": 82,
+      "csv_line": 84,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 82
+    },
+    {
+      "error_id": "INJ-SD1349-DM-003",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0075",
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD1349-DM-004",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0070",
+      "row_index": 53,
+      "csv_line": 55,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 53
+    },
+    {
+      "error_id": "INJ-SD1349-DM-005",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0026",
+      "row_index": 62,
+      "csv_line": 64,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 62
+    },
+    {
+      "error_id": "INJ-SD1349-DM-006",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0037",
+      "row_index": 63,
+      "csv_line": 65,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 63
+    },
+    {
+      "error_id": "INJ-SD1349-DM-007",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0023",
+      "row_index": 90,
+      "csv_line": 92,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 90
+    },
+    {
+      "error_id": "INJ-SD1349-DM-008",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0088",
+      "row_index": 21,
+      "csv_line": 23,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 21
+    },
+    {
+      "error_id": "INJ-SD1349-DM-009",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0077",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1349-DM-010",
+      "rule_id": "SD1349",
+      "rule_message": "Inconsistent STUDYID",
+      "category": "DM01",
+      "primitive": "set_invalid_value",
+      "domain": "DM",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0042",
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": null,
+      "variables_modified": {
+        "STUDYID": {
+          "original": "MS200095-0022-VISION",
+          "injected": "WRONG_STUDY"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    }
+  ],
+  "summary_by_rule": {
+    "SD2005": 1,
+    "SD1366": 1,
+    "SD1373": 1,
+    "SD1342": 9,
+    "SD1343": 9,
+    "SD1334": 10,
+    "SD1335": 6,
+    "SD1349": 10
+  },
+  "summary_by_category": {
+    "DTC1": 37,
+    "DM01": 10
+  },
+  "summary_by_domain": {
+    "DM": 47
+  },
+  "summary_status": {
+    "injected": 47,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

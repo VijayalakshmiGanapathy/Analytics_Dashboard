@@ -1,0 +1,895 @@
+{
+  "generator_version": "2.0",
+  "sdtmig_version": "3.4",
+  "generated_at": "2026-07-25T11:26:41.943358+00:00",
+  "study_id": "021IGAN17001",
+  "protocol_name": "nephrology_igan",
+  "seed": 1,
+  "subjects": {
+    "total_generated": 100,
+    "enrolled": 75,
+    "screen_failures": 25,
+    "completed": 40,
+    "deaths": 0,
+    "total_adverse_events": 1840
+  },
+  "arms": [
+    {
+      "armcd": "SPARSENTAN",
+      "arm": "Sparsentan 400 mg QD (target dose)",
+      "type": "",
+      "n_randomized": 35,
+      "n_completed": 16,
+      "n_discontinued": 19,
+      "discontinuation_reasons": {
+        "ADVERSE EVENT": 17,
+        "LOST TO FOLLOW-UP": 1,
+        "PHYSICIAN DECISION": 1
+      },
+      "mean_exposure_days": 360.8,
+      "total_aes": 920,
+      "ae_rate_per_subject": 26.3,
+      "subjects_with_ae": 34,
+      "serious_ae_count": 162
+    },
+    {
+      "armcd": "IRBESARTAN",
+      "arm": "Irbesartan 300 mg QD (active control)",
+      "type": "",
+      "n_randomized": 40,
+      "n_completed": 24,
+      "n_discontinued": 16,
+      "discontinuation_reasons": {
+        "ADVERSE EVENT": 11,
+        "LOST TO FOLLOW-UP": 3,
+        "WITHDRAWAL BY SUBJECT": 1,
+        "PHYSICIAN DECISION": 1
+      },
+      "mean_exposure_days": 379.3,
+      "total_aes": 920,
+      "ae_rate_per_subject": 23.0,
+      "subjects_with_ae": 39,
+      "serious_ae_count": 164
+    }
+  ],
+  "sites": [
+    {
+      "siteid": "AUS_SITE01",
+      "n_subjects": 1,
+      "n_enrolled": 0,
+      "n_screen_failures": 1,
+      "country": "AUS",
+      "investigator": "Dr. Investigator AUS_SITE01",
+      "n_completed": 0,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "CAN_SITE01",
+      "n_subjects": 10,
+      "n_enrolled": 9,
+      "n_screen_failures": 1,
+      "country": "CAN",
+      "investigator": "Dr. Investigator CAN_SITE01",
+      "n_completed": 4,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "CHN_SITE01",
+      "n_subjects": 1,
+      "n_enrolled": 0,
+      "n_screen_failures": 1,
+      "country": "CHN",
+      "investigator": "Dr. Investigator CHN_SITE01",
+      "n_completed": 0,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "CHN_SITE02",
+      "n_subjects": 3,
+      "n_enrolled": 3,
+      "n_screen_failures": 0,
+      "country": "CHN",
+      "investigator": "Dr. Investigator CHN_SITE02",
+      "n_completed": 2,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "DEU_SITE01",
+      "n_subjects": 9,
+      "n_enrolled": 6,
+      "n_screen_failures": 3,
+      "country": "DEU",
+      "investigator": "Dr. Investigator DEU_SITE01",
+      "n_completed": 1,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "ESP_SITE01",
+      "n_subjects": 7,
+      "n_enrolled": 4,
+      "n_screen_failures": 3,
+      "country": "ESP",
+      "investigator": "Dr. Investigator ESP_SITE01",
+      "n_completed": 1,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "FRA_SITE01",
+      "n_subjects": 4,
+      "n_enrolled": 3,
+      "n_screen_failures": 1,
+      "country": "FRA",
+      "investigator": "Dr. Investigator FRA_SITE01",
+      "n_completed": 1,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "GBR_SITE01",
+      "n_subjects": 7,
+      "n_enrolled": 4,
+      "n_screen_failures": 3,
+      "country": "GBR",
+      "investigator": "Dr. Investigator GBR_SITE01",
+      "n_completed": 4,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "ITA_SITE01",
+      "n_subjects": 8,
+      "n_enrolled": 7,
+      "n_screen_failures": 1,
+      "country": "ITA",
+      "investigator": "Dr. Investigator ITA_SITE01",
+      "n_completed": 3,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "JPN_SITE01",
+      "n_subjects": 7,
+      "n_enrolled": 5,
+      "n_screen_failures": 2,
+      "country": "JPN",
+      "investigator": "Dr. Investigator JPN_SITE01",
+      "n_completed": 4,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "JPN_SITE02",
+      "n_subjects": 3,
+      "n_enrolled": 2,
+      "n_screen_failures": 1,
+      "country": "JPN",
+      "investigator": "Dr. Investigator JPN_SITE02",
+      "n_completed": 2,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "KOR_SITE01",
+      "n_subjects": 7,
+      "n_enrolled": 5,
+      "n_screen_failures": 2,
+      "country": "KOR",
+      "investigator": "Dr. Investigator KOR_SITE01",
+      "n_completed": 2,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "USA_SITE01",
+      "n_subjects": 14,
+      "n_enrolled": 11,
+      "n_screen_failures": 3,
+      "country": "USA",
+      "investigator": "Dr. Investigator USA_SITE01",
+      "n_completed": 7,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "USA_SITE02",
+      "n_subjects": 11,
+      "n_enrolled": 8,
+      "n_screen_failures": 3,
+      "country": "USA",
+      "investigator": "Dr. Investigator USA_SITE02",
+      "n_completed": 4,
+      "n_deaths": 0
+    },
+    {
+      "siteid": "USA_SITE03",
+      "n_subjects": 8,
+      "n_enrolled": 8,
+      "n_screen_failures": 0,
+      "country": "USA",
+      "investigator": "Dr. Investigator USA_SITE03",
+      "n_completed": 5,
+      "n_deaths": 0
+    }
+  ],
+  "domains": {
+    "AE": {
+      "record_count": 1840,
+      "variable_count": 36,
+      "file": "ae.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "AESEQ",
+        "AELNKID",
+        "AETERM",
+        "AELLT",
+        "AELLTCD",
+        "AEDECOD",
+        "AEPTCD",
+        "AEHLT",
+        "AEHLTCD",
+        "AEHLGT",
+        "AEHLGTCD",
+        "AEBODSYS",
+        "AEBDSYCD",
+        "AESOC",
+        "AESOCCD",
+        "AESEV",
+        "AESER",
+        "AEACN",
+        "AEREL",
+        "AEOUT",
+        "AESCONG",
+        "AESDISAB",
+        "AESDTH",
+        "AESHOSP",
+        "AESLIFE",
+        "AESMIE",
+        "AECONTRT",
+        "EPOCH",
+        "AESTDTC",
+        "AEENDTC",
+        "AESTDY",
+        "AEENDY",
+        "AEENRF"
+      ]
+    },
+    "CM": {
+      "record_count": 860,
+      "variable_count": 17,
+      "file": "cm.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "CMSEQ",
+        "CMTRT",
+        "CMDECOD",
+        "CMCAT",
+        "CMINDC",
+        "CMDOSE",
+        "CMDOSU",
+        "CMDOSFRQ",
+        "CMROUTE",
+        "EPOCH",
+        "CMSTDTC",
+        "CMENDTC",
+        "CMSTDY",
+        "CMENDY"
+      ]
+    },
+    "CO": {
+      "record_count": 13,
+      "variable_count": 11,
+      "file": "co.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "RDOMAIN",
+        "USUBJID",
+        "COSEQ",
+        "IDVAR",
+        "IDVARVAL",
+        "COREF",
+        "COVAL",
+        "CODTC",
+        "CODY"
+      ]
+    },
+    "DA": {
+      "record_count": 84258,
+      "variable_count": 16,
+      "file": "da.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "DASEQ",
+        "DATESTCD",
+        "DATEST",
+        "DAORRES",
+        "DAORRESU",
+        "DASTRESC",
+        "DASTRESN",
+        "DASTRESU",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "DADTC",
+        "DADY"
+      ]
+    },
+    "DM": {
+      "record_count": 100,
+      "variable_count": 27,
+      "file": "dm.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "SUBJID",
+        "RFSTDTC",
+        "RFENDTC",
+        "RFXSTDTC",
+        "RFXENDTC",
+        "RFICDTC",
+        "RFPENDTC",
+        "DTHDTC",
+        "DTHFL",
+        "SITEID",
+        "INVNAM",
+        "BRTHDTC",
+        "AGE",
+        "AGEU",
+        "SEX",
+        "RACE",
+        "ETHNIC",
+        "ARMCD",
+        "ARM",
+        "ACTARMCD",
+        "ACTARM",
+        "ARMNRS",
+        "ACTARMUD",
+        "COUNTRY"
+      ]
+    },
+    "DS": {
+      "record_count": 275,
+      "variable_count": 10,
+      "file": "ds.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "DSSEQ",
+        "DSTERM",
+        "DSDECOD",
+        "DSCAT",
+        "EPOCH",
+        "DSSTDTC",
+        "DSSTDY"
+      ]
+    },
+    "DV": {
+      "record_count": 2115,
+      "variable_count": 11,
+      "file": "dv.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "DVSEQ",
+        "DVTERM",
+        "DVDECOD",
+        "DVCAT",
+        "DVSCAT",
+        "EPOCH",
+        "DVSTDTC",
+        "DVSTDY"
+      ]
+    },
+    "EC": {
+      "record_count": 28086,
+      "variable_count": 23,
+      "file": "ec.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "ECSEQ",
+        "ECTRT",
+        "ECMOOD",
+        "ECPRESP",
+        "ECOCCUR",
+        "ECSTAT",
+        "ECREASND",
+        "ECDOSE",
+        "ECDOSTXT",
+        "ECDOSU",
+        "ECDOSFRM",
+        "ECDOSFRQ",
+        "ECROUTE",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "ECSTDTC",
+        "ECENDTC",
+        "ECSTDY",
+        "ECENDY"
+      ]
+    },
+    "EX": {
+      "record_count": 311,
+      "variable_count": 15,
+      "file": "ex.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "EXSEQ",
+        "EXTRT",
+        "EXDOSE",
+        "EXDOSU",
+        "EXDOSFRM",
+        "EXDOSFRQ",
+        "EXROUTE",
+        "EPOCH",
+        "EXSTDTC",
+        "EXENDTC",
+        "EXSTDY",
+        "EXENDY"
+      ]
+    },
+    "HO": {
+      "record_count": 212,
+      "variable_count": 12,
+      "file": "ho.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "HOSEQ",
+        "HOTERM",
+        "HODECOD",
+        "HOCAT",
+        "EPOCH",
+        "HOSTDTC",
+        "HOENDTC",
+        "HOSTDY",
+        "HOENDY"
+      ]
+    },
+    "IE": {
+      "record_count": 25,
+      "variable_count": 14,
+      "file": "ie.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "IESEQ",
+        "IETESTCD",
+        "IETEST",
+        "IECAT",
+        "IEORRES",
+        "IESTRESC",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "IEDTC",
+        "IEDY"
+      ]
+    },
+    "LB": {
+      "record_count": 4683,
+      "variable_count": 26,
+      "file": "lb.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "LBSEQ",
+        "LBTESTCD",
+        "LBTEST",
+        "LBCAT",
+        "LBORRES",
+        "LBORRESU",
+        "LBORNRLO",
+        "LBORNRHI",
+        "LBSTRESC",
+        "LBSTRESN",
+        "LBSTRESU",
+        "LBSTNRLO",
+        "LBSTNRHI",
+        "LBNRIND",
+        "LBSTAT",
+        "LBLOBXFL",
+        "LBBLFL",
+        "LBTOXGR",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "LBDTC",
+        "LBDY"
+      ]
+    },
+    "MH": {
+      "record_count": 243,
+      "variable_count": 15,
+      "file": "mh.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "MHSEQ",
+        "MHTERM",
+        "MHDECOD",
+        "MHCAT",
+        "MHSCAT",
+        "MHBODSYS",
+        "EPOCH",
+        "MHSTDTC",
+        "MHENDTC",
+        "MHSTDY",
+        "MHENDY",
+        "MHENRF"
+      ]
+    },
+    "PE": {
+      "record_count": 1500,
+      "variable_count": 13,
+      "file": "pe.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "PESEQ",
+        "PETESTCD",
+        "PETEST",
+        "PEORRES",
+        "PESTRESC",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "PEDTC",
+        "PEDY"
+      ]
+    },
+    "RELREC": {
+      "record_count": 1604,
+      "variable_count": 7,
+      "file": "relrec.csv",
+      "variables": [
+        "STUDYID",
+        "RDOMAIN",
+        "USUBJID",
+        "IDVAR",
+        "IDVARVAL",
+        "RELTYPE",
+        "RELID"
+      ]
+    },
+    "SC": {
+      "record_count": 340,
+      "variable_count": 13,
+      "file": "sc.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "SCSEQ",
+        "SCTESTCD",
+        "SCTEST",
+        "SCCAT",
+        "SCORRES",
+        "SCSTRESC",
+        "SCSTRESN",
+        "SCSTRESU",
+        "SCDTC",
+        "SCDY"
+      ]
+    },
+    "SE": {
+      "record_count": 190,
+      "variable_count": 11,
+      "file": "se.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "SESEQ",
+        "ETCD",
+        "ELEMENT",
+        "EPOCH",
+        "SESTDTC",
+        "SEENDTC",
+        "SESTDY",
+        "SEENDY"
+      ]
+    },
+    "SS": {
+      "record_count": 75,
+      "variable_count": 14,
+      "file": "ss.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "SSSEQ",
+        "SSTESTCD",
+        "SSTEST",
+        "SSCAT",
+        "SSORRES",
+        "SSSTRESC",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "SSDTC",
+        "SSDY"
+      ]
+    },
+    "SU": {
+      "record_count": 225,
+      "variable_count": 20,
+      "file": "su.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "SUSEQ",
+        "SUTRT",
+        "SUDECOD",
+        "SUCAT",
+        "SUSCAT",
+        "SUPRESP",
+        "SUOCCUR",
+        "SUSTAT",
+        "SUDOSE",
+        "SUDOSU",
+        "SUDOSFRQ",
+        "EPOCH",
+        "SUSTDTC",
+        "SUENDTC",
+        "SUSTDY",
+        "SUENDY",
+        "SUENRF"
+      ]
+    },
+    "SUPPAE": {
+      "record_count": 1840,
+      "variable_count": 10,
+      "file": "suppae.csv",
+      "variables": [
+        "STUDYID",
+        "RDOMAIN",
+        "USUBJID",
+        "IDVAR",
+        "IDVARVAL",
+        "QNAM",
+        "QLABEL",
+        "QVAL",
+        "QORIG",
+        "QEVAL"
+      ]
+    },
+    "SV": {
+      "record_count": 779,
+      "variable_count": 14,
+      "file": "sv.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "SVSEQ",
+        "VISITNUM",
+        "VISIT",
+        "SVPRESP",
+        "SVOCCUR",
+        "VISITDY",
+        "EPOCH",
+        "SVSTDTC",
+        "SVENDTC",
+        "SVSTDY",
+        "SVENDY"
+      ]
+    },
+    "TA": {
+      "record_count": 6,
+      "variable_count": 10,
+      "file": "ta.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "ARMCD",
+        "ARM",
+        "TAETORD",
+        "ETCD",
+        "ELEMENT",
+        "TABRANCH",
+        "TATRANS",
+        "EPOCH"
+      ]
+    },
+    "TE": {
+      "record_count": 3,
+      "variable_count": 7,
+      "file": "te.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "ETCD",
+        "ELEMENT",
+        "TESTRL",
+        "TEENRL",
+        "TEDUR"
+      ]
+    },
+    "TI": {
+      "record_count": 10,
+      "variable_count": 8,
+      "file": "ti.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "IETESTCD",
+        "IETEST",
+        "IECAT",
+        "IESCAT",
+        "TIRL",
+        "TIVERS"
+      ]
+    },
+    "TS": {
+      "record_count": 46,
+      "variable_count": 11,
+      "file": "ts.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "TSSEQ",
+        "TSGRPID",
+        "TSPARMCD",
+        "TSPARM",
+        "TSVAL",
+        "TSVALNF",
+        "TSVALCD",
+        "TSVCDREF",
+        "TSVCDVER"
+      ]
+    },
+    "TV": {
+      "record_count": 26,
+      "variable_count": 9,
+      "file": "tv.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "VISITNUM",
+        "VISIT",
+        "VISITDY",
+        "ARMCD",
+        "ARM",
+        "TVSTRL",
+        "TVENRL"
+      ]
+    },
+    "VS": {
+      "record_count": 5455,
+      "variable_count": 25,
+      "file": "vs.csv",
+      "variables": [
+        "STUDYID",
+        "DOMAIN",
+        "USUBJID",
+        "VSSEQ",
+        "VSTESTCD",
+        "VSTEST",
+        "VSORRES",
+        "VSORRESU",
+        "VSSTRESC",
+        "VSSTRESN",
+        "VSSTRESU",
+        "VSSTAT",
+        "VSLOBXFL",
+        "VSBLFL",
+        "VSDRVFL",
+        "VISITNUM",
+        "VISIT",
+        "EPOCH",
+        "VSDTC",
+        "VSDY",
+        "VSTPT",
+        "VSTPTNUM",
+        "VSELTM",
+        "VSTPTREF",
+        "VSRFTDTC"
+      ]
+    }
+  },
+  "disposition_flow": {
+    "nodes": [
+      "SCREENED",
+      "ENROLLED",
+      "SCREEN FAILURE",
+      "COMPLETED",
+      "ADVERSE EVENT",
+      "LOST TO FOLLOW-UP",
+      "PHYSICIAN DECISION",
+      "WITHDRAWAL BY SUBJECT"
+    ],
+    "links": [
+      {
+        "source": "SCREENED",
+        "target": "ENROLLED",
+        "value": 75
+      },
+      {
+        "source": "SCREENED",
+        "target": "SCREEN FAILURE",
+        "value": 25
+      },
+      {
+        "source": "ENROLLED",
+        "target": "COMPLETED",
+        "value": 40
+      },
+      {
+        "source": "ENROLLED",
+        "target": "ADVERSE EVENT",
+        "value": 28
+      },
+      {
+        "source": "ENROLLED",
+        "target": "LOST TO FOLLOW-UP",
+        "value": 4
+      },
+      {
+        "source": "ENROLLED",
+        "target": "PHYSICIAN DECISION",
+        "value": 2
+      },
+      {
+        "source": "ENROLLED",
+        "target": "WITHDRAWAL BY SUBJECT",
+        "value": 1
+      }
+    ]
+  },
+  "config_snapshot": {
+    "study_id": "021IGAN17001",
+    "phase": "3",
+    "n_subjects_default": 380,
+    "demographics": {
+      "age_min": 18,
+      "age_max": 75,
+      "sex_distribution": {
+        "M": 0.62,
+        "F": 0.38
+      },
+      "race_distribution": {
+        "WHITE": 0.55,
+        "ASIAN": 0.3,
+        "BLACK OR AFRICAN AMERICAN": 0.05,
+        "OTHER": 0.1
+      }
+    },
+    "enabled_domains": [
+      "DM",
+      "AE",
+      "DS",
+      "EX",
+      "EC",
+      "CM",
+      "MH",
+      "SE",
+      "SV",
+      "VS",
+      "LB",
+      "IE",
+      "PE",
+      "DA",
+      "DD",
+      "HO",
+      "DV",
+      "SC",
+      "SU",
+      "SS",
+      "CO",
+      "SUPPAE"
+    ]
+  }
+}

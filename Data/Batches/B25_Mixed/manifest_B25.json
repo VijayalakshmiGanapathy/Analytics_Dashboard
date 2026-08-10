@@ -1,0 +1,2787 @@
+{
+  "generated_at": "2026-07-25T17:45:36.876813",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_fltpbr56",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 8,
+  "rules_skipped": 0,
+  "rules_injected": 8,
+  "total_mutations": 114,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1222-TS-001",
+      "rule_id": "SD1222",
+      "rule_message": "Multiple PLANSUB records",
+      "category": "TS02I1/TS02V1",
+      "primitive": "duplicate_record",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 45,
+      "csv_line": 47,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['TSPARMCD']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1312-TS-001",
+      "rule_id": "SD1312",
+      "rule_message": "TSVAL is missing for the PCLAS Trial Summary Parameter, when STYPE parameter equals 'INTERVENTIONAL'",
+      "category": "TS01",
+      "primitive": "blank_field",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 20,
+      "csv_line": 22,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "MONOCLONAL ANTIBODY",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 20
+    },
+    {
+      "error_id": "INJ-SD2211-TS-001",
+      "rule_id": "SD2211",
+      "rule_message": "Missing TDIGRP Trial Summary Parameter",
+      "category": "TS02I1/TS02V1",
+      "primitive": "delete_row",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TDIGRP",
+          "injected": "(row deleted)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD2240-TS-001",
+      "rule_id": "SD2240",
+      "rule_message": "Invalid TSVCDREF value for INDIC",
+      "category": "TS03",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVCDREF": {
+          "original": "SNOMED",
+          "injected": "INVALID_REF"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 10
+    },
+    {
+      "error_id": "INJ-SD2246-TS-001",
+      "rule_id": "SD2246",
+      "rule_message": "Invalid TSVAL value for NARMS",
+      "category": "TS03",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 14,
+      "csv_line": 16,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "2",
+          "injected": "INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD0089-TE-001",
+      "rule_id": "SD0089",
+      "rule_message": "Missing values for TEENRL and TEDUR",
+      "category": "TD01",
+      "primitive": "blank_field",
+      "domain": "TE",
+      "usubjid": null,
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": null,
+      "variables_modified": {
+        "TEENRL": {
+          "original": "Day +28 post-last-dose",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD0089-TE-001",
+      "rule_id": "SD0089",
+      "rule_message": "Missing values for TEENRL and TEDUR",
+      "category": "TD01",
+      "primitive": "blank_field",
+      "domain": "TE",
+      "usubjid": null,
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": null,
+      "variables_modified": {
+        "TEDUR": {
+          "original": "P28D",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD1353-LB-001",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-CAN_SITE01-0058",
+      "row_index": 300,
+      "csv_line": 302,
+      "seq_value": "35",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.35",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 300
+    },
+    {
+      "error_id": "INJ-SD1353-LB-002",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0098",
+      "row_index": 3594,
+      "csv_line": 3596,
+      "seq_value": "25",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.93",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3594
+    },
+    {
+      "error_id": "INJ-SD1353-LB-003",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-CHN_SITE02-0002",
+      "row_index": 602,
+      "csv_line": 604,
+      "seq_value": "50",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "14.92",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 602
+    },
+    {
+      "error_id": "INJ-SD1353-LB-004",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-JPN_SITE02-0019",
+      "row_index": 2592,
+      "csv_line": 2594,
+      "seq_value": "66",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "95.38",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2592
+    },
+    {
+      "error_id": "INJ-SD1353-LB-005",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE03-0042",
+      "row_index": 4186,
+      "csv_line": 4188,
+      "seq_value": "8",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "20.02",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4186
+    },
+    {
+      "error_id": "INJ-SD1353-LB-006",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0014",
+      "row_index": 3657,
+      "csv_line": 3659,
+      "seq_value": "11",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.36",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3657
+    },
+    {
+      "error_id": "INJ-SD1353-LB-007",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-CAN_SITE01-0058",
+      "row_index": 319,
+      "csv_line": 321,
+      "seq_value": "54",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "117.87",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 319
+    },
+    {
+      "error_id": "INJ-SD1353-LB-008",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0074",
+      "row_index": 3842,
+      "csv_line": 3844,
+      "seq_value": "14",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "6.49",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3842
+    },
+    {
+      "error_id": "INJ-SD1353-LB-009",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-DEU_SITE01-0056",
+      "row_index": 946,
+      "csv_line": 948,
+      "seq_value": "23",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "16.89",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 946
+    },
+    {
+      "error_id": "INJ-SD1353-LB-010",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-GBR_SITE01-0044",
+      "row_index": 1732,
+      "csv_line": 1734,
+      "seq_value": "88",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.27",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1732
+    },
+    {
+      "error_id": "INJ-SD1353-LB-011",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0040",
+      "row_index": 3278,
+      "csv_line": 3280,
+      "seq_value": "80",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "92.61",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3278
+    },
+    {
+      "error_id": "INJ-SD1353-LB-012",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0035",
+      "row_index": 3178,
+      "csv_line": 3180,
+      "seq_value": "43",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "19.1",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3178
+    },
+    {
+      "error_id": "INJ-SD1353-LB-013",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0093",
+      "row_index": 3564,
+      "csv_line": 3566,
+      "seq_value": "79",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "25.68",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3564
+    },
+    {
+      "error_id": "INJ-SD1353-LB-014",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0090",
+      "row_index": 3988,
+      "csv_line": 3990,
+      "seq_value": "27",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "351.96",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3988
+    },
+    {
+      "error_id": "INJ-SD1353-LB-015",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0009",
+      "row_index": 3037,
+      "csv_line": 3039,
+      "seq_value": "7",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "5.79",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3037
+    },
+    {
+      "error_id": "INJ-SD1353-LB-016",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0090",
+      "row_index": 4013,
+      "csv_line": 4015,
+      "seq_value": "52",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "105.08",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4013
+    },
+    {
+      "error_id": "INJ-SD1353-LB-017",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE03-0072",
+      "row_index": 4527,
+      "csv_line": 4529,
+      "seq_value": "27",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "301.57",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4527
+    },
+    {
+      "error_id": "INJ-SD1353-LB-018",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-DEU_SITE01-0053",
+      "row_index": 857,
+      "csv_line": 859,
+      "seq_value": "53",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.13",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 857
+    },
+    {
+      "error_id": "INJ-SD1353-LB-019",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-JPN_SITE02-0019",
+      "row_index": 2546,
+      "csv_line": 2548,
+      "seq_value": "20",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "277.37",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2546
+    },
+    {
+      "error_id": "INJ-SD1353-LB-020",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ESP_SITE01-0073",
+      "row_index": 1068,
+      "csv_line": 1070,
+      "seq_value": "5",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "140.24",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1068
+    },
+    {
+      "error_id": "INJ-SD1353-LB-021",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-JPN_SITE01-0049",
+      "row_index": 2335,
+      "csv_line": 2337,
+      "seq_value": "68",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "139.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2335
+    },
+    {
+      "error_id": "INJ-SD1353-LB-022",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-KOR_SITE01-0036",
+      "row_index": 2956,
+      "csv_line": 2958,
+      "seq_value": "24",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "111.91",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2956
+    },
+    {
+      "error_id": "INJ-SD1353-LB-023",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0016",
+      "row_index": 1882,
+      "csv_line": 1884,
+      "seq_value": "84",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "9.02",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1882
+    },
+    {
+      "error_id": "INJ-SD1353-LB-024",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-DEU_SITE01-0037",
+      "row_index": 782,
+      "csv_line": 784,
+      "seq_value": "13",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "140.65",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 782
+    },
+    {
+      "error_id": "INJ-SD1353-LB-025",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-CAN_SITE01-0079",
+      "row_index": 442,
+      "csv_line": 444,
+      "seq_value": "30",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "10.88",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 442
+    },
+    {
+      "error_id": "INJ-SD1353-LB-026",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0097",
+      "row_index": 4151,
+      "csv_line": 4153,
+      "seq_value": "22",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "20.32",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4151
+    },
+    {
+      "error_id": "INJ-SD1353-LB-027",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0054",
+      "row_index": 2096,
+      "csv_line": 2098,
+      "seq_value": "39",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.2",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2096
+    },
+    {
+      "error_id": "INJ-SD1353-LB-028",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0051",
+      "row_index": 2011,
+      "csv_line": 2013,
+      "seq_value": "31",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "97.63",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2011
+    },
+    {
+      "error_id": "INJ-SD1353-LB-029",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0048",
+      "row_index": 3335,
+      "csv_line": 3337,
+      "seq_value": "53",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.81",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3335
+    },
+    {
+      "error_id": "INJ-SD1353-LB-030",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-CAN_SITE01-0076",
+      "row_index": 405,
+      "csv_line": 407,
+      "seq_value": "63",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "3.79",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 405
+    },
+    {
+      "error_id": "INJ-SD1353-LB-031",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE03-0072",
+      "row_index": 4539,
+      "csv_line": 4541,
+      "seq_value": "39",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.29",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4539
+    },
+    {
+      "error_id": "INJ-SD1353-LB-032",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0093",
+      "row_index": 3547,
+      "csv_line": 3549,
+      "seq_value": "62",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "224.73",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3547
+    },
+    {
+      "error_id": "INJ-SD1353-LB-033",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0054",
+      "row_index": 2086,
+      "csv_line": 2088,
+      "seq_value": "29",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "15.07",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2086
+    },
+    {
+      "error_id": "INJ-SD1353-LB-034",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0093",
+      "row_index": 3539,
+      "csv_line": 3541,
+      "seq_value": "54",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "152.16",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3539
+    },
+    {
+      "error_id": "INJ-SD1353-LB-035",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-GBR_SITE01-0044",
+      "row_index": 1663,
+      "csv_line": 1665,
+      "seq_value": "19",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "137.75",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1663
+    },
+    {
+      "error_id": "INJ-SD1353-LB-036",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0089",
+      "row_index": 3421,
+      "csv_line": 3423,
+      "seq_value": "20",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "122.4",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3421
+    },
+    {
+      "error_id": "INJ-SD1353-LB-037",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-JPN_SITE01-0062",
+      "row_index": 2391,
+      "csv_line": 2393,
+      "seq_value": "33",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "122.58",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2391
+    },
+    {
+      "error_id": "INJ-SD1353-LB-038",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0074",
+      "row_index": 3872,
+      "csv_line": 3874,
+      "seq_value": "44",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "33.19",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3872
+    },
+    {
+      "error_id": "INJ-SD1353-LB-039",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0014",
+      "row_index": 3664,
+      "csv_line": 3666,
+      "seq_value": "18",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.25",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3664
+    },
+    {
+      "error_id": "INJ-SD1353-LB-040",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0054",
+      "row_index": 2101,
+      "csv_line": 2103,
+      "seq_value": "44",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "21.23",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2101
+    },
+    {
+      "error_id": "INJ-SD1353-LB-041",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-FRA_SITE01-0060",
+      "row_index": 1301,
+      "csv_line": 1303,
+      "seq_value": "28",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "2.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1301
+    },
+    {
+      "error_id": "INJ-SD1353-LB-042",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0054",
+      "row_index": 2068,
+      "csv_line": 2070,
+      "seq_value": "11",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "4.17",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2068
+    },
+    {
+      "error_id": "INJ-SD1353-LB-043",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-CAN_SITE01-0079",
+      "row_index": 435,
+      "csv_line": 437,
+      "seq_value": "23",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "8.92",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 435
+    },
+    {
+      "error_id": "INJ-SD1353-LB-044",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0040",
+      "row_index": 3238,
+      "csv_line": 3240,
+      "seq_value": "40",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "141.71",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3238
+    },
+    {
+      "error_id": "INJ-SD1353-LB-045",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE01-0001",
+      "row_index": 3004,
+      "csv_line": 3006,
+      "seq_value": "30",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "22.01",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3004
+    },
+    {
+      "error_id": "INJ-SD1353-LB-046",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-ITA_SITE01-0051",
+      "row_index": 2037,
+      "csv_line": 2039,
+      "seq_value": "57",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "18.84",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2037
+    },
+    {
+      "error_id": "INJ-SD1353-LB-047",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0014",
+      "row_index": 3651,
+      "csv_line": 3653,
+      "seq_value": "5",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "158.41",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3651
+    },
+    {
+      "error_id": "INJ-SD1353-LB-048",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE03-0065",
+      "row_index": 4316,
+      "csv_line": 4318,
+      "seq_value": "47",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "142.59",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4316
+    },
+    {
+      "error_id": "INJ-SD1353-LB-049",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-USA_SITE02-0087",
+      "row_index": 3912,
+      "csv_line": 3914,
+      "seq_value": "14",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "7.97",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3912
+    },
+    {
+      "error_id": "INJ-SD1353-LB-050",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "LB",
+      "usubjid": "021IGAN17001-JPN_SITE01-0095",
+      "row_index": 2450,
+      "csv_line": 2452,
+      "seq_value": "8",
+      "variables_modified": {
+        "LBSTRESC": {
+          "original": "43.63",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2450
+    },
+    {
+      "error_id": "INJ-SD1353-SC-051",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "SC",
+      "usubjid": "021IGAN17001-USA_SITE03-0088",
+      "row_index": 338,
+      "csv_line": 340,
+      "seq_value": "4",
+      "variables_modified": {
+        "SCSTRESC": {
+          "original": "6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 338
+    },
+    {
+      "error_id": "INJ-SD1353-SC-052",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "SC",
+      "usubjid": "021IGAN17001-USA_SITE02-0057",
+      "row_index": 272,
+      "csv_line": 274,
+      "seq_value": "2",
+      "variables_modified": {
+        "SCSTRESC": {
+          "original": "20.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 272
+    },
+    {
+      "error_id": "INJ-SD1353-SC-053",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "SC",
+      "usubjid": "021IGAN17001-USA_SITE02-0014",
+      "row_index": 269,
+      "csv_line": 271,
+      "seq_value": "4",
+      "variables_modified": {
+        "SCSTRESC": {
+          "original": "24",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 269
+    },
+    {
+      "error_id": "INJ-SD1353-SC-054",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "SC",
+      "usubjid": "021IGAN17001-DEU_SITE01-0037",
+      "row_index": 63,
+      "csv_line": 65,
+      "seq_value": "4",
+      "variables_modified": {
+        "SCSTRESC": {
+          "original": "13",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 63
+    },
+    {
+      "error_id": "INJ-SD1353-SC-055",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "SC",
+      "usubjid": "021IGAN17001-CAN_SITE01-0008",
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": "2",
+      "variables_modified": {
+        "SCSTRESC": {
+          "original": "14.9",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD1353-SC-056",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "SC",
+      "usubjid": "021IGAN17001-USA_SITE03-0088",
+      "row_index": 336,
+      "csv_line": 338,
+      "seq_value": "2",
+      "variables_modified": {
+        "SCSTRESC": {
+          "original": "21.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 336
+    },
+    {
+      "error_id": "INJ-SD1353-VS-057",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ITA_SITE01-0077",
+      "row_index": 2483,
+      "csv_line": 2485,
+      "seq_value": "27",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "48.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2483
+    },
+    {
+      "error_id": "INJ-SD1353-VS-058",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ITA_SITE01-0051",
+      "row_index": 2371,
+      "csv_line": 2373,
+      "seq_value": "66",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "175.4",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2371
+    },
+    {
+      "error_id": "INJ-SD1353-VS-059",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE03-0065",
+      "row_index": 4998,
+      "csv_line": 5000,
+      "seq_value": "47",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "36.6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4998
+    },
+    {
+      "error_id": "INJ-SD1353-VS-060",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0096",
+      "row_index": 617,
+      "csv_line": 619,
+      "seq_value": "96",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "55.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 617
+    },
+    {
+      "error_id": "INJ-SD1353-VS-061",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-KOR_SITE01-0005",
+      "row_index": 3119,
+      "csv_line": 3121,
+      "seq_value": "19",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "154.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3119
+    },
+    {
+      "error_id": "INJ-SD1353-VS-062",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0026",
+      "row_index": 169,
+      "csv_line": 171,
+      "seq_value": "34",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "88.2",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 169
+    },
+    {
+      "error_id": "INJ-SD1353-VS-063",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE02-0090",
+      "row_index": 4659,
+      "csv_line": 4661,
+      "seq_value": "27",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "173.6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4659
+    },
+    {
+      "error_id": "INJ-SD1353-VS-064",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE01-0098",
+      "row_index": 4278,
+      "csv_line": 4280,
+      "seq_value": "101",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "13.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4278
+    },
+    {
+      "error_id": "INJ-SD1353-VS-065",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE01-0021",
+      "row_index": 3621,
+      "csv_line": 3623,
+      "seq_value": "52",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "60.9",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3621
+    },
+    {
+      "error_id": "INJ-SD1353-VS-066",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE02-0014",
+      "row_index": 4315,
+      "csv_line": 4317,
+      "seq_value": "34",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "69.5",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4315
+    },
+    {
+      "error_id": "INJ-SD1353-VS-067",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CHN_SITE02-0002",
+      "row_index": 686,
+      "csv_line": 688,
+      "seq_value": "61",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "17.1",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 686
+    },
+    {
+      "error_id": "INJ-SD1353-VS-068",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-KOR_SITE01-0036",
+      "row_index": 3445,
+      "csv_line": 3447,
+      "seq_value": "43",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "166.5",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3445
+    },
+    {
+      "error_id": "INJ-SD1353-VS-069",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-FRA_SITE01-0080",
+      "row_index": 1650,
+      "csv_line": 1652,
+      "seq_value": "86",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "122.7",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1650
+    },
+    {
+      "error_id": "INJ-SD1353-VS-070",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0076",
+      "row_index": 429,
+      "csv_line": 431,
+      "seq_value": "74",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "172.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 429
+    },
+    {
+      "error_id": "INJ-SD1353-VS-071",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0091",
+      "row_index": 3039,
+      "csv_line": 3041,
+      "seq_value": "18",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "61.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3039
+    },
+    {
+      "error_id": "INJ-SD1353-VS-072",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0019",
+      "row_index": 3003,
+      "csv_line": 3005,
+      "seq_value": "69",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "112.2",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3003
+    },
+    {
+      "error_id": "INJ-SD1353-VS-073",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-FRA_SITE01-0060",
+      "row_index": 1500,
+      "csv_line": 1502,
+      "seq_value": "7",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "36.6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1500
+    },
+    {
+      "error_id": "INJ-SD1353-VS-074",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0079",
+      "row_index": 490,
+      "csv_line": 492,
+      "seq_value": "48",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "71.1",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 490
+    },
+    {
+      "error_id": "INJ-SD1353-VS-075",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE02-0090",
+      "row_index": 4640,
+      "csv_line": 4642,
+      "seq_value": "8",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "78.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4640
+    },
+    {
+      "error_id": "INJ-SD1353-VS-076",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE01-0043",
+      "row_index": 2556,
+      "csv_line": 2558,
+      "seq_value": "5",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "15.7",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2556
+    },
+    {
+      "error_id": "INJ-SD1353-VS-077",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ITA_SITE01-0051",
+      "row_index": 2376,
+      "csv_line": 2378,
+      "seq_value": "71",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "62.9",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2376
+    },
+    {
+      "error_id": "INJ-SD1353-VS-078",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CHN_SITE02-0022",
+      "row_index": 752,
+      "csv_line": 754,
+      "seq_value": "39",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "36.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 752
+    },
+    {
+      "error_id": "INJ-SD1353-VS-079",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE03-0088",
+      "row_index": 5433,
+      "csv_line": 5435,
+      "seq_value": "75",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "183.8",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5433
+    },
+    {
+      "error_id": "INJ-SD1353-VS-080",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ITA_SITE01-0051",
+      "row_index": 2382,
+      "csv_line": 2384,
+      "seq_value": "77",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "106.9",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2382
+    },
+    {
+      "error_id": "INJ-SD1353-VS-081",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0058",
+      "row_index": 318,
+      "csv_line": 320,
+      "seq_value": "31",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "83.7",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 318
+    },
+    {
+      "error_id": "INJ-SD1353-VS-082",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE01-0009",
+      "row_index": 3545,
+      "csv_line": 3547,
+      "seq_value": "24",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "59.5",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3545
+    },
+    {
+      "error_id": "INJ-SD1353-VS-083",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE02-0087",
+      "row_index": 4629,
+      "csv_line": 4631,
+      "seq_value": "53",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "12.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4629
+    },
+    {
+      "error_id": "INJ-SD1353-VS-084",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0091",
+      "row_index": 3042,
+      "csv_line": 3044,
+      "seq_value": "21",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "15.7",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3042
+    },
+    {
+      "error_id": "INJ-SD1353-VS-085",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-FRA_SITE01-0080",
+      "row_index": 1598,
+      "csv_line": 1600,
+      "seq_value": "34",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "81.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1598
+    },
+    {
+      "error_id": "INJ-SD1353-VS-086",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-FRA_SITE01-0060",
+      "row_index": 1531,
+      "csv_line": 1533,
+      "seq_value": "38",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "130.6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1531
+    },
+    {
+      "error_id": "INJ-SD1353-VS-087",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ITA_SITE01-0046",
+      "row_index": 2224,
+      "csv_line": 2226,
+      "seq_value": "22",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "128.2",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2224
+    },
+    {
+      "error_id": "INJ-SD1353-VS-088",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0026",
+      "row_index": 189,
+      "csv_line": 191,
+      "seq_value": "54",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "123.8",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 189
+    },
+    {
+      "error_id": "INJ-SD1353-VS-089",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE03-0083",
+      "row_index": 5337,
+      "csv_line": 5339,
+      "seq_value": "67",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "166.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5337
+    },
+    {
+      "error_id": "INJ-SD1353-VS-090",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-CAN_SITE01-0026",
+      "row_index": 202,
+      "csv_line": 204,
+      "seq_value": "67",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "150.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 202
+    },
+    {
+      "error_id": "INJ-SD1353-VS-091",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ESP_SITE01-0073",
+      "row_index": 1271,
+      "csv_line": 1273,
+      "seq_value": "41",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "68.2",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1271
+    },
+    {
+      "error_id": "INJ-SD1353-VS-092",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE01-0093",
+      "row_index": 4149,
+      "csv_line": 4151,
+      "seq_value": "76",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "51.4",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4149
+    },
+    {
+      "error_id": "INJ-SD1353-VS-093",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-KOR_SITE01-0029",
+      "row_index": 3276,
+      "csv_line": 3278,
+      "seq_value": "80",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "94.3",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3276
+    },
+    {
+      "error_id": "INJ-SD1353-VS-094",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-GBR_SITE01-0039",
+      "row_index": 1890,
+      "csv_line": 1892,
+      "seq_value": "70",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "36.8",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1890
+    },
+    {
+      "error_id": "INJ-SD1353-VS-095",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ESP_SITE01-0033",
+      "row_index": 1164,
+      "csv_line": 1166,
+      "seq_value": "14",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "126.0",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1164
+    },
+    {
+      "error_id": "INJ-SD1353-VS-096",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE01-0049",
+      "row_index": 2736,
+      "csv_line": 2738,
+      "seq_value": "82",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "92.6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2736
+    },
+    {
+      "error_id": "INJ-SD1353-VS-097",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0091",
+      "row_index": 3078,
+      "csv_line": 3080,
+      "seq_value": "57",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "62.1",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3078
+    },
+    {
+      "error_id": "INJ-SD1353-VS-098",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE01-0098",
+      "row_index": 4219,
+      "csv_line": 4221,
+      "seq_value": "42",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "75.6",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4219
+    },
+    {
+      "error_id": "INJ-SD1353-VS-099",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE01-0021",
+      "row_index": 3612,
+      "csv_line": 3614,
+      "seq_value": "43",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "154.8",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3612
+    },
+    {
+      "error_id": "INJ-SD1353-VS-100",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-ESP_SITE01-0082",
+      "row_index": 1324,
+      "csv_line": 1326,
+      "seq_value": "39",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "37.4",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1324
+    },
+    {
+      "error_id": "INJ-SD1353-VS-101",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0091",
+      "row_index": 3064,
+      "csv_line": 3066,
+      "seq_value": "43",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "52.5",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3064
+    },
+    {
+      "error_id": "INJ-SD1353-VS-102",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE02-0068",
+      "row_index": 4472,
+      "csv_line": 4474,
+      "seq_value": "79",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "37.2",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4472
+    },
+    {
+      "error_id": "INJ-SD1353-VS-103",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE01-0062",
+      "row_index": 2758,
+      "csv_line": 2760,
+      "seq_value": "16",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "40.8",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2758
+    },
+    {
+      "error_id": "INJ-SD1353-VS-104",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0091",
+      "row_index": 3070,
+      "csv_line": 3072,
+      "seq_value": "49",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "61.1",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3070
+    },
+    {
+      "error_id": "INJ-SD1353-VS-105",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-JPN_SITE02-0019",
+      "row_index": 3004,
+      "csv_line": 3006,
+      "seq_value": "70",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "36.4",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3004
+    },
+    {
+      "error_id": "INJ-SD1353-VS-106",
+      "rule_id": "SD1353",
+      "rule_message": "--STRESC does not equal --ORRES when --STRESU is equal to --ORRESU",
+      "category": "FA2",
+      "primitive": "set_invalid_value",
+      "domain": "VS",
+      "usubjid": "021IGAN17001-USA_SITE03-0088",
+      "row_index": 5396,
+      "csv_line": 5398,
+      "seq_value": "38",
+      "variables_modified": {
+        "VSSTRESC": {
+          "original": "120.9",
+          "injected": "777.7"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5396
+    },
+    {
+      "error_id": "INJ-SD1087-SE-003",
+      "rule_id": "SD1087",
+      "rule_message": "Missing --STDY variable, when --STDTC variable is present",
+      "category": "VI2 & VV2",
+      "primitive": "drop_column",
+      "domain": "SE",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "SESTDY": {
+          "original": "present",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    }
+  ],
+  "summary_by_rule": {
+    "SD1222": 1,
+    "SD1312": 1,
+    "SD2211": 1,
+    "SD2240": 1,
+    "SD2246": 1,
+    "SD0089": 2,
+    "SD1353": 106,
+    "SD1087": 1
+  },
+  "summary_by_category": {
+    "TS02I1/TS02V1": 2,
+    "TS01": 1,
+    "TS03": 2,
+    "TD01": 2,
+    "FA2": 106,
+    "VI2 & VV2": 1
+  },
+  "summary_by_domain": {
+    "TS": 5,
+    "TE": 2,
+    "LB": 50,
+    "SC": 6,
+    "VS": 50,
+    "SE": 1
+  },
+  "summary_status": {
+    "injected": 114,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

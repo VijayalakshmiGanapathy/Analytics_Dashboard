@@ -1,0 +1,1130 @@
+{
+  "generated_at": "2026-07-25T17:58:55.498833",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_ic9p_jz3",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 7,
+  "rules_skipped": 0,
+  "rules_injected": 7,
+  "total_mutations": 45,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1219-TS-001",
+      "rule_id": "SD1219",
+      "rule_message": "Invalid TSVAL value for LENGTH",
+      "category": "TS01",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 13,
+      "csv_line": 15,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "P15M",
+          "injected": "INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 13
+    },
+    {
+      "error_id": "INJ-SD2212-TS-001",
+      "rule_id": "SD2212",
+      "rule_message": "Missing TINDTP Trial Summary Parameter",
+      "category": "TS02I1/TS02V1",
+      "primitive": "delete_row",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TINDTP",
+          "injected": "(row deleted)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD1150-TI-001",
+      "rule_id": "SD1150",
+      "rule_message": "Inconsistent value for IETEST within IETESTCD",
+      "category": "TD01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TI",
+      "usubjid": null,
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": null,
+      "variables_modified": {
+        "IETEST": {
+          "original": "Subject has a known hypersensitivity to study drug or excipients",
+          "injected": "Alternate wording of this criterion"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with IETEST changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-001",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0093",
+      "row_index": 631,
+      "csv_line": 633,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 631
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-002",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-CZE_SITE01-0010",
+      "row_index": 49,
+      "csv_line": 51,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 49
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-003",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ITA_SITE01-0070",
+      "row_index": 418,
+      "csv_line": 420,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 418
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-004",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-CZE_SITE01-0075",
+      "row_index": 70,
+      "csv_line": 72,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 70
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-005",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ITA_SITE01-0072",
+      "row_index": 428,
+      "csv_line": 430,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 428
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-006",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE02-0053",
+      "row_index": 732,
+      "csv_line": 734,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 732
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-007",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ESP_SITE01-0022",
+      "row_index": 175,
+      "csv_line": 177,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 175
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-008",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0047",
+      "row_index": 346,
+      "csv_line": 348,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 346
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-009",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-DEU_SITE01-0077",
+      "row_index": 150,
+      "csv_line": 152,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 150
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-010",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-CZE_SITE01-0075",
+      "row_index": 71,
+      "csv_line": 73,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 71
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-011",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0045",
+      "row_index": 573,
+      "csv_line": 575,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 573
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-012",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0047",
+      "row_index": 341,
+      "csv_line": 343,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 341
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-013",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0044",
+      "row_index": 553,
+      "csv_line": 555,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 553
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-014",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0093",
+      "row_index": 639,
+      "csv_line": 641,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 639
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-015",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-CZE_SITE01-0085",
+      "row_index": 96,
+      "csv_line": 98,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 96
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-016",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0002",
+      "row_index": 282,
+      "csv_line": 284,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 282
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-017",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE02-0096",
+      "row_index": 778,
+      "csv_line": 780,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 778
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-018",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ITA_SITE01-0034",
+      "row_index": 380,
+      "csv_line": 382,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 380
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-019",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0093",
+      "row_index": 636,
+      "csv_line": 638,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 636
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-020",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0023",
+      "row_index": 540,
+      "csv_line": 542,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 540
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-021",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ITA_SITE01-0042",
+      "row_index": 387,
+      "csv_line": 389,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 387
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-022",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0037",
+      "row_index": 322,
+      "csv_line": 324,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 322
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-023",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-KOR_SITE01-0061",
+      "row_index": 492,
+      "csv_line": 494,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 492
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-024",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-KOR_SITE01-0014",
+      "row_index": 485,
+      "csv_line": 487,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 485
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-025",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0093",
+      "row_index": 643,
+      "csv_line": 645,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 643
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-026",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE02-0016",
+      "row_index": 666,
+      "csv_line": 668,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 666
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-027",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ITA_SITE01-0051",
+      "row_index": 394,
+      "csv_line": 396,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 394
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-028",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-CZE_SITE01-0018",
+      "row_index": 64,
+      "csv_line": 66,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 64
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-029",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE02-0033",
+      "row_index": 707,
+      "csv_line": 709,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 707
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-030",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0055",
+      "row_index": 597,
+      "csv_line": 599,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 597
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-031",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-DEU_SITE01-0059",
+      "row_index": 139,
+      "csv_line": 141,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 139
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-032",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-ESP_SITE01-0089",
+      "row_index": 215,
+      "csv_line": 217,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 215
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-033",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0055",
+      "row_index": 593,
+      "csv_line": 595,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 593
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-034",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE02-0024",
+      "row_index": 687,
+      "csv_line": 689,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 687
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-035",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0047",
+      "row_index": 326,
+      "csv_line": 328,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 326
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-036",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE02-0071",
+      "row_index": 752,
+      "csv_line": 754,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 752
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-037",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0031",
+      "row_index": 308,
+      "csv_line": 310,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 308
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-038",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-GBR_SITE01-0047",
+      "row_index": 340,
+      "csv_line": 342,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 340
+    },
+    {
+      "error_id": "INJ-SD2006-SUPPAE-039",
+      "rule_id": "SD2006",
+      "rule_message": "Unexpected MedDRA coding in the SUPPQUAL domain",
+      "category": "REL1",
+      "primitive": "set_invalid_value",
+      "domain": "SUPPAE",
+      "usubjid": "M19-977-RISA-PED-USA_SITE01-0006",
+      "row_index": 520,
+      "csv_line": 522,
+      "seq_value": null,
+      "variables_modified": {
+        "QNAM": {
+          "original": "AETRTEM",
+          "injected": "AELLT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 520
+    },
+    {
+      "error_id": "INJ-SD1073-DM-001",
+      "rule_id": "SD1073",
+      "rule_message": "Variable prohibited for use in SDTM",
+      "category": "ALL2",
+      "primitive": "add_column",
+      "domain": "DM",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "DMSTDTC": {
+          "original": "absent",
+          "injected": "2025-02-01"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1294-EC-002",
+      "rule_id": "SD1294",
+      "rule_message": "--STAT variable is present when --PRESP variable is missing",
+      "category": "VI1 & VV1",
+      "primitive": "drop_column",
+      "domain": "EC",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "ECPRESP": {
+          "original": "present",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD2272-SE-001",
+      "rule_id": "SD2272",
+      "rule_message": "Missing --ENDTC variable, when --ENDY variable is present",
+      "category": "VI1 & VV1",
+      "primitive": "drop_column",
+      "domain": "SE",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "SEENDTC": {
+          "original": "present",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    }
+  ],
+  "summary_by_rule": {
+    "SD1219": 1,
+    "SD2212": 1,
+    "SD1150": 1,
+    "SD2006": 39,
+    "SD1073": 1,
+    "SD1294": 1,
+    "SD2272": 1
+  },
+  "summary_by_category": {
+    "TS01": 1,
+    "TS02I1/TS02V1": 1,
+    "TD01": 1,
+    "REL1": 39,
+    "ALL2": 1,
+    "VI1 & VV1": 2
+  },
+  "summary_by_domain": {
+    "TS": 2,
+    "TI": 1,
+    "SUPPAE": 39,
+    "DM": 1,
+    "EC": 1,
+    "SE": 1
+  },
+  "summary_status": {
+    "injected": 45,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

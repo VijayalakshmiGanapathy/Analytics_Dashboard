@@ -1,0 +1,6729 @@
+{
+  "generated_at": "2026-07-25T17:03:20.701511",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_9we8fw6u",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 9,
+  "rules_skipped": 0,
+  "rules_injected": 8,
+  "total_mutations": 278,
+  "skipped_rules": [
+    {
+      "rule_id": "SD1099",
+      "reason": "target column is critical for an earlier rule \u2014 re-run in a separate batch"
+    }
+  ],
+  "errors": [
+    {
+      "error_id": "INJ-SD1249-EX-001",
+      "rule_id": "SD1249",
+      "rule_message": "EXDOSE does not equal 0 when EXTRT = 'PLACEBO'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXDOSE": {
+          "original": "0.0",
+          "injected": "50"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD1205-EX-001",
+      "rule_id": "SD1205",
+      "rule_message": "EXSTDTC date is before RFXSTDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE04-0089",
+      "row_index": 117,
+      "csv_line": 119,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-05-18",
+          "injected": "2024-04-18"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXSTDTC (date_before_target); DM.RFXSTDTC=2024-05-18",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 117
+    },
+    {
+      "error_id": "INJ-SD1205-EX-002",
+      "rule_id": "SD1205",
+      "rule_message": "EXSTDTC date is before RFXSTDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 51,
+      "csv_line": 53,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-08-18",
+          "injected": "2024-03-18"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXSTDTC (date_before_target); DM.RFXSTDTC=2024-04-17",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 51
+    },
+    {
+      "error_id": "INJ-SD1205-EX-003",
+      "rule_id": "SD1205",
+      "rule_message": "EXSTDTC date is before RFXSTDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ARG_SITE01-0091",
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-04-22",
+          "injected": "2024-03-23"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXSTDTC (date_before_target); DM.RFXSTDTC=2024-04-22",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 10
+    },
+    {
+      "error_id": "INJ-SD1205-EX-004",
+      "rule_id": "SD1205",
+      "rule_message": "EXSTDTC date is before RFXSTDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 89,
+      "csv_line": 91,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-02-12",
+          "injected": "2024-01-13"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXSTDTC (date_before_target); DM.RFXSTDTC=2024-02-12",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 89
+    },
+    {
+      "error_id": "INJ-SD1205-EX-005",
+      "rule_id": "SD1205",
+      "rule_message": "EXSTDTC date is before RFXSTDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 75,
+      "csv_line": 77,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-03-23",
+          "injected": "2024-02-22"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXSTDTC (date_before_target); DM.RFXSTDTC=2024-03-23",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 75
+    },
+    {
+      "error_id": "INJ-SD1205-EX-006",
+      "rule_id": "SD1205",
+      "rule_message": "EXSTDTC date is before RFXSTDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE03-0071",
+      "row_index": 102,
+      "csv_line": 104,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-02-11",
+          "injected": "2024-01-12"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXSTDTC (date_before_target); DM.RFXSTDTC=2024-02-11",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 102
+    },
+    {
+      "error_id": "INJ-SD1207-EX-001",
+      "rule_id": "SD1207",
+      "rule_message": "EXENDTC date is after RFXENDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 92,
+      "csv_line": 94,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXENDTC": {
+          "original": "2024-05-23",
+          "injected": "2024-07-13"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXENDTC (date_after_target); DM.RFXENDTC=2024-06-13",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 92
+    },
+    {
+      "error_id": "INJ-SD1207-EX-002",
+      "rule_id": "SD1207",
+      "rule_message": "EXENDTC date is after RFXENDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0097",
+      "row_index": 84,
+      "csv_line": 86,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXENDTC": {
+          "original": "2024-02-25",
+          "injected": "2024-03-26"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXENDTC (date_after_target); DM.RFXENDTC=2024-02-25",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 84
+    },
+    {
+      "error_id": "INJ-SD1207-EX-003",
+      "rule_id": "SD1207",
+      "rule_message": "EXENDTC date is after RFXENDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE02-0053",
+      "row_index": 88,
+      "csv_line": 90,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXENDTC": {
+          "original": "2024-05-16",
+          "injected": "2024-06-15"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXENDTC (date_after_target); DM.RFXENDTC=2024-05-16",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 88
+    },
+    {
+      "error_id": "INJ-SD1207-EX-004",
+      "rule_id": "SD1207",
+      "rule_message": "EXENDTC date is after RFXENDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-POL_SITE01-0065",
+      "row_index": 61,
+      "csv_line": 63,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXENDTC": {
+          "original": "2024-04-25",
+          "injected": "2024-08-30"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXENDTC (date_after_target); DM.RFXENDTC=2024-07-31",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 61
+    },
+    {
+      "error_id": "INJ-SD1207-EX-005",
+      "rule_id": "SD1207",
+      "rule_message": "EXENDTC date is after RFXENDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0090",
+      "row_index": 83,
+      "csv_line": 85,
+      "seq_value": "3",
+      "variables_modified": {
+        "EXENDTC": {
+          "original": "2024-08-17",
+          "injected": "2024-09-16"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXENDTC (date_after_target); DM.RFXENDTC=2024-08-17",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 83
+    },
+    {
+      "error_id": "INJ-SD1207-EX-006",
+      "rule_id": "SD1207",
+      "rule_message": "EXENDTC date is after RFXENDTC",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXENDTC": {
+          "original": "2024-07-20",
+          "injected": "2024-08-19"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DM.RFXENDTC (date_after_target); DM.RFXENDTC=2024-07-20",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-SD1352-EX-001",
+      "rule_id": "SD1352",
+      "rule_message": "Duplicate records in domain",
+      "category": "INT1",
+      "primitive": "duplicate_record",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 120,
+      "csv_line": 122,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['--TRT', '--DECOD', '--MOOD', '--CAT', '--SCAT', '--ROUTE', '--LOC', '--TRTV', 'USUBJID', '--STDTC', '--TPT', '--TPTNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 97
+    },
+    {
+      "error_id": "INJ-SD1352-EX-002",
+      "rule_id": "SD1352",
+      "rule_message": "Duplicate records in domain",
+      "category": "INT1",
+      "primitive": "duplicate_record",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 121,
+      "csv_line": 123,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['--TRT', '--DECOD', '--MOOD', '--CAT', '--SCAT', '--ROUTE', '--LOC', '--TRTV', 'USUBJID', '--STDTC', '--TPT', '--TPTNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 90
+    },
+    {
+      "error_id": "INJ-SD1352-EX-003",
+      "rule_id": "SD1352",
+      "rule_message": "Duplicate records in domain",
+      "category": "INT1",
+      "primitive": "duplicate_record",
+      "domain": "EX",
+      "usubjid": "GB001-2001-GBR_SITE01-0068",
+      "row_index": 122,
+      "csv_line": 124,
+      "seq_value": "2",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['--TRT', '--DECOD', '--MOOD', '--CAT', '--SCAT', '--ROUTE', '--LOC', '--TRTV', 'USUBJID', '--STDTC', '--TPT', '--TPTNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 47
+    },
+    {
+      "error_id": "INJ-SD1352-EX-004",
+      "rule_id": "SD1352",
+      "rule_message": "Duplicate records in domain",
+      "category": "INT1",
+      "primitive": "duplicate_record",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE04-0018",
+      "row_index": 123,
+      "csv_line": 125,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['--TRT', '--DECOD', '--MOOD', '--CAT', '--SCAT', '--ROUTE', '--LOC', '--TRTV', 'USUBJID', '--STDTC', '--TPT', '--TPTNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 106
+    },
+    {
+      "error_id": "INJ-SD1352-EX-005",
+      "rule_id": "SD1352",
+      "rule_message": "Duplicate records in domain",
+      "category": "INT1",
+      "primitive": "duplicate_record",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0009",
+      "row_index": 124,
+      "csv_line": 126,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['--TRT', '--DECOD', '--MOOD', '--CAT', '--SCAT', '--ROUTE', '--LOC', '--TRTV', 'USUBJID', '--STDTC', '--TPT', '--TPTNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 65
+    },
+    {
+      "error_id": "INJ-SD1352-EX-006",
+      "rule_id": "SD1352",
+      "rule_message": "Duplicate records in domain",
+      "category": "INT1",
+      "primitive": "duplicate_record",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 125,
+      "csv_line": 127,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['--TRT', '--DECOD', '--MOOD', '--CAT', '--SCAT', '--ROUTE', '--LOC', '--TRTV', 'USUBJID', '--STDTC', '--TPT', '--TPTNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 75
+    },
+    {
+      "error_id": "INJ-SD1446-EX-001",
+      "rule_id": "SD1446",
+      "rule_message": "Exposure start date is after the latest Disposition date",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-DEU_SITE01-0069",
+      "row_index": 34,
+      "csv_line": 36,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-03-30",
+          "injected": "2024-05-04"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DS.DSSTDTC (date_after_target); DS.DSSTDTC=2024-04-04",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 34
+    },
+    {
+      "error_id": "INJ-SD1446-EX-002",
+      "rule_id": "SD1446",
+      "rule_message": "Exposure start date is after the latest Disposition date",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0063",
+      "row_index": 79,
+      "csv_line": 81,
+      "seq_value": "4",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-04-18",
+          "injected": "2024-11-21"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DS.DSSTDTC (date_after_target); DS.DSSTDTC=2024-10-22",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 79
+    },
+    {
+      "error_id": "INJ-SD1446-EX-003",
+      "rule_id": "SD1446",
+      "rule_message": "Exposure start date is after the latest Disposition date",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ARG_SITE01-0032",
+      "row_index": 7,
+      "csv_line": 9,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-02-20",
+          "injected": "2024-11-13"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DS.DSSTDTC (date_after_target); DS.DSSTDTC=2024-10-14",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7
+    },
+    {
+      "error_id": "INJ-SD1446-EX-004",
+      "rule_id": "SD1446",
+      "rule_message": "Exposure start date is after the latest Disposition date",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE04-0016",
+      "row_index": 105,
+      "csv_line": 107,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-02-03",
+          "injected": "2024-10-27"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DS.DSSTDTC (date_after_target); DS.DSSTDTC=2024-09-27",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 105
+    },
+    {
+      "error_id": "INJ-SD1446-EX-005",
+      "rule_id": "SD1446",
+      "rule_message": "Exposure start date is after the latest Disposition date",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE04-0020",
+      "row_index": 107,
+      "csv_line": 109,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXSTDTC": {
+          "original": "2024-03-01",
+          "injected": "2024-04-01"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs DS.DSSTDTC (date_after_target); DS.DSSTDTC=2024-03-02",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 107
+    },
+    {
+      "error_id": "INJ-SD1273-CM-001",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-CAN_SITE01-0083",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "7",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1273-CM-002",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-ARG_SITE01-0032",
+      "row_index": 12,
+      "csv_line": 14,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 12
+    },
+    {
+      "error_id": "INJ-SD1273-CM-003",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 207,
+      "csv_line": 209,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 207
+    },
+    {
+      "error_id": "INJ-SD1273-CM-004",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 119,
+      "csv_line": 121,
+      "seq_value": "4",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "AMOXICILLIN",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 119
+    },
+    {
+      "error_id": "INJ-SD1273-CM-005",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE04-0038",
+      "row_index": 260,
+      "csv_line": 262,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "IBUPROFEN",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 260
+    },
+    {
+      "error_id": "INJ-SD1273-CM-006",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-FRA_SITE01-0099",
+      "row_index": 100,
+      "csv_line": 102,
+      "seq_value": "3",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 100
+    },
+    {
+      "error_id": "INJ-SD1273-CM-007",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 53,
+      "csv_line": 55,
+      "seq_value": "7",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 53
+    },
+    {
+      "error_id": "INJ-SD1273-CM-008",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE03-0084",
+      "row_index": 241,
+      "csv_line": 243,
+      "seq_value": "3",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 241
+    },
+    {
+      "error_id": "INJ-SD1273-CM-009",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE01-0090",
+      "row_index": 183,
+      "csv_line": 185,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "DEXTROMETHORPHAN",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 183
+    },
+    {
+      "error_id": "INJ-SD1273-CM-010",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 208,
+      "csv_line": 210,
+      "seq_value": "3",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 208
+    },
+    {
+      "error_id": "INJ-SD1273-CM-011",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 211,
+      "csv_line": 213,
+      "seq_value": "6",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "IBUPROFEN",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 211
+    },
+    {
+      "error_id": "INJ-SD1273-CM-012",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 128,
+      "csv_line": 130,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 128
+    },
+    {
+      "error_id": "INJ-SD1273-CM-013",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-POL_SITE01-0046",
+      "row_index": 152,
+      "csv_line": 154,
+      "seq_value": "9",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "AMOXICILLIN",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 152
+    },
+    {
+      "error_id": "INJ-SD1273-CM-014",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-POL_SITE01-0014",
+      "row_index": 137,
+      "csv_line": 139,
+      "seq_value": "3",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "AMOXICILLIN",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 137
+    },
+    {
+      "error_id": "INJ-SD1273-EX-015",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0097",
+      "row_index": 84,
+      "csv_line": 86,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 84
+    },
+    {
+      "error_id": "INJ-SD1273-EX-016",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-POL_SITE01-0014",
+      "row_index": 56,
+      "csv_line": 58,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "PLACEBO",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 56
+    },
+    {
+      "error_id": "INJ-SD1273-EX-017",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-SD1273-EX-018",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-FRA_SITE01-0047",
+      "row_index": 41,
+      "csv_line": 43,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "PLACEBO",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 41
+    },
+    {
+      "error_id": "INJ-SD1273-EX-019",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 28,
+      "csv_line": 30,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 28
+    },
+    {
+      "error_id": "INJ-SD1273-EX-020",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-POL_SITE01-0031",
+      "row_index": 58,
+      "csv_line": 60,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 58
+    },
+    {
+      "error_id": "INJ-SD1273-SU-021",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0058",
+      "row_index": 207,
+      "csv_line": 209,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 207
+    },
+    {
+      "error_id": "INJ-SD1273-SU-022",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 228,
+      "csv_line": 230,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 228
+    },
+    {
+      "error_id": "INJ-SD1273-SU-023",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE01-0097",
+      "row_index": 171,
+      "csv_line": 173,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 171
+    },
+    {
+      "error_id": "INJ-SD1273-SU-024",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 77,
+      "csv_line": 79,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD1273-SU-025",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-ESP_SITE01-0075",
+      "row_index": 73,
+      "csv_line": 75,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 73
+    },
+    {
+      "error_id": "INJ-SD1273-SU-026",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 202,
+      "csv_line": 204,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 202
+    },
+    {
+      "error_id": "INJ-SD1273-SU-027",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 190,
+      "csv_line": 192,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 190
+    },
+    {
+      "error_id": "INJ-SD1273-SU-028",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0071",
+      "row_index": 212,
+      "csv_line": 214,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 212
+    },
+    {
+      "error_id": "INJ-SD1273-SU-029",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-GBR_SITE01-0030",
+      "row_index": 98,
+      "csv_line": 100,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 98
+    },
+    {
+      "error_id": "INJ-SD1273-SU-030",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE01-0036",
+      "row_index": 153,
+      "csv_line": 155,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 153
+    },
+    {
+      "error_id": "INJ-SD1273-SU-031",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 108,
+      "csv_line": 110,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 108
+    },
+    {
+      "error_id": "INJ-SD1273-SU-032",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 201,
+      "csv_line": 203,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 201
+    },
+    {
+      "error_id": "INJ-SD1273-SU-033",
+      "rule_id": "SD1273",
+      "rule_message": "--TRT equals 'OTHER'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 23,
+      "csv_line": 25,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 23
+    },
+    {
+      "error_id": "INJ-SD1276-CM-001",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-MEX_SITE01-0003",
+      "row_index": 125,
+      "csv_line": 127,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "CETIRIZINE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 125
+    },
+    {
+      "error_id": "INJ-SD1276-CM-002",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-ARG_SITE01-0029",
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": "7",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 10
+    },
+    {
+      "error_id": "INJ-SD1276-CM-003",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE02-0052",
+      "row_index": 189,
+      "csv_line": 191,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "ORLISTAT",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 189
+    },
+    {
+      "error_id": "INJ-SD1276-CM-004",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE02-0037",
+      "row_index": 187,
+      "csv_line": 189,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "DEXTROMETHORPHAN",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 187
+    },
+    {
+      "error_id": "INJ-SD1276-CM-005",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-DEU_SITE01-0050",
+      "row_index": 74,
+      "csv_line": 76,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 74
+    },
+    {
+      "error_id": "INJ-SD1276-CM-006",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE01-0007",
+      "row_index": 156,
+      "csv_line": 158,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "CETIRIZINE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 156
+    },
+    {
+      "error_id": "INJ-SD1276-CM-007",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-POL_SITE01-0046",
+      "row_index": 151,
+      "csv_line": 153,
+      "seq_value": "8",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 151
+    },
+    {
+      "error_id": "INJ-SD1276-CM-008",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-CAN_SITE01-0049",
+      "row_index": 31,
+      "csv_line": 33,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "METOCLOPRAMIDE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 31
+    },
+    {
+      "error_id": "INJ-SD1276-CM-009",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-MEX_SITE01-0003",
+      "row_index": 126,
+      "csv_line": 128,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "ESOMEPRAZOLE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 126
+    },
+    {
+      "error_id": "INJ-SD1276-CM-010",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 123,
+      "csv_line": 125,
+      "seq_value": "8",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "AMOXICILLIN",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 123
+    },
+    {
+      "error_id": "INJ-SD1276-CM-011",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 68,
+      "csv_line": 70,
+      "seq_value": "4",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "AMOXICILLIN",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 68
+    },
+    {
+      "error_id": "INJ-SD1276-CM-012",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 138,
+      "csv_line": 140,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "CETIRIZINE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 138
+    },
+    {
+      "error_id": "INJ-SD1276-CM-013",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "CM",
+      "usubjid": "GB001-2001-CAN_SITE01-0083",
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMTRT": {
+          "original": "PARACETAMOL",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD1276-EX-014",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ESP_SITE01-0075",
+      "row_index": 36,
+      "csv_line": 38,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 36
+    },
+    {
+      "error_id": "INJ-SD1276-EX-015",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-FRA_SITE01-0099",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1276-EX-016",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-ARG_SITE01-0025",
+      "row_index": 3,
+      "csv_line": 5,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "PLACEBO",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3
+    },
+    {
+      "error_id": "INJ-SD1276-EX-017",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 54,
+      "csv_line": 56,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 54
+    },
+    {
+      "error_id": "INJ-SD1276-EX-018",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE04-0018",
+      "row_index": 123,
+      "csv_line": 125,
+      "seq_value": "1",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1276-EX-019",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "EX",
+      "usubjid": "GB001-2001-USA_SITE01-0042",
+      "row_index": 73,
+      "csv_line": 75,
+      "seq_value": "2",
+      "variables_modified": {
+        "EXTRT": {
+          "original": "GB001",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 73
+    },
+    {
+      "error_id": "INJ-SD1276-SU-020",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 128,
+      "csv_line": 130,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 128
+    },
+    {
+      "error_id": "INJ-SD1276-SU-021",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE01-0063",
+      "row_index": 166,
+      "csv_line": 168,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 166
+    },
+    {
+      "error_id": "INJ-SD1276-SU-022",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-ARG_SITE01-0025",
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD1276-SU-023",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 57,
+      "csv_line": 59,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 57
+    },
+    {
+      "error_id": "INJ-SD1276-SU-024",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-DEU_SITE01-0080",
+      "row_index": 69,
+      "csv_line": 71,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 69
+    },
+    {
+      "error_id": "INJ-SD1276-SU-025",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-ITA_SITE01-0076",
+      "row_index": 109,
+      "csv_line": 111,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 109
+    },
+    {
+      "error_id": "INJ-SD1276-SU-026",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-ARG_SITE01-0032",
+      "row_index": 14,
+      "csv_line": 16,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "CIGARETTES",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD1276-SU-027",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0071",
+      "row_index": 211,
+      "csv_line": 213,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 211
+    },
+    {
+      "error_id": "INJ-SD1276-SU-028",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE01-0007",
+      "row_index": 141,
+      "csv_line": 143,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "BEER/WINE/SPIRITS",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 141
+    },
+    {
+      "error_id": "INJ-SD1276-SU-029",
+      "rule_id": "SD1276",
+      "rule_message": "--TRT equals 'MULTIPLE'",
+      "category": "INT1",
+      "primitive": "set_invalid_value",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 31,
+      "csv_line": 33,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUTRT": {
+          "original": "COFFEE",
+          "injected": "MULTIPLE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 31
+    },
+    {
+      "error_id": "INJ-SD1041-CM-001",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE04-0016",
+      "row_index": 247,
+      "csv_line": 249,
+      "seq_value": "4",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 247
+    },
+    {
+      "error_id": "INJ-SD1041-CM-002",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 259,
+      "csv_line": 261,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 259
+    },
+    {
+      "error_id": "INJ-SD1041-CM-003",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 207,
+      "csv_line": 209,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 207
+    },
+    {
+      "error_id": "INJ-SD1041-CM-004",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1041-CM-005",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 138,
+      "csv_line": 140,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "PRIOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 138
+    },
+    {
+      "error_id": "INJ-SD1041-CM-006",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-CAN_SITE01-0083",
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": "6",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD1041-CM-007",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE04-0089",
+      "row_index": 278,
+      "csv_line": 280,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 278
+    },
+    {
+      "error_id": "INJ-SD1041-CM-008",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE04-0067",
+      "row_index": 272,
+      "csv_line": 274,
+      "seq_value": "3",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 272
+    },
+    {
+      "error_id": "INJ-SD1041-CM-009",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 139,
+      "csv_line": 141,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 139
+    },
+    {
+      "error_id": "INJ-SD1041-CM-010",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE02-0037",
+      "row_index": 188,
+      "csv_line": 190,
+      "seq_value": "2",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 188
+    },
+    {
+      "error_id": "INJ-SD1041-CM-011",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE02-0053",
+      "row_index": 194,
+      "csv_line": 196,
+      "seq_value": "3",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 194
+    },
+    {
+      "error_id": "INJ-SD1041-CM-012",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-MEX_SITE01-0003",
+      "row_index": 125,
+      "csv_line": 127,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "PRIOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 125
+    },
+    {
+      "error_id": "INJ-SD1041-CM-013",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 195,
+      "csv_line": 197,
+      "seq_value": "1",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 195
+    },
+    {
+      "error_id": "INJ-SD1041-CM-014",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "CM",
+      "usubjid": "GB001-2001-CAN_SITE01-0083",
+      "row_index": 44,
+      "csv_line": 46,
+      "seq_value": "8",
+      "variables_modified": {
+        "CMCAT": {
+          "original": "CONCOMITANT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 44
+    },
+    {
+      "error_id": "INJ-SD1041-SU-021",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "ALCOHOL",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1041-SU-021",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1041-SU-022",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE02-0052",
+      "row_index": 182,
+      "csv_line": 184,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "TOBACCO",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 182
+    },
+    {
+      "error_id": "INJ-SD1041-SU-022",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE02-0052",
+      "row_index": 182,
+      "csv_line": 184,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 182
+    },
+    {
+      "error_id": "INJ-SD1041-SU-023",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 189,
+      "csv_line": 191,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "ALCOHOL",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 189
+    },
+    {
+      "error_id": "INJ-SD1041-SU-023",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE02-0082",
+      "row_index": 189,
+      "csv_line": 191,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 189
+    },
+    {
+      "error_id": "INJ-SD1041-SU-024",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-DEU_SITE01-0069",
+      "row_index": 67,
+      "csv_line": 69,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "CAFFEINE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 67
+    },
+    {
+      "error_id": "INJ-SD1041-SU-024",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-DEU_SITE01-0069",
+      "row_index": 67,
+      "csv_line": 69,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 67
+    },
+    {
+      "error_id": "INJ-SD1041-SU-025",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "TOBACCO",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD1041-SU-025",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD1041-SU-026",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-DEU_SITE01-0062",
+      "row_index": 63,
+      "csv_line": 65,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "ALCOHOL",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 63
+    },
+    {
+      "error_id": "INJ-SD1041-SU-026",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-DEU_SITE01-0062",
+      "row_index": 63,
+      "csv_line": 65,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 63
+    },
+    {
+      "error_id": "INJ-SD1041-SU-027",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 116,
+      "csv_line": 118,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "TOBACCO",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 116
+    },
+    {
+      "error_id": "INJ-SD1041-SU-027",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 116,
+      "csv_line": 118,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 116
+    },
+    {
+      "error_id": "INJ-SD1041-SU-028",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 228,
+      "csv_line": 230,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "ALCOHOL",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 228
+    },
+    {
+      "error_id": "INJ-SD1041-SU-028",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE04-0024",
+      "row_index": 228,
+      "csv_line": 230,
+      "seq_value": "1",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 228
+    },
+    {
+      "error_id": "INJ-SD1041-SU-029",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 194,
+      "csv_line": 196,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "TOBACCO",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 194
+    },
+    {
+      "error_id": "INJ-SD1041-SU-029",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 194,
+      "csv_line": 196,
+      "seq_value": "3",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 194
+    },
+    {
+      "error_id": "INJ-SD1041-SU-030",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 19,
+      "csv_line": 21,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "CAFFEINE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 19
+    },
+    {
+      "error_id": "INJ-SD1041-SU-030",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 19,
+      "csv_line": 21,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 19
+    },
+    {
+      "error_id": "INJ-SD1041-SU-031",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE01-0098",
+      "row_index": 175,
+      "csv_line": 177,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "CAFFEINE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 175
+    },
+    {
+      "error_id": "INJ-SD1041-SU-031",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-USA_SITE01-0098",
+      "row_index": 175,
+      "csv_line": 177,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 175
+    },
+    {
+      "error_id": "INJ-SD1041-SU-032",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-MEX_SITE01-0003",
+      "row_index": 112,
+      "csv_line": 114,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUCAT": {
+          "original": "CAFFEINE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 112
+    },
+    {
+      "error_id": "INJ-SD1041-SU-032",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SU",
+      "usubjid": "GB001-2001-MEX_SITE01-0003",
+      "row_index": 112,
+      "csv_line": 114,
+      "seq_value": "2",
+      "variables_modified": {
+        "SUSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 112
+    },
+    {
+      "error_id": "INJ-SD1041-DS-054",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-POL_SITE01-0077",
+      "row_index": 154,
+      "csv_line": 156,
+      "seq_value": "3",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "DISPOSITION EVENT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 154
+    },
+    {
+      "error_id": "INJ-SD1041-DS-055",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-USA_SITE01-0090",
+      "row_index": 187,
+      "csv_line": 189,
+      "seq_value": "2",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 187
+    },
+    {
+      "error_id": "INJ-SD1041-DS-056",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-POL_SITE01-0002",
+      "row_index": 131,
+      "csv_line": 133,
+      "seq_value": "1",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 131
+    },
+    {
+      "error_id": "INJ-SD1041-DS-057",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-USA_SITE02-0100",
+      "row_index": 214,
+      "csv_line": 216,
+      "seq_value": "1",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 214
+    },
+    {
+      "error_id": "INJ-SD1041-DS-058",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-DEU_SITE01-0069",
+      "row_index": 76,
+      "csv_line": 78,
+      "seq_value": "1",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 76
+    },
+    {
+      "error_id": "INJ-SD1041-DS-059",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-POL_SITE01-0014",
+      "row_index": 137,
+      "csv_line": 139,
+      "seq_value": "1",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 137
+    },
+    {
+      "error_id": "INJ-SD1041-DS-060",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 22,
+      "csv_line": 24,
+      "seq_value": "3",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "DISPOSITION EVENT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 22
+    },
+    {
+      "error_id": "INJ-SD1041-DS-061",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 45,
+      "csv_line": 47,
+      "seq_value": "2",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 45
+    },
+    {
+      "error_id": "INJ-SD1041-DS-062",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-USA_SITE01-0010",
+      "row_index": 162,
+      "csv_line": 164,
+      "seq_value": "2",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 162
+    },
+    {
+      "error_id": "INJ-SD1041-DS-063",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-ARG_SITE01-0091",
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": "1",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD1041-DS-064",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-USA_SITE04-0040",
+      "row_index": 264,
+      "csv_line": 266,
+      "seq_value": "3",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "DISPOSITION EVENT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 264
+    },
+    {
+      "error_id": "INJ-SD1041-DS-065",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DS",
+      "usubjid": "GB001-2001-POL_SITE01-0004",
+      "row_index": 135,
+      "csv_line": 137,
+      "seq_value": "2",
+      "variables_modified": {
+        "DSCAT": {
+          "original": "PROTOCOL MILESTONE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 135
+    },
+    {
+      "error_id": "INJ-SD1041-DV-066",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0036",
+      "row_index": 404,
+      "csv_line": 406,
+      "seq_value": "8",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 404
+    },
+    {
+      "error_id": "INJ-SD1041-DV-066",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0036",
+      "row_index": 404,
+      "csv_line": 406,
+      "seq_value": "8",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 404
+    },
+    {
+      "error_id": "INJ-SD1041-DV-067",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 193,
+      "csv_line": 195,
+      "seq_value": "9",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 193
+    },
+    {
+      "error_id": "INJ-SD1041-DV-067",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 193,
+      "csv_line": 195,
+      "seq_value": "9",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 193
+    },
+    {
+      "error_id": "INJ-SD1041-DV-068",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0065",
+      "row_index": 368,
+      "csv_line": 370,
+      "seq_value": "1",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 368
+    },
+    {
+      "error_id": "INJ-SD1041-DV-068",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0065",
+      "row_index": 368,
+      "csv_line": 370,
+      "seq_value": "1",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 368
+    },
+    {
+      "error_id": "INJ-SD1041-DV-069",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0040",
+      "row_index": 613,
+      "csv_line": 615,
+      "seq_value": "1",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 613
+    },
+    {
+      "error_id": "INJ-SD1041-DV-069",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0040",
+      "row_index": 613,
+      "csv_line": 615,
+      "seq_value": "1",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 613
+    },
+    {
+      "error_id": "INJ-SD1041-DV-070",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 93,
+      "csv_line": 95,
+      "seq_value": "2",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 93
+    },
+    {
+      "error_id": "INJ-SD1041-DV-070",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0054",
+      "row_index": 93,
+      "csv_line": 95,
+      "seq_value": "2",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 93
+    },
+    {
+      "error_id": "INJ-SD1041-DV-071",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0095",
+      "row_index": 210,
+      "csv_line": 212,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 210
+    },
+    {
+      "error_id": "INJ-SD1041-DV-071",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0095",
+      "row_index": 210,
+      "csv_line": 212,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 210
+    },
+    {
+      "error_id": "INJ-SD1041-DV-072",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 156,
+      "csv_line": 158,
+      "seq_value": "4",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 156
+    },
+    {
+      "error_id": "INJ-SD1041-DV-072",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 156,
+      "csv_line": 158,
+      "seq_value": "4",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 156
+    },
+    {
+      "error_id": "INJ-SD1041-DV-073",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 158,
+      "csv_line": 160,
+      "seq_value": "6",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 158
+    },
+    {
+      "error_id": "INJ-SD1041-DV-073",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0039",
+      "row_index": 158,
+      "csv_line": 160,
+      "seq_value": "6",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 158
+    },
+    {
+      "error_id": "INJ-SD1041-DV-074",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 434,
+      "csv_line": 436,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 434
+    },
+    {
+      "error_id": "INJ-SD1041-DV-074",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 434,
+      "csv_line": 436,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 434
+    },
+    {
+      "error_id": "INJ-SD1041-DV-075",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0095",
+      "row_index": 207,
+      "csv_line": 209,
+      "seq_value": "9",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 207
+    },
+    {
+      "error_id": "INJ-SD1041-DV-075",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0095",
+      "row_index": 207,
+      "csv_line": 209,
+      "seq_value": "9",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 207
+    },
+    {
+      "error_id": "INJ-SD1041-DV-076",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0046",
+      "row_index": 364,
+      "csv_line": 366,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 364
+    },
+    {
+      "error_id": "INJ-SD1041-DV-076",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0046",
+      "row_index": 364,
+      "csv_line": 366,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 364
+    },
+    {
+      "error_id": "INJ-SD1041-DV-077",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 572,
+      "csv_line": 574,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 572
+    },
+    {
+      "error_id": "INJ-SD1041-DV-077",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0079",
+      "row_index": 572,
+      "csv_line": 574,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 572
+    },
+    {
+      "error_id": "INJ-SD1041-DV-078",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0062",
+      "row_index": 182,
+      "csv_line": 184,
+      "seq_value": "14",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 182
+    },
+    {
+      "error_id": "INJ-SD1041-DV-078",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0062",
+      "row_index": 182,
+      "csv_line": 184,
+      "seq_value": "14",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 182
+    },
+    {
+      "error_id": "INJ-SD1041-DV-079",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 347,
+      "csv_line": 349,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 347
+    },
+    {
+      "error_id": "INJ-SD1041-DV-079",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 347,
+      "csv_line": 349,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "ASSESSMENT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 347
+    },
+    {
+      "error_id": "INJ-SD1041-DV-080",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 476,
+      "csv_line": 478,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 476
+    },
+    {
+      "error_id": "INJ-SD1041-DV-080",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 476,
+      "csv_line": 478,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 476
+    },
+    {
+      "error_id": "INJ-SD1041-DV-081",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 474,
+      "csv_line": 476,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 474
+    },
+    {
+      "error_id": "INJ-SD1041-DV-081",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE02-0074",
+      "row_index": 474,
+      "csv_line": 476,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 474
+    },
+    {
+      "error_id": "INJ-SD1041-DV-082",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 70,
+      "csv_line": 72,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 70
+    },
+    {
+      "error_id": "INJ-SD1041-DV-082",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0019",
+      "row_index": 70,
+      "csv_line": 72,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 70
+    },
+    {
+      "error_id": "INJ-SD1041-DV-083",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 356,
+      "csv_line": 358,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 356
+    },
+    {
+      "error_id": "INJ-SD1041-DV-083",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-POL_SITE01-0023",
+      "row_index": 356,
+      "csv_line": 358,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 356
+    },
+    {
+      "error_id": "INJ-SD1041-DV-084",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ARG_SITE01-0006",
+      "row_index": 6,
+      "csv_line": 8,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6
+    },
+    {
+      "error_id": "INJ-SD1041-DV-084",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ARG_SITE01-0006",
+      "row_index": 6,
+      "csv_line": 8,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6
+    },
+    {
+      "error_id": "INJ-SD1041-DV-085",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0051",
+      "row_index": 542,
+      "csv_line": 544,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 542
+    },
+    {
+      "error_id": "INJ-SD1041-DV-085",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0051",
+      "row_index": 542,
+      "csv_line": 544,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 542
+    },
+    {
+      "error_id": "INJ-SD1041-DV-086",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 643,
+      "csv_line": 645,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 643
+    },
+    {
+      "error_id": "INJ-SD1041-DV-086",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 643,
+      "csv_line": 645,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "ASSESSMENT",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 643
+    },
+    {
+      "error_id": "INJ-SD1041-DV-087",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0049",
+      "row_index": 89,
+      "csv_line": 91,
+      "seq_value": "8",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 89
+    },
+    {
+      "error_id": "INJ-SD1041-DV-087",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0049",
+      "row_index": 89,
+      "csv_line": 91,
+      "seq_value": "8",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 89
+    },
+    {
+      "error_id": "INJ-SD1041-DV-088",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0038",
+      "row_index": 603,
+      "csv_line": 605,
+      "seq_value": "1",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 603
+    },
+    {
+      "error_id": "INJ-SD1041-DV-088",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0038",
+      "row_index": 603,
+      "csv_line": 605,
+      "seq_value": "1",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 603
+    },
+    {
+      "error_id": "INJ-SD1041-DV-089",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ARG_SITE01-0029",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1041-DV-089",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ARG_SITE01-0029",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1041-DV-090",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0058",
+      "row_index": 555,
+      "csv_line": 557,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 555
+    },
+    {
+      "error_id": "INJ-SD1041-DV-090",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0058",
+      "row_index": 555,
+      "csv_line": 557,
+      "seq_value": "12",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 555
+    },
+    {
+      "error_id": "INJ-SD1041-DV-091",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 152,
+      "csv_line": 154,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 152
+    },
+    {
+      "error_id": "INJ-SD1041-DV-091",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 152,
+      "csv_line": 154,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 152
+    },
+    {
+      "error_id": "INJ-SD1041-DV-092",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 429,
+      "csv_line": 431,
+      "seq_value": "2",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 429
+    },
+    {
+      "error_id": "INJ-SD1041-DV-092",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 429,
+      "csv_line": 431,
+      "seq_value": "2",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 429
+    },
+    {
+      "error_id": "INJ-SD1041-DV-093",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 503,
+      "csv_line": 505,
+      "seq_value": "2",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 503
+    },
+    {
+      "error_id": "INJ-SD1041-DV-093",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE03-0035",
+      "row_index": 503,
+      "csv_line": 505,
+      "seq_value": "2",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 503
+    },
+    {
+      "error_id": "INJ-SD1041-DV-094",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 430,
+      "csv_line": 432,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 430
+    },
+    {
+      "error_id": "INJ-SD1041-DV-094",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE01-0059",
+      "row_index": 430,
+      "csv_line": 432,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 430
+    },
+    {
+      "error_id": "INJ-SD1041-DV-095",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0078",
+      "row_index": 656,
+      "csv_line": 658,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 656
+    },
+    {
+      "error_id": "INJ-SD1041-DV-095",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-USA_SITE04-0078",
+      "row_index": 656,
+      "csv_line": 658,
+      "seq_value": "3",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 656
+    },
+    {
+      "error_id": "INJ-SD1041-DV-096",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-FRA_SITE01-0073",
+      "row_index": 247,
+      "csv_line": 249,
+      "seq_value": "10",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 247
+    },
+    {
+      "error_id": "INJ-SD1041-DV-096",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-FRA_SITE01-0073",
+      "row_index": 247,
+      "csv_line": 249,
+      "seq_value": "10",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 247
+    },
+    {
+      "error_id": "INJ-SD1041-DV-097",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0095",
+      "row_index": 203,
+      "csv_line": 205,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 203
+    },
+    {
+      "error_id": "INJ-SD1041-DV-097",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-ESP_SITE01-0095",
+      "row_index": 203,
+      "csv_line": 205,
+      "seq_value": "5",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 203
+    },
+    {
+      "error_id": "INJ-SD1041-DV-098",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 77,
+      "csv_line": 79,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD1041-DV-098",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-CAN_SITE01-0048",
+      "row_index": 77,
+      "csv_line": 79,
+      "seq_value": "7",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "VISIT WINDOW",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD1041-DV-099",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 308,
+      "csv_line": 310,
+      "seq_value": "6",
+      "variables_modified": {
+        "DVCAT": {
+          "original": "MINOR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 308
+    },
+    {
+      "error_id": "INJ-SD1041-DV-099",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "DV",
+      "usubjid": "GB001-2001-MEX_SITE01-0015",
+      "row_index": 308,
+      "csv_line": 310,
+      "seq_value": "6",
+      "variables_modified": {
+        "DVSCAT": {
+          "original": "DOSING",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 308
+    },
+    {
+      "error_id": "INJ-SD1041-HO-100",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "HO",
+      "usubjid": "GB001-2001-USA_SITE02-0037",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "1",
+      "variables_modified": {
+        "HOCAT": {
+          "original": "HOSPITALIZATION",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1041-HO-101",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "HO",
+      "usubjid": "GB001-2001-USA_SITE03-0005",
+      "row_index": 48,
+      "csv_line": 50,
+      "seq_value": "2",
+      "variables_modified": {
+        "HOCAT": {
+          "original": "HOSPITALIZATION",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 48
+    },
+    {
+      "error_id": "INJ-SD1041-HO-102",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "HO",
+      "usubjid": "GB001-2001-FRA_SITE01-0047",
+      "row_index": 21,
+      "csv_line": 23,
+      "seq_value": "1",
+      "variables_modified": {
+        "HOCAT": {
+          "original": "HOSPITALIZATION",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 21
+    },
+    {
+      "error_id": "INJ-SD1041-MH-103",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 122,
+      "csv_line": 124,
+      "seq_value": "3",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "RESPIRATORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 122
+    },
+    {
+      "error_id": "INJ-SD1041-MH-103",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 122,
+      "csv_line": 124,
+      "seq_value": "3",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 122
+    },
+    {
+      "error_id": "INJ-SD1041-MH-104",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-ARG_SITE01-0006",
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "RESPIRATORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD1041-MH-104",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-ARG_SITE01-0006",
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD1041-MH-105",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 120,
+      "csv_line": 122,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "RESPIRATORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 120
+    },
+    {
+      "error_id": "INJ-SD1041-MH-105",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE03-0043",
+      "row_index": 120,
+      "csv_line": 122,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 120
+    },
+    {
+      "error_id": "INJ-SD1041-MH-106",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-GBR_SITE01-0068",
+      "row_index": 62,
+      "csv_line": 64,
+      "seq_value": "3",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "CARDIOVASCULAR",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 62
+    },
+    {
+      "error_id": "INJ-SD1041-MH-106",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-GBR_SITE01-0068",
+      "row_index": 62,
+      "csv_line": 64,
+      "seq_value": "3",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 62
+    },
+    {
+      "error_id": "INJ-SD1041-MH-107",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-DEU_SITE01-0080",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "RESPIRATORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1041-MH-107",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-DEU_SITE01-0080",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1041-MH-108",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE04-0018",
+      "row_index": 142,
+      "csv_line": 144,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "PSYCHIATRIC",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 142
+    },
+    {
+      "error_id": "INJ-SD1041-MH-108",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE04-0018",
+      "row_index": 142,
+      "csv_line": 144,
+      "seq_value": "1",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 142
+    },
+    {
+      "error_id": "INJ-SD1041-MH-109",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE04-0064",
+      "row_index": 157,
+      "csv_line": 159,
+      "seq_value": "2",
+      "variables_modified": {
+        "MHCAT": {
+          "original": "RESPIRATORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 157
+    },
+    {
+      "error_id": "INJ-SD1041-MH-109",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "MH",
+      "usubjid": "GB001-2001-USA_SITE04-0064",
+      "row_index": 157,
+      "csv_line": 159,
+      "seq_value": "2",
+      "variables_modified": {
+        "MHSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 157
+    },
+    {
+      "error_id": "INJ-SD1041-IE-110",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "IE",
+      "usubjid": "GB001-2001-DEU_SITE01-0045",
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": "1",
+      "variables_modified": {
+        "IECAT": {
+          "original": "EXCLUSION",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD1041-LB-111",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-FRA_SITE01-0001",
+      "row_index": 1553,
+      "csv_line": 1555,
+      "seq_value": "14",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1553
+    },
+    {
+      "error_id": "INJ-SD1041-LB-112",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0040",
+      "row_index": 4530,
+      "csv_line": 4532,
+      "seq_value": "23",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4530
+    },
+    {
+      "error_id": "INJ-SD1041-LB-113",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ESP_SITE01-0093",
+      "row_index": 1442,
+      "csv_line": 1444,
+      "seq_value": "43",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1442
+    },
+    {
+      "error_id": "INJ-SD1041-LB-114",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE03-0051",
+      "row_index": 3919,
+      "csv_line": 3921,
+      "seq_value": "28",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3919
+    },
+    {
+      "error_id": "INJ-SD1041-LB-115",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0080",
+      "row_index": 1359,
+      "csv_line": 1361,
+      "seq_value": "2",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1359
+    },
+    {
+      "error_id": "INJ-SD1041-LB-116",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE01-0011",
+      "row_index": 2830,
+      "csv_line": 2832,
+      "seq_value": "3",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2830
+    },
+    {
+      "error_id": "INJ-SD1041-LB-117",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE01-0007",
+      "row_index": 2770,
+      "csv_line": 2772,
+      "seq_value": "6",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2770
+    },
+    {
+      "error_id": "INJ-SD1041-LB-118",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-FRA_SITE01-0099",
+      "row_index": 1776,
+      "csv_line": 1778,
+      "seq_value": "20",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1776
+    },
+    {
+      "error_id": "INJ-SD1041-LB-119",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 867,
+      "csv_line": 869,
+      "seq_value": "56",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 867
+    },
+    {
+      "error_id": "INJ-SD1041-LB-120",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE01-0090",
+      "row_index": 3294,
+      "csv_line": 3296,
+      "seq_value": "12",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3294
+    },
+    {
+      "error_id": "INJ-SD1041-LB-121",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-CAN_SITE01-0049",
+      "row_index": 592,
+      "csv_line": 594,
+      "seq_value": "40",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 592
+    },
+    {
+      "error_id": "INJ-SD1041-LB-122",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE01-0098",
+      "row_index": 3379,
+      "csv_line": 3381,
+      "seq_value": "6",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3379
+    },
+    {
+      "error_id": "INJ-SD1041-LB-123",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0089",
+      "row_index": 4837,
+      "csv_line": 4839,
+      "seq_value": "8",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4837
+    },
+    {
+      "error_id": "INJ-SD1041-LB-124",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-CAN_SITE01-0072",
+      "row_index": 698,
+      "csv_line": 700,
+      "seq_value": "6",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 698
+    },
+    {
+      "error_id": "INJ-SD1041-LB-125",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0026",
+      "row_index": 951,
+      "csv_line": 953,
+      "seq_value": "70",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 951
+    },
+    {
+      "error_id": "INJ-SD1041-LB-126",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-POL_SITE01-0014",
+      "row_index": 2429,
+      "csv_line": 2431,
+      "seq_value": "50",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2429
+    },
+    {
+      "error_id": "INJ-SD1041-LB-127",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ITA_SITE01-0017",
+      "row_index": 1942,
+      "csv_line": 1944,
+      "seq_value": "18",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1942
+    },
+    {
+      "error_id": "INJ-SD1041-LB-128",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ITA_SITE01-0041",
+      "row_index": 2031,
+      "csv_line": 2033,
+      "seq_value": "44",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2031
+    },
+    {
+      "error_id": "INJ-SD1041-LB-129",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-CAN_SITE01-0049",
+      "row_index": 604,
+      "csv_line": 606,
+      "seq_value": "52",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 604
+    },
+    {
+      "error_id": "INJ-SD1041-LB-130",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0040",
+      "row_index": 4514,
+      "csv_line": 4516,
+      "seq_value": "7",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4514
+    },
+    {
+      "error_id": "INJ-SD1041-LB-131",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ARG_SITE01-0025",
+      "row_index": 87,
+      "csv_line": 89,
+      "seq_value": "11",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 87
+    },
+    {
+      "error_id": "INJ-SD1041-LB-132",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE02-0053",
+      "row_index": 3488,
+      "csv_line": 3490,
+      "seq_value": "38",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3488
+    },
+    {
+      "error_id": "INJ-SD1041-LB-133",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 411,
+      "csv_line": 413,
+      "seq_value": "69",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 411
+    },
+    {
+      "error_id": "INJ-SD1041-LB-134",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE02-0053",
+      "row_index": 3485,
+      "csv_line": 3487,
+      "seq_value": "35",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3485
+    },
+    {
+      "error_id": "INJ-SD1041-LB-135",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0027",
+      "row_index": 973,
+      "csv_line": 975,
+      "seq_value": "22",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 973
+    },
+    {
+      "error_id": "INJ-SD1041-LB-136",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE01-0011",
+      "row_index": 2901,
+      "csv_line": 2903,
+      "seq_value": "74",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2901
+    },
+    {
+      "error_id": "INJ-SD1041-LB-137",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0089",
+      "row_index": 4862,
+      "csv_line": 4864,
+      "seq_value": "33",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4862
+    },
+    {
+      "error_id": "INJ-SD1041-LB-138",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0012",
+      "row_index": 846,
+      "csv_line": 848,
+      "seq_value": "35",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 846
+    },
+    {
+      "error_id": "INJ-SD1041-LB-139",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0016",
+      "row_index": 4234,
+      "csv_line": 4236,
+      "seq_value": "21",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4234
+    },
+    {
+      "error_id": "INJ-SD1041-LB-140",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ARG_SITE01-0022",
+      "row_index": 67,
+      "csv_line": 69,
+      "seq_value": "12",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 67
+    },
+    {
+      "error_id": "INJ-SD1041-LB-141",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE03-0071",
+      "row_index": 4029,
+      "csv_line": 4031,
+      "seq_value": "26",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4029
+    },
+    {
+      "error_id": "INJ-SD1041-LB-142",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0040",
+      "row_index": 4536,
+      "csv_line": 4538,
+      "seq_value": "29",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4536
+    },
+    {
+      "error_id": "INJ-SD1041-LB-143",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE03-0084",
+      "row_index": 4211,
+      "csv_line": 4213,
+      "seq_value": "75",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4211
+    },
+    {
+      "error_id": "INJ-SD1041-LB-144",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ARG_SITE01-0025",
+      "row_index": 122,
+      "csv_line": 124,
+      "seq_value": "46",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 122
+    },
+    {
+      "error_id": "INJ-SD1041-LB-145",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0033",
+      "row_index": 1115,
+      "csv_line": 1117,
+      "seq_value": "38",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1115
+    },
+    {
+      "error_id": "INJ-SD1041-LB-146",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-USA_SITE04-0066",
+      "row_index": 4713,
+      "csv_line": 4715,
+      "seq_value": "45",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4713
+    },
+    {
+      "error_id": "INJ-SD1041-LB-147",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-DEU_SITE01-0069",
+      "row_index": 1357,
+      "csv_line": 1359,
+      "seq_value": "21",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1357
+    },
+    {
+      "error_id": "INJ-SD1041-LB-148",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-ARG_SITE01-0032",
+      "row_index": 216,
+      "csv_line": 218,
+      "seq_value": "7",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "HEMATOLOGY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 216
+    },
+    {
+      "error_id": "INJ-SD1041-LB-149",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-POL_SITE01-0014",
+      "row_index": 2422,
+      "csv_line": 2424,
+      "seq_value": "43",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2422
+    },
+    {
+      "error_id": "INJ-SD1041-LB-150",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "LB",
+      "usubjid": "GB001-2001-CAN_SITE01-0008",
+      "row_index": 395,
+      "csv_line": 397,
+      "seq_value": "53",
+      "variables_modified": {
+        "LBCAT": {
+          "original": "CHEMISTRY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 395
+    },
+    {
+      "error_id": "INJ-SD1041-SC-187",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE04-0016",
+      "row_index": 324,
+      "csv_line": 326,
+      "seq_value": "4",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 324
+    },
+    {
+      "error_id": "INJ-SD1041-SC-188",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-DEU_SITE01-0050",
+      "row_index": 86,
+      "csv_line": 88,
+      "seq_value": "1",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 86
+    },
+    {
+      "error_id": "INJ-SD1041-SC-189",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE03-0058",
+      "row_index": 301,
+      "csv_line": 303,
+      "seq_value": "1",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 301
+    },
+    {
+      "error_id": "INJ-SD1041-SC-190",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE03-0071",
+      "row_index": 308,
+      "csv_line": 310,
+      "seq_value": "3",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "DISEASE HISTORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 308
+    },
+    {
+      "error_id": "INJ-SD1041-SC-191",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE01-0042",
+      "row_index": 227,
+      "csv_line": 229,
+      "seq_value": "3",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "DISEASE HISTORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 227
+    },
+    {
+      "error_id": "INJ-SD1041-SC-192",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-CAN_SITE01-0072",
+      "row_index": 50,
+      "csv_line": 52,
+      "seq_value": "3",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "DISEASE HISTORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 50
+    },
+    {
+      "error_id": "INJ-SD1041-SC-193",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE03-0051",
+      "row_index": 298,
+      "csv_line": 300,
+      "seq_value": "3",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "DISEASE HISTORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 298
+    },
+    {
+      "error_id": "INJ-SD1041-SC-194",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 121,
+      "csv_line": 123,
+      "seq_value": "2",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "PHYSICAL CHARACTERISTIC",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 121
+    },
+    {
+      "error_id": "INJ-SD1041-SC-195",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE03-0044",
+      "row_index": 291,
+      "csv_line": 293,
+      "seq_value": "1",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 291
+    },
+    {
+      "error_id": "INJ-SD1041-SC-196",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE01-0009",
+      "row_index": 211,
+      "csv_line": 213,
+      "seq_value": "3",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "DISEASE HISTORY",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 211
+    },
+    {
+      "error_id": "INJ-SD1041-SC-197",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE04-0064",
+      "row_index": 354,
+      "csv_line": 356,
+      "seq_value": "4",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 354
+    },
+    {
+      "error_id": "INJ-SD1041-SC-198",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-USA_SITE01-0057",
+      "row_index": 230,
+      "csv_line": 232,
+      "seq_value": "2",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "PHYSICAL CHARACTERISTIC",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 230
+    },
+    {
+      "error_id": "INJ-SD1041-SC-199",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-FRA_SITE01-0001",
+      "row_index": 116,
+      "csv_line": 118,
+      "seq_value": "1",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 116
+    },
+    {
+      "error_id": "INJ-SD1041-SC-200",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SC",
+      "usubjid": "GB001-2001-POL_SITE01-0065",
+      "row_index": 200,
+      "csv_line": 202,
+      "seq_value": "4",
+      "variables_modified": {
+        "SCCAT": {
+          "original": "LIFESTYLE",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 200
+    },
+    {
+      "error_id": "INJ-SD1041-SS-201",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SS",
+      "usubjid": "GB001-2001-FRA_SITE01-0073",
+      "row_index": 30,
+      "csv_line": 32,
+      "seq_value": "1",
+      "variables_modified": {
+        "SSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 30
+    },
+    {
+      "error_id": "INJ-SD1041-SS-202",
+      "rule_id": "SD1041",
+      "rule_message": "Values for --CAT and --SCAT are identical",
+      "category": "GO2",
+      "primitive": "populate_forbidden",
+      "domain": "SS",
+      "usubjid": "GB001-2001-FRA_SITE01-0034",
+      "row_index": 28,
+      "csv_line": 30,
+      "seq_value": "1",
+      "variables_modified": {
+        "SSCAT": {
+          "original": "",
+          "injected": "SAME_AS_OTHER"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 28
+    }
+  ],
+  "summary_by_rule": {
+    "SD1249": 1,
+    "SD1205": 6,
+    "SD1207": 6,
+    "SD1352": 6,
+    "SD1446": 5,
+    "SD1273": 33,
+    "SD1276": 29,
+    "SD1041": 192
+  },
+  "summary_by_category": {
+    "INT1": 86,
+    "GO2": 192
+  },
+  "summary_by_domain": {
+    "EX": 36,
+    "CM": 41,
+    "SU": 47,
+    "DS": 12,
+    "DV": 68,
+    "HO": 3,
+    "MH": 14,
+    "IE": 1,
+    "LB": 40,
+    "SC": 14,
+    "SS": 2
+  },
+  "summary_status": {
+    "injected": 278,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

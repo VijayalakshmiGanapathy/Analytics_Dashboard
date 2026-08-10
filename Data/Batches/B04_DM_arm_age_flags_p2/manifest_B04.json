@@ -1,0 +1,1606 @@
+{
+  "generated_at": "2026-07-25T16:54:17.559138",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_4xt10bmk",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 10,
+  "rules_skipped": 0,
+  "rules_injected": 10,
+  "total_mutations": 65,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1359-DM-001",
+      "rule_id": "SD1359",
+      "rule_message": "ARMNRS is not populated when ARMCD/ARM are not provided",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0046",
+      "row_index": 45,
+      "csv_line": 47,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "SCREEN FAILURE",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 45
+    },
+    {
+      "error_id": "INJ-SD1359-DM-002",
+      "rule_id": "SD1359",
+      "rule_message": "ARMNRS is not populated when ARMCD/ARM are not provided",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0009",
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "SCREEN FAILURE",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD1359-DM-003",
+      "rule_id": "SD1359",
+      "rule_message": "ARMNRS is not populated when ARMCD/ARM are not provided",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0067",
+      "row_index": 66,
+      "csv_line": 68,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "SCREEN FAILURE",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 66
+    },
+    {
+      "error_id": "INJ-SD1359-DM-004",
+      "rule_id": "SD1359",
+      "rule_message": "ARMNRS is not populated when ARMCD/ARM are not provided",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0076",
+      "row_index": 75,
+      "csv_line": 77,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "SCREEN FAILURE",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 75
+    },
+    {
+      "error_id": "INJ-SD1363-DM-001",
+      "rule_id": "SD1363",
+      "rule_message": "ARMCD/ARM is populated for a subject not assigned to treatment",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0070",
+      "row_index": 69,
+      "csv_line": 71,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "",
+          "injected": "P"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 69
+    },
+    {
+      "error_id": "INJ-SD1363-DM-001",
+      "rule_id": "SD1363",
+      "rule_message": "ARMCD/ARM is populated for a subject not assigned to treatment",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0070",
+      "row_index": 69,
+      "csv_line": 71,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "",
+          "injected": "Placebo"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 69
+    },
+    {
+      "error_id": "INJ-SD1363-DM-002",
+      "rule_id": "SD1363",
+      "rule_message": "ARMCD/ARM is populated for a subject not assigned to treatment",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0018",
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "",
+          "injected": "P"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD1363-DM-002",
+      "rule_id": "SD1363",
+      "rule_message": "ARMCD/ARM is populated for a subject not assigned to treatment",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0018",
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "",
+          "injected": "Placebo"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD1363-DM-003",
+      "rule_id": "SD1363",
+      "rule_message": "ARMCD/ARM is populated for a subject not assigned to treatment",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0026",
+      "row_index": 25,
+      "csv_line": 27,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMCD": {
+          "original": "",
+          "injected": "P"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 25
+    },
+    {
+      "error_id": "INJ-SD1363-DM-003",
+      "rule_id": "SD1363",
+      "rule_message": "ARMCD/ARM is populated for a subject not assigned to treatment",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0026",
+      "row_index": 25,
+      "csv_line": 27,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "",
+          "injected": "Placebo"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 25
+    },
+    {
+      "error_id": "INJ-SD1364-DM-001",
+      "rule_id": "SD1364",
+      "rule_message": "ACTARMCD/ACTARM is populated for a subject who wasn't treated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0075",
+      "row_index": 74,
+      "csv_line": 76,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "",
+          "injected": "P"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 74
+    },
+    {
+      "error_id": "INJ-SD1364-DM-001",
+      "rule_id": "SD1364",
+      "rule_message": "ACTARMCD/ACTARM is populated for a subject who wasn't treated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0075",
+      "row_index": 74,
+      "csv_line": 76,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "",
+          "injected": "Placebo"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 74
+    },
+    {
+      "error_id": "INJ-SD1364-DM-002",
+      "rule_id": "SD1364",
+      "rule_message": "ACTARMCD/ACTARM is populated for a subject who wasn't treated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0080",
+      "row_index": 79,
+      "csv_line": 81,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "",
+          "injected": "P"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 79
+    },
+    {
+      "error_id": "INJ-SD1364-DM-002",
+      "rule_id": "SD1364",
+      "rule_message": "ACTARMCD/ACTARM is populated for a subject who wasn't treated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0080",
+      "row_index": 79,
+      "csv_line": 81,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "",
+          "injected": "Placebo"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 79
+    },
+    {
+      "error_id": "INJ-SD1364-DM-003",
+      "rule_id": "SD1364",
+      "rule_message": "ACTARMCD/ACTARM is populated for a subject who wasn't treated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0100",
+      "row_index": 99,
+      "csv_line": 101,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "",
+          "injected": "P"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 99
+    },
+    {
+      "error_id": "INJ-SD1364-DM-003",
+      "rule_id": "SD1364",
+      "rule_message": "ACTARMCD/ACTARM is populated for a subject who wasn't treated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0100",
+      "row_index": 99,
+      "csv_line": 101,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARM": {
+          "original": "",
+          "injected": "Placebo"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 99
+    },
+    {
+      "error_id": "INJ-SD1358-DM-001",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0039",
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD1358-DM-002",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0011",
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 10
+    },
+    {
+      "error_id": "INJ-SD1358-DM-003",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0079",
+      "row_index": 78,
+      "csv_line": 80,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 78
+    },
+    {
+      "error_id": "INJ-SD1358-DM-004",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0093",
+      "row_index": 92,
+      "csv_line": 94,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 92
+    },
+    {
+      "error_id": "INJ-SD1358-DM-005",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0044",
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD1358-DM-006",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0049",
+      "row_index": 48,
+      "csv_line": 50,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 48
+    },
+    {
+      "error_id": "INJ-SD1358-DM-007",
+      "rule_id": "SD1358",
+      "rule_message": "ARMNRS is not populated, when ACTARMCD or ACTARM is NULL",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0017",
+      "row_index": 16,
+      "csv_line": 18,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 16
+    },
+    {
+      "error_id": "INJ-SD1360-DM-001",
+      "rule_id": "SD1360",
+      "rule_message": "ARMNRS is populated but ARMCD and ACTARMCD are populated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0006",
+      "row_index": 5,
+      "csv_line": 7,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5
+    },
+    {
+      "error_id": "INJ-SD1360-DM-002",
+      "rule_id": "SD1360",
+      "rule_message": "ARMNRS is populated but ARMCD and ACTARMCD are populated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0041",
+      "row_index": 40,
+      "csv_line": 42,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD1360-DM-003",
+      "rule_id": "SD1360",
+      "rule_message": "ARMNRS is populated but ARMCD and ACTARMCD are populated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0051",
+      "row_index": 50,
+      "csv_line": 52,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "failed_self_validation",
+      "failure_reason": "guard no longer holds: ARMCD != '' and ACTARMCD != ''",
+      "clean_row_index": 50
+    },
+    {
+      "error_id": "INJ-SD1360-DM-004",
+      "rule_id": "SD1360",
+      "rule_message": "ARMNRS is populated but ARMCD and ACTARMCD are populated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0019",
+      "row_index": 18,
+      "csv_line": 20,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 18
+    },
+    {
+      "error_id": "INJ-SD1360-DM-005",
+      "rule_id": "SD1360",
+      "rule_message": "ARMNRS is populated but ARMCD and ACTARMCD are populated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0086",
+      "row_index": 85,
+      "csv_line": 87,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 85
+    },
+    {
+      "error_id": "INJ-SD1360-DM-006",
+      "rule_id": "SD1360",
+      "rule_message": "ARMNRS is populated but ARMCD and ACTARMCD are populated",
+      "category": "DM01",
+      "primitive": "populate_forbidden",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": null,
+      "variables_modified": {
+        "ARMNRS": {
+          "original": "",
+          "injected": "SCREEN FAILURE"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1361-DM-001",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0032",
+      "row_index": 31,
+      "csv_line": 33,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 31
+    },
+    {
+      "error_id": "INJ-SD1361-DM-002",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0043",
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD1361-DM-003",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0063",
+      "row_index": 62,
+      "csv_line": 64,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 62
+    },
+    {
+      "error_id": "INJ-SD1361-DM-004",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0068",
+      "row_index": 67,
+      "csv_line": 69,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 67
+    },
+    {
+      "error_id": "INJ-SD1361-DM-005",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0005",
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 3 \u2014 1000 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1361-DM-006",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0087",
+      "row_index": 86,
+      "csv_line": 88,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 1 \u2014 10 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 86
+    },
+    {
+      "error_id": "INJ-SD1361-DM-007",
+      "rule_id": "SD1361",
+      "rule_message": "ARM is populated, but ARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0093",
+      "row_index": 92,
+      "csv_line": 94,
+      "seq_value": null,
+      "variables_modified": {
+        "ARM": {
+          "original": "Dose 2 \u2014 100 TCID50 intranasal SARS-CoV-2 + pre-emptive remdesivir",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 92
+    },
+    {
+      "error_id": "INJ-SD1362-DM-001",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0091",
+      "row_index": 90,
+      "csv_line": 92,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE2",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 90
+    },
+    {
+      "error_id": "INJ-SD1362-DM-002",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0013",
+      "row_index": 12,
+      "csv_line": 14,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE3",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 12
+    },
+    {
+      "error_id": "INJ-SD1362-DM-003",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0047",
+      "row_index": 46,
+      "csv_line": 48,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE2",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 46
+    },
+    {
+      "error_id": "INJ-SD1362-DM-004",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0003",
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE1",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD1362-DM-005",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0074",
+      "row_index": 73,
+      "csv_line": 75,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE2",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 73
+    },
+    {
+      "error_id": "INJ-SD1362-DM-006",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0051",
+      "row_index": 50,
+      "csv_line": 52,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE1",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 50
+    },
+    {
+      "error_id": "INJ-SD1362-DM-007",
+      "rule_id": "SD1362",
+      "rule_message": "ACTARM is populated, but ACTARMCD is null, or vice versa",
+      "category": "DM01",
+      "primitive": "blank_field",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0069",
+      "row_index": 68,
+      "csv_line": 70,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE3",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 68
+    },
+    {
+      "error_id": "INJ-SD1240-DM-001",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0018",
+      "row_index": 47,
+      "csv_line": 49,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "264 rows",
+          "injected": "262 rows (2 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 47
+    },
+    {
+      "error_id": "INJ-SD1240-DM-002",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0068",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "262 rows",
+          "injected": "259 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1240-DM-003",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0008",
+      "row_index": 20,
+      "csv_line": 22,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "259 rows",
+          "injected": "257 rows (2 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 20
+    },
+    {
+      "error_id": "INJ-SD1240-DM-004",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0075",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "257 rows",
+          "injected": "255 rows (2 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1240-DM-005",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0034",
+      "row_index": 87,
+      "csv_line": 89,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "255 rows",
+          "injected": "252 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 87
+    },
+    {
+      "error_id": "INJ-SD1240-DM-006",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0100",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "252 rows",
+          "injected": "250 rows (2 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1240-DM-007",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0013",
+      "row_index": 33,
+      "csv_line": 35,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "250 rows",
+          "injected": "247 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 33
+    },
+    {
+      "error_id": "INJ-SD1240-DM-008",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0048",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "247 rows",
+          "injected": "244 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1240-DM-009",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0045",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "244 rows",
+          "injected": "241 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1240-DM-010",
+      "rule_id": "SD1240",
+      "rule_message": "No Informed Consent Obtained record in DS domain for subject",
+      "category": "DM02",
+      "primitive": "cross_domain_orphan",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0044",
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "DS": {
+          "original": "241 rows",
+          "injected": "238 rows (3 removed)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1322-DM-001",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0100",
+      "row_index": 99,
+      "csv_line": 101,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 99
+    },
+    {
+      "error_id": "INJ-SD1322-DM-002",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0029",
+      "row_index": 28,
+      "csv_line": 30,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 28
+    },
+    {
+      "error_id": "INJ-SD1322-DM-003",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0038",
+      "row_index": 37,
+      "csv_line": 39,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 37
+    },
+    {
+      "error_id": "INJ-SD1322-DM-004",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0079",
+      "row_index": 78,
+      "csv_line": 80,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 78
+    },
+    {
+      "error_id": "INJ-SD1322-DM-005",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0089",
+      "row_index": 88,
+      "csv_line": 90,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 88
+    },
+    {
+      "error_id": "INJ-SD1322-DM-006",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0042",
+      "row_index": 41,
+      "csv_line": 43,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 41
+    },
+    {
+      "error_id": "INJ-SD1322-DM-007",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0009",
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD1322-DM-008",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0078",
+      "row_index": 77,
+      "csv_line": 79,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 77
+    },
+    {
+      "error_id": "INJ-SD1322-DM-009",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0082",
+      "row_index": 81,
+      "csv_line": 83,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 81
+    },
+    {
+      "error_id": "INJ-SD1322-DM-010",
+      "rule_id": "SD1322",
+      "rule_message": "Value for COUNTRY not found in ISO 3166",
+      "category": "DM01",
+      "primitive": "invalid_codelist",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0072",
+      "row_index": 71,
+      "csv_line": 73,
+      "seq_value": null,
+      "variables_modified": {
+        "COUNTRY": {
+          "original": "GBR",
+          "injected": "ZZZ_INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 71
+    },
+    {
+      "error_id": "INJ-SD1340-DM-001",
+      "rule_id": "SD1340",
+      "rule_message": "EX record is present, when subject is not treated",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0066",
+      "row_index": 65,
+      "csv_line": 67,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE2",
+          "injected": "NOTTRT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs EX.USUBJID (set_source_expect_target); EX.USUBJID='COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0066' (expected 'Y')",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 65
+    },
+    {
+      "error_id": "INJ-SD1340-DM-003",
+      "rule_id": "SD1340",
+      "rule_message": "EX record is present, when subject is not treated",
+      "category": "INT1",
+      "primitive": "cross_domain_mismatch",
+      "domain": "DM",
+      "usubjid": "COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0071",
+      "row_index": 70,
+      "csv_line": 72,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMCD": {
+          "original": "DOSE2",
+          "injected": "NOTTRT"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs EX.USUBJID (set_source_expect_target); EX.USUBJID='COVHIC001-CHALLENGE-UK_ICL_HVIVO01-0071' (expected 'Y')",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 70
+    }
+  ],
+  "summary_by_rule": {
+    "SD1359": 4,
+    "SD1363": 6,
+    "SD1364": 6,
+    "SD1358": 7,
+    "SD1360": 6,
+    "SD1361": 7,
+    "SD1362": 7,
+    "SD1240": 10,
+    "SD1322": 10,
+    "SD1340": 2
+  },
+  "summary_by_category": {
+    "DM01": 53,
+    "DM02": 10,
+    "INT1": 2
+  },
+  "summary_by_domain": {
+    "DM": 65
+  },
+  "summary_status": {
+    "injected": 64,
+    "overwritten": 0,
+    "failed_self_validation": 1
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors.",
+    "0 mutations overwritten by later rules; 1 failed self-validation. See per-record status."
+  ]
+}

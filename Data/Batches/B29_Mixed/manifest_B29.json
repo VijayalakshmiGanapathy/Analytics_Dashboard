@@ -1,0 +1,1363 @@
+{
+  "generated_at": "2026-07-25T17:54:31.239432",
+  "seed": 0,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_l5qkjevl",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 0,
+  "rules_available": 467,
+  "rules_injectable": 6,
+  "rules_skipped": 0,
+  "rules_injected": 6,
+  "total_mutations": 55,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1217-TS-001",
+      "rule_id": "SD1217",
+      "rule_message": "Invalid TSVAL value for AGEMIN",
+      "category": "TS01",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "P12Y",
+          "injected": "INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1295-TS-001",
+      "rule_id": "SD1295",
+      "rule_message": "Invalid TSVAL value for ADDON parameter",
+      "category": "TS01",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "N",
+          "injected": "INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD2231-TS-001",
+      "rule_id": "SD2231",
+      "rule_message": "Missing INTTYPE Trial Summary Parameter",
+      "category": "TS02I1/TS02V1",
+      "primitive": "delete_row",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "INTTYPE",
+          "injected": "(row deleted)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 12
+    },
+    {
+      "error_id": "INJ-SD2249-TS-001",
+      "rule_id": "SD2249",
+      "rule_message": "Invalid TSVAL value for ACTSUB",
+      "category": "TS03",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "240",
+          "injected": "INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD2266-TS-001",
+      "rule_id": "SD2266",
+      "rule_message": "Invalid TSVCDREF value for TDIGRP",
+      "category": "TS03",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 37,
+      "csv_line": 39,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVCDREF": {
+          "original": "SNOMED",
+          "injected": "INVALID_REF"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-CT2003-LB-001",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0059",
+      "row_index": 218,
+      "csv_line": 220,
+      "seq_value": "37",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 218
+    },
+    {
+      "error_id": "INJ-CT2003-LB-002",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0022",
+      "row_index": 83,
+      "csv_line": 85,
+      "seq_value": "28",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "WBC",
+          "injected": "WBC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 83
+    },
+    {
+      "error_id": "INJ-CT2003-LB-003",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE14-0046",
+      "row_index": 2478,
+      "csv_line": 2480,
+      "seq_value": "1",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2478
+    },
+    {
+      "error_id": "INJ-CT2003-LB-004",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE14-0035",
+      "row_index": 2465,
+      "csv_line": 2467,
+      "seq_value": "2",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2465
+    },
+    {
+      "error_id": "INJ-CT2003-LB-005",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE11-0089",
+      "row_index": 2125,
+      "csv_line": 2127,
+      "seq_value": "12",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "HGB",
+          "injected": "HGB_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2125
+    },
+    {
+      "error_id": "INJ-CT2003-LB-006",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE14-0061",
+      "row_index": 2506,
+      "csv_line": 2508,
+      "seq_value": "22",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2506
+    },
+    {
+      "error_id": "INJ-CT2003-LB-007",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0083",
+      "row_index": 261,
+      "csv_line": 263,
+      "seq_value": "24",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 261
+    },
+    {
+      "error_id": "INJ-CT2003-LB-008",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE08-0067",
+      "row_index": 1482,
+      "csv_line": 1484,
+      "seq_value": "41",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1482
+    },
+    {
+      "error_id": "INJ-CT2003-LB-009",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0082",
+      "row_index": 235,
+      "csv_line": 237,
+      "seq_value": "5",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "HGB",
+          "injected": "HGB_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 235
+    },
+    {
+      "error_id": "INJ-CT2003-LB-010",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE04-0070",
+      "row_index": 782,
+      "csv_line": 784,
+      "seq_value": "41",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 782
+    },
+    {
+      "error_id": "INJ-CT2003-LB-011",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE08-0067",
+      "row_index": 1465,
+      "csv_line": 1467,
+      "seq_value": "24",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1465
+    },
+    {
+      "error_id": "INJ-CT2003-LB-012",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE13-0100",
+      "row_index": 2364,
+      "csv_line": 2366,
+      "seq_value": "13",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2364
+    },
+    {
+      "error_id": "INJ-CT2003-LB-013",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE09-0038",
+      "row_index": 1584,
+      "csv_line": 1586,
+      "seq_value": "10",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1584
+    },
+    {
+      "error_id": "INJ-CT2003-LB-014",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE04-0073",
+      "row_index": 809,
+      "csv_line": 811,
+      "seq_value": "26",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "HGB",
+          "injected": "HGB_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 809
+    },
+    {
+      "error_id": "INJ-CT2003-LB-015",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE13-0002",
+      "row_index": 2238,
+      "csv_line": 2240,
+      "seq_value": "34",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2238
+    },
+    {
+      "error_id": "INJ-CT2003-LB-016",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE06-0054",
+      "row_index": 1151,
+      "csv_line": 1153,
+      "seq_value": "46",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "GLUC",
+          "injected": "GLUC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1151
+    },
+    {
+      "error_id": "INJ-CT2003-LB-017",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0039",
+      "row_index": 118,
+      "csv_line": 120,
+      "seq_value": "14",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "WBC",
+          "injected": "WBC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 118
+    },
+    {
+      "error_id": "INJ-CT2003-LB-018",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0022",
+      "row_index": 64,
+      "csv_line": 66,
+      "seq_value": "9",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 64
+    },
+    {
+      "error_id": "INJ-CT2003-LB-019",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE11-0023",
+      "row_index": 1888,
+      "csv_line": 1890,
+      "seq_value": "20",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1888
+    },
+    {
+      "error_id": "INJ-CT2003-LB-020",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE11-0033",
+      "row_index": 1973,
+      "csv_line": 1975,
+      "seq_value": "42",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "WBC",
+          "injected": "WBC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1973
+    },
+    {
+      "error_id": "INJ-CT2003-LB-021",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0007",
+      "row_index": 48,
+      "csv_line": 50,
+      "seq_value": "49",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "WBC",
+          "injected": "WBC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 48
+    },
+    {
+      "error_id": "INJ-CT2003-LB-022",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE09-0038",
+      "row_index": 1588,
+      "csv_line": 1590,
+      "seq_value": "14",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "WBC",
+          "injected": "WBC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1588
+    },
+    {
+      "error_id": "INJ-CT2003-LB-023",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE13-0100",
+      "row_index": 2381,
+      "csv_line": 2383,
+      "seq_value": "30",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2381
+    },
+    {
+      "error_id": "INJ-CT2003-LB-024",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE10-0062",
+      "row_index": 1846,
+      "csv_line": 1848,
+      "seq_value": "27",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1846
+    },
+    {
+      "error_id": "INJ-CT2003-LB-025",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE11-0023",
+      "row_index": 1905,
+      "csv_line": 1907,
+      "seq_value": "37",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1905
+    },
+    {
+      "error_id": "INJ-CT2003-LB-026",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE04-0070",
+      "row_index": 758,
+      "csv_line": 760,
+      "seq_value": "17",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 758
+    },
+    {
+      "error_id": "INJ-CT2003-LB-027",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE09-0085",
+      "row_index": 1765,
+      "csv_line": 1767,
+      "seq_value": "30",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1765
+    },
+    {
+      "error_id": "INJ-CT2003-LB-028",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0007",
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": "16",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-CT2003-LB-029",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE03-0006",
+      "row_index": 509,
+      "csv_line": 511,
+      "seq_value": "48",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 509
+    },
+    {
+      "error_id": "INJ-CT2003-LB-030",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE15-0003",
+      "row_index": 2655,
+      "csv_line": 2657,
+      "seq_value": "3",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2655
+    },
+    {
+      "error_id": "INJ-CT2003-LB-031",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE02-0051",
+      "row_index": 365,
+      "csv_line": 367,
+      "seq_value": "2",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 365
+    },
+    {
+      "error_id": "INJ-CT2003-LB-032",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0025",
+      "row_index": 98,
+      "csv_line": 100,
+      "seq_value": "1",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 98
+    },
+    {
+      "error_id": "INJ-CT2003-LB-033",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0007",
+      "row_index": 7,
+      "csv_line": 9,
+      "seq_value": "8",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7
+    },
+    {
+      "error_id": "INJ-CT2003-LB-034",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE15-0032",
+      "row_index": 2727,
+      "csv_line": 2729,
+      "seq_value": "19",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "HGB",
+          "injected": "HGB_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2727
+    },
+    {
+      "error_id": "INJ-CT2003-LB-035",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE05-0024",
+      "row_index": 893,
+      "csv_line": 895,
+      "seq_value": "61",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "HGB",
+          "injected": "HGB_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 893
+    },
+    {
+      "error_id": "INJ-CT2003-LB-036",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE03-0006",
+      "row_index": 514,
+      "csv_line": 516,
+      "seq_value": "53",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "GLUC",
+          "injected": "GLUC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 514
+    },
+    {
+      "error_id": "INJ-CT2003-LB-037",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE15-0074",
+      "row_index": 2826,
+      "csv_line": 2828,
+      "seq_value": "13",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2826
+    },
+    {
+      "error_id": "INJ-CT2003-LB-038",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE10-0028",
+      "row_index": 1813,
+      "csv_line": 1815,
+      "seq_value": "1",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1813
+    },
+    {
+      "error_id": "INJ-CT2003-LB-039",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE06-0098",
+      "row_index": 1184,
+      "csv_line": 1186,
+      "seq_value": "9",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1184
+    },
+    {
+      "error_id": "INJ-CT2003-LB-040",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE14-0088",
+      "row_index": 2529,
+      "csv_line": 2531,
+      "seq_value": "3",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2529
+    },
+    {
+      "error_id": "INJ-CT2003-LB-041",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE09-0055",
+      "row_index": 1620,
+      "csv_line": 1622,
+      "seq_value": "11",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "GLUC",
+          "injected": "GLUC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1620
+    },
+    {
+      "error_id": "INJ-CT2003-LB-042",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE07-0053",
+      "row_index": 1241,
+      "csv_line": 1243,
+      "seq_value": "10",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "CREAT",
+          "injected": "CREAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1241
+    },
+    {
+      "error_id": "INJ-CT2003-LB-043",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE11-0089",
+      "row_index": 2135,
+      "csv_line": 2137,
+      "seq_value": "22",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2135
+    },
+    {
+      "error_id": "INJ-CT2003-LB-044",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE10-0062",
+      "row_index": 1842,
+      "csv_line": 1844,
+      "seq_value": "23",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1842
+    },
+    {
+      "error_id": "INJ-CT2003-LB-045",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE01-0007",
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "25",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "GLUC",
+          "injected": "GLUC_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-CT2003-LB-046",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE05-0024",
+      "row_index": 879,
+      "csv_line": 881,
+      "seq_value": "47",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "HGB",
+          "injected": "HGB_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 879
+    },
+    {
+      "error_id": "INJ-CT2003-LB-047",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE09-0008",
+      "row_index": 1547,
+      "csv_line": 1549,
+      "seq_value": "29",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "ALT",
+          "injected": "ALT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1547
+    },
+    {
+      "error_id": "INJ-CT2003-LB-048",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE11-0033",
+      "row_index": 1958,
+      "csv_line": 1960,
+      "seq_value": "27",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1958
+    },
+    {
+      "error_id": "INJ-CT2003-LB-049",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE09-0055",
+      "row_index": 1632,
+      "csv_line": 1634,
+      "seq_value": "23",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "AST",
+          "injected": "AST_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1632
+    },
+    {
+      "error_id": "INJ-CT2003-LB-050",
+      "rule_id": "CT2003",
+      "rule_message": "Coded and Decoded values do not have the same Code in CDISC CT",
+      "category": "ALL1",
+      "primitive": "mismatch_pair",
+      "domain": "LB",
+      "usubjid": "P261-402-USL261-USA_SITE08-0036",
+      "row_index": 1412,
+      "csv_line": 1414,
+      "seq_value": "6",
+      "variables_modified": {
+        "LBTESTCD": {
+          "original": "PLAT",
+          "injected": "PLAT_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1412
+    }
+  ],
+  "summary_by_rule": {
+    "SD1217": 1,
+    "SD1295": 1,
+    "SD2231": 1,
+    "SD2249": 1,
+    "SD2266": 1,
+    "CT2003": 50
+  },
+  "summary_by_category": {
+    "TS01": 2,
+    "TS02I1/TS02V1": 1,
+    "TS03": 2,
+    "ALL1": 50
+  },
+  "summary_by_domain": {
+    "TS": 5,
+    "LB": 50
+  },
+  "summary_status": {
+    "injected": 55,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

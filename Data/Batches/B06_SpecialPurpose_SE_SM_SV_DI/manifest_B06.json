@@ -1,0 +1,4708 @@
+{
+  "generated_at": "2026-07-25T16:58:50.537724",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_vikiwzqf",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 10,
+  "rules_skipped": 0,
+  "rules_injected": 10,
+  "total_mutations": 194,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1031-SV-001",
+      "rule_id": "SD1031",
+      "rule_message": "Value for --ENRF is populated, when RFENDTC is NULL",
+      "category": "GO2",
+      "primitive": "set_invalid_value",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0098",
+      "row_index": 92,
+      "csv_line": 94,
+      "seq_value": "1",
+      "variables_modified": {
+        "SVENRF": {
+          "original": "",
+          "injected": "DURING"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 92
+    },
+    {
+      "error_id": "INJ-SD1031-DS-002",
+      "rule_id": "SD1031",
+      "rule_message": "Value for --ENRF is populated, when RFENDTC is NULL",
+      "category": "GO2",
+      "primitive": "set_invalid_value",
+      "domain": "DS",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0058",
+      "row_index": 151,
+      "csv_line": 153,
+      "seq_value": "1",
+      "variables_modified": {
+        "DSENRF": {
+          "original": "",
+          "injected": "DURING"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 151
+    },
+    {
+      "error_id": "INJ-SD1031-IE-003",
+      "rule_id": "SD1031",
+      "rule_message": "Value for --ENRF is populated, when RFENDTC is NULL",
+      "category": "GO2",
+      "primitive": "set_invalid_value",
+      "domain": "IE",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0075",
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": "1",
+      "variables_modified": {
+        "IEENRF": {
+          "original": "",
+          "injected": "DURING"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD0019-TS-001",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Actual Number of Subjects",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD0019-TS-002",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Adaptive Design",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD0019-TS-003",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Added on to Existing Treatments",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD0019-TS-004",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 3,
+      "csv_line": 5,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Planned Maximum Age of Subjects",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3
+    },
+    {
+      "error_id": "INJ-SD0019-TS-005",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Planned Minimum Age of Subjects",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD0019-TS-006",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 5,
+      "csv_line": 7,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Data Cutoff Description",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5
+    },
+    {
+      "error_id": "INJ-SD0019-TS-007",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 6,
+      "csv_line": 8,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Data Cutoff Date",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6
+    },
+    {
+      "error_id": "INJ-SD0019-TS-008",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 7,
+      "csv_line": 9,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Extension Trial Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7
+    },
+    {
+      "error_id": "INJ-SD0019-TS-009",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Planned Country of Investigational Sites",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD0019-TS-010",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 9,
+      "csv_line": 11,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Healthy Subject Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 9
+    },
+    {
+      "error_id": "INJ-SD0019-TS-011",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Disease/Condition Indication",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 10
+    },
+    {
+      "error_id": "INJ-SD0019-TS-012",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 11,
+      "csv_line": 13,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Intervention Model",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 11
+    },
+    {
+      "error_id": "INJ-SD0019-TS-013",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 12,
+      "csv_line": 14,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Intervention Type",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 12
+    },
+    {
+      "error_id": "INJ-SD0019-TS-014",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 13,
+      "csv_line": 15,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Length",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 13
+    },
+    {
+      "error_id": "INJ-SD0019-TS-015",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 14,
+      "csv_line": 16,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Planned Number of Arms",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD0019-TS-016",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Number of Groups/Cohorts",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-SD0019-TS-017",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 16,
+      "csv_line": 18,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Primary Objective",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 16
+    },
+    {
+      "error_id": "INJ-SD0019-TS-018",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Secondary Objective",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD0019-TS-019",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 18,
+      "csv_line": 20,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Ongoing Study Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 18
+    },
+    {
+      "error_id": "INJ-SD0019-TS-020",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 19,
+      "csv_line": 21,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Primary Outcome Measure",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 19
+    },
+    {
+      "error_id": "INJ-SD0019-TS-021",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 20,
+      "csv_line": 22,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Pharmacologic Class",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 20
+    },
+    {
+      "error_id": "INJ-SD0019-TS-022",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 21,
+      "csv_line": 23,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Pediatric Postmarket Study Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 21
+    },
+    {
+      "error_id": "INJ-SD0019-TS-023",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 22,
+      "csv_line": 24,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Pediatric Study Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 22
+    },
+    {
+      "error_id": "INJ-SD0019-TS-024",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 23,
+      "csv_line": 25,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Pediatric Investigation Plan Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 23
+    },
+    {
+      "error_id": "INJ-SD0019-TS-025",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Planned Number of Subjects",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD0019-TS-026",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 25,
+      "csv_line": 27,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial is Randomized",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 25
+    },
+    {
+      "error_id": "INJ-SD0019-TS-027",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 26,
+      "csv_line": 28,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Rare Disease Indicator",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 26
+    },
+    {
+      "error_id": "INJ-SD0019-TS-028",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 27,
+      "csv_line": 29,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Registry Identifier",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 27
+    },
+    {
+      "error_id": "INJ-SD0019-TS-029",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 28,
+      "csv_line": 30,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "SDTM IG Version",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 28
+    },
+    {
+      "error_id": "INJ-SD0019-TS-030",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 29,
+      "csv_line": 31,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "SDTM Version",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 29
+    },
+    {
+      "error_id": "INJ-SD0019-TS-031",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 30,
+      "csv_line": 32,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Study End Date",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 30
+    },
+    {
+      "error_id": "INJ-SD0019-TS-032",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 31,
+      "csv_line": 33,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Sex of Participants",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 31
+    },
+    {
+      "error_id": "INJ-SD0019-TS-033",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Clinical Study Sponsor",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD0019-TS-034",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 33,
+      "csv_line": 35,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Study Start Date",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 33
+    },
+    {
+      "error_id": "INJ-SD0019-TS-035",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 34,
+      "csv_line": 36,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Study Stop Rules",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 34
+    },
+    {
+      "error_id": "INJ-SD0019-TS-036",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 35,
+      "csv_line": 37,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Study Type",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 35
+    },
+    {
+      "error_id": "INJ-SD0019-TS-037",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 36,
+      "csv_line": 38,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Blinding Schema",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 36
+    },
+    {
+      "error_id": "INJ-SD0019-TS-038",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 37,
+      "csv_line": 39,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Control Type",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 37
+    },
+    {
+      "error_id": "INJ-SD0019-TS-039",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Diagnosis Group",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD0019-TS-040",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 39,
+      "csv_line": 41,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Therapeutic Area",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 39
+    },
+    {
+      "error_id": "INJ-SD0019-TS-041",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 40,
+      "csv_line": 42,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Intent Type",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD0019-TS-042",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 41,
+      "csv_line": 43,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Title",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 41
+    },
+    {
+      "error_id": "INJ-SD0019-TS-043",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Phase Classification",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD0019-TS-044",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Investigational Therapy or Treatment",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD0019-TS-045",
+      "rule_id": "SD0019",
+      "rule_message": "Invalid value for --PARM variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 44,
+      "csv_line": 46,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARM": {
+          "original": "Trial Type",
+          "injected": "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789101112"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 44
+    },
+    {
+      "error_id": "INJ-SD0020-TS-001",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 0,
+      "csv_line": 2,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "ACTSUB",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 0
+    },
+    {
+      "error_id": "INJ-SD0020-TS-002",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "ADAPT",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD0020-TS-003",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "ADDON",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD0020-TS-004",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 3,
+      "csv_line": 5,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "AGEMAX",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 3
+    },
+    {
+      "error_id": "INJ-SD0020-TS-005",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "AGEMIN",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD0020-TS-006",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 5,
+      "csv_line": 7,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "DCUTDESC",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 5
+    },
+    {
+      "error_id": "INJ-SD0020-TS-007",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 6,
+      "csv_line": 8,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "DCUTDTC",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 6
+    },
+    {
+      "error_id": "INJ-SD0020-TS-008",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 7,
+      "csv_line": 9,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "EXTTIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7
+    },
+    {
+      "error_id": "INJ-SD0020-TS-009",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "FCNTRY",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD0020-TS-010",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 9,
+      "csv_line": 11,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "HLTSUBJI",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 9
+    },
+    {
+      "error_id": "INJ-SD0020-TS-011",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 10,
+      "csv_line": 12,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "INDIC",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 10
+    },
+    {
+      "error_id": "INJ-SD0020-TS-012",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 11,
+      "csv_line": 13,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "INTMODEL",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 11
+    },
+    {
+      "error_id": "INJ-SD0020-TS-013",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 12,
+      "csv_line": 14,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "INTTYPE",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 12
+    },
+    {
+      "error_id": "INJ-SD0020-TS-014",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 13,
+      "csv_line": 15,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "LENGTH",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 13
+    },
+    {
+      "error_id": "INJ-SD0020-TS-015",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 14,
+      "csv_line": 16,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "NARMS",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 14
+    },
+    {
+      "error_id": "INJ-SD0020-TS-016",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 15,
+      "csv_line": 17,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "NCOHORT",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 15
+    },
+    {
+      "error_id": "INJ-SD0020-TS-017",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 16,
+      "csv_line": 18,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "OBJPRIM",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 16
+    },
+    {
+      "error_id": "INJ-SD0020-TS-018",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 17,
+      "csv_line": 19,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "OBJSEC",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 17
+    },
+    {
+      "error_id": "INJ-SD0020-TS-019",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 18,
+      "csv_line": 20,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "ONGOSIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 18
+    },
+    {
+      "error_id": "INJ-SD0020-TS-020",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 19,
+      "csv_line": 21,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "OUTMSPRI",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 19
+    },
+    {
+      "error_id": "INJ-SD0020-TS-021",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 20,
+      "csv_line": 22,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "PCLAS",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 20
+    },
+    {
+      "error_id": "INJ-SD0020-TS-022",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 21,
+      "csv_line": 23,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "PDPSTIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 21
+    },
+    {
+      "error_id": "INJ-SD0020-TS-023",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 22,
+      "csv_line": 24,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "PDSTIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 22
+    },
+    {
+      "error_id": "INJ-SD0020-TS-024",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 23,
+      "csv_line": 25,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "PIPIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 23
+    },
+    {
+      "error_id": "INJ-SD0020-TS-025",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 24,
+      "csv_line": 26,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "PLANSUB",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD0020-TS-026",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 25,
+      "csv_line": 27,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "RANDOM",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 25
+    },
+    {
+      "error_id": "INJ-SD0020-TS-027",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 26,
+      "csv_line": 28,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "RDIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 26
+    },
+    {
+      "error_id": "INJ-SD0020-TS-028",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 27,
+      "csv_line": 29,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "REGID",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 27
+    },
+    {
+      "error_id": "INJ-SD0020-TS-029",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 28,
+      "csv_line": 30,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "SDTIGVER",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 28
+    },
+    {
+      "error_id": "INJ-SD0020-TS-030",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 29,
+      "csv_line": 31,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "SDTMVER",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 29
+    },
+    {
+      "error_id": "INJ-SD0020-TS-031",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 30,
+      "csv_line": 32,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "SENDTC",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 30
+    },
+    {
+      "error_id": "INJ-SD0020-TS-032",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 31,
+      "csv_line": 33,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "SEXPOP",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 31
+    },
+    {
+      "error_id": "INJ-SD0020-TS-033",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "SPONSOR",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD0020-TS-034",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 33,
+      "csv_line": 35,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "SSTDTC",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 33
+    },
+    {
+      "error_id": "INJ-SD0020-TS-035",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 34,
+      "csv_line": 36,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "STOPRULE",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 34
+    },
+    {
+      "error_id": "INJ-SD0020-TS-036",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 35,
+      "csv_line": 37,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "STYPE",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 35
+    },
+    {
+      "error_id": "INJ-SD0020-TS-037",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 36,
+      "csv_line": 38,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TBLIND",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 36
+    },
+    {
+      "error_id": "INJ-SD0020-TS-038",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 37,
+      "csv_line": 39,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TCNTRL",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 37
+    },
+    {
+      "error_id": "INJ-SD0020-TS-039",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TDIGRP",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD0020-TS-040",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 39,
+      "csv_line": 41,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "THERAREA",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 39
+    },
+    {
+      "error_id": "INJ-SD0020-TS-041",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 40,
+      "csv_line": 42,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TINDTP",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 40
+    },
+    {
+      "error_id": "INJ-SD0020-TS-042",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 41,
+      "csv_line": 43,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TITLE",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 41
+    },
+    {
+      "error_id": "INJ-SD0020-TS-043",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 42,
+      "csv_line": 44,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TPHASE",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 42
+    },
+    {
+      "error_id": "INJ-SD0020-TS-044",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 43,
+      "csv_line": 45,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TRT",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 43
+    },
+    {
+      "error_id": "INJ-SD0020-TS-045",
+      "rule_id": "SD0020",
+      "rule_message": "Invalid value for --PARMCD variable",
+      "category": "MDAP",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 44,
+      "csv_line": 46,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "TTYPE",
+          "injected": "TOOLONGCD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 44
+    },
+    {
+      "error_id": "INJ-SD1368-SM-001",
+      "rule_id": "SD1368",
+      "rule_message": "SMSTDTC is null",
+      "category": "SP01",
+      "primitive": "blank_field",
+      "domain": "SM",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0067",
+      "row_index": 7,
+      "csv_line": 9,
+      "seq_value": "1",
+      "variables_modified": {
+        "SMSTDTC": {
+          "original": "2021-11-28",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 7
+    },
+    {
+      "error_id": "INJ-SD1368-SM-002",
+      "rule_id": "SD1368",
+      "rule_message": "SMSTDTC is null",
+      "category": "SP01",
+      "primitive": "blank_field",
+      "domain": "SM",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0099",
+      "row_index": 78,
+      "csv_line": 80,
+      "seq_value": "1",
+      "variables_modified": {
+        "SMSTDTC": {
+          "original": "2023-03-13",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 78
+    },
+    {
+      "error_id": "INJ-SD1368-SM-003",
+      "rule_id": "SD1368",
+      "rule_message": "SMSTDTC is null",
+      "category": "SP01",
+      "primitive": "blank_field",
+      "domain": "SM",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0054",
+      "row_index": 64,
+      "csv_line": 66,
+      "seq_value": "1",
+      "variables_modified": {
+        "SMSTDTC": {
+          "original": "2022-04-07",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 64
+    },
+    {
+      "error_id": "INJ-SD1368-SM-004",
+      "rule_id": "SD1368",
+      "rule_message": "SMSTDTC is null",
+      "category": "SP01",
+      "primitive": "blank_field",
+      "domain": "SM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0086",
+      "row_index": 39,
+      "csv_line": 41,
+      "seq_value": "1",
+      "variables_modified": {
+        "SMSTDTC": {
+          "original": "2022-04-05",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 39
+    },
+    {
+      "error_id": "INJ-SD1368-SM-005",
+      "rule_id": "SD1368",
+      "rule_message": "SMSTDTC is null",
+      "category": "SP01",
+      "primitive": "blank_field",
+      "domain": "SM",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0077",
+      "row_index": 38,
+      "csv_line": 40,
+      "seq_value": "1",
+      "variables_modified": {
+        "SMSTDTC": {
+          "original": "2023-01-28",
+          "injected": ""
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 38
+    },
+    {
+      "error_id": "INJ-SD0067-SE-001",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0078",
+      "row_index": 178,
+      "csv_line": 180,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 178
+    },
+    {
+      "error_id": "INJ-SD0067-SE-002",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0016",
+      "row_index": 107,
+      "csv_line": 109,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 107
+    },
+    {
+      "error_id": "INJ-SD0067-SE-003",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0054",
+      "row_index": 151,
+      "csv_line": 153,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 151
+    },
+    {
+      "error_id": "INJ-SD0067-SE-004",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0080",
+      "row_index": 157,
+      "csv_line": 159,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 157
+    },
+    {
+      "error_id": "INJ-SD0067-SE-005",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0025",
+      "row_index": 149,
+      "csv_line": 151,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 149
+    },
+    {
+      "error_id": "INJ-SD0067-SE-006",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0008",
+      "row_index": 79,
+      "csv_line": 81,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 79
+    },
+    {
+      "error_id": "INJ-SD0067-SE-007",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0087",
+      "row_index": 213,
+      "csv_line": 215,
+      "seq_value": "3",
+      "variables_modified": {
+        "ETCD": {
+          "original": "FU",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 213
+    },
+    {
+      "error_id": "INJ-SD0067-SE-008",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0095",
+      "row_index": 164,
+      "csv_line": 166,
+      "seq_value": "3",
+      "variables_modified": {
+        "ETCD": {
+          "original": "FU",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 164
+    },
+    {
+      "error_id": "INJ-SD0067-SE-009",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0009",
+      "row_index": 27,
+      "csv_line": 29,
+      "seq_value": "3",
+      "variables_modified": {
+        "ETCD": {
+          "original": "FU",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 27
+    },
+    {
+      "error_id": "INJ-SD0067-SE-010",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0006",
+      "row_index": 95,
+      "csv_line": 97,
+      "seq_value": "3",
+      "variables_modified": {
+        "ETCD": {
+          "original": "FU",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 95
+    },
+    {
+      "error_id": "INJ-SD0067-SE-011",
+      "rule_id": "SD0067",
+      "rule_message": "Invalid ETCD",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0050",
+      "row_index": 39,
+      "csv_line": 41,
+      "seq_value": "3",
+      "variables_modified": {
+        "ETCD": {
+          "original": "FU",
+          "injected": "ZZZSD0067"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 39
+    },
+    {
+      "error_id": "INJ-SD1012-SE-001",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0047",
+      "row_index": 13,
+      "csv_line": 15,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 13
+    },
+    {
+      "error_id": "INJ-SD1012-SE-002",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0003",
+      "row_index": 58,
+      "csv_line": 60,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 58
+    },
+    {
+      "error_id": "INJ-SD1012-SE-003",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0099",
+      "row_index": 183,
+      "csv_line": 185,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 183
+    },
+    {
+      "error_id": "INJ-SD1012-SE-004",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0093",
+      "row_index": 76,
+      "csv_line": 78,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 76
+    },
+    {
+      "error_id": "INJ-SD1012-SE-005",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0078",
+      "row_index": 179,
+      "csv_line": 181,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 179
+    },
+    {
+      "error_id": "INJ-SD1012-SE-006",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0026",
+      "row_index": 133,
+      "csv_line": 135,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 133
+    },
+    {
+      "error_id": "INJ-SD1012-SE-007",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0095",
+      "row_index": 162,
+      "csv_line": 164,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 162
+    },
+    {
+      "error_id": "INJ-SD1012-SE-008",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0048",
+      "row_index": 35,
+      "csv_line": 37,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 35
+    },
+    {
+      "error_id": "INJ-SD1012-SE-009",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0031",
+      "row_index": 173,
+      "csv_line": 175,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 173
+    },
+    {
+      "error_id": "INJ-SD1012-SE-010",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0025",
+      "row_index": 150,
+      "csv_line": 152,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 150
+    },
+    {
+      "error_id": "INJ-SD1012-SE-011",
+      "rule_id": "SD1012",
+      "rule_message": "Invalid ETCD/ELEMENT",
+      "category": "SP01",
+      "primitive": "cross_domain_mismatch",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0084",
+      "row_index": 114,
+      "csv_line": 116,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "ZZZSD1012"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "vs TE.ETCD,ELEMENT (not_in_target_set); target_set_size=3",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 114
+    },
+    {
+      "error_id": "INJ-SD1027-SE-001",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0070",
+      "row_index": 216,
+      "csv_line": 218,
+      "seq_value": "3",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "30-day safety FU",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 113
+    },
+    {
+      "error_id": "INJ-SD1027-SE-002",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0023",
+      "row_index": 217,
+      "csv_line": 219,
+      "seq_value": "3",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "30-day safety FU",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 195
+    },
+    {
+      "error_id": "INJ-SD1027-SE-003",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0066",
+      "row_index": 218,
+      "csv_line": 220,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 144
+    },
+    {
+      "error_id": "INJ-SD1027-SE-004",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0039",
+      "row_index": 219,
+      "csv_line": 221,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 9
+    },
+    {
+      "error_id": "INJ-SD1027-SE-005",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0080",
+      "row_index": 220,
+      "csv_line": 222,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 158
+    },
+    {
+      "error_id": "INJ-SD1027-SE-006",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0074",
+      "row_index": 221,
+      "csv_line": 223,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 156
+    },
+    {
+      "error_id": "INJ-SD1027-SE-007",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0093",
+      "row_index": 222,
+      "csv_line": 224,
+      "seq_value": "3",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "30-day safety FU",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 78
+    },
+    {
+      "error_id": "INJ-SD1027-SE-008",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0069",
+      "row_index": 223,
+      "csv_line": 225,
+      "seq_value": "1",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Screening",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 102
+    },
+    {
+      "error_id": "INJ-SD1027-SE-009",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0057",
+      "row_index": 224,
+      "csv_line": 226,
+      "seq_value": "3",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "30-day safety FU",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 88
+    },
+    {
+      "error_id": "INJ-SD1027-SE-010",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0079",
+      "row_index": 225,
+      "csv_line": 227,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 208
+    },
+    {
+      "error_id": "INJ-SD1027-SE-011",
+      "rule_id": "SD1027",
+      "rule_message": "Non-unique value for ELEMENT within ETCD",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0036",
+      "row_index": 226,
+      "csv_line": 228,
+      "seq_value": "2",
+      "variables_modified": {
+        "ELEMENT": {
+          "original": "Treatment (cycles)",
+          "injected": "DUP_X"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ELEMENT changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD1050-SE-001",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0048",
+      "row_index": 227,
+      "csv_line": 229,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 35
+    },
+    {
+      "error_id": "INJ-SD1050-SE-002",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0069",
+      "row_index": 228,
+      "csv_line": 230,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 103
+    },
+    {
+      "error_id": "INJ-SD1050-SE-003",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-ESP_SITE01-0044",
+      "row_index": 229,
+      "csv_line": 231,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 49
+    },
+    {
+      "error_id": "INJ-SD1050-SE-004",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0080",
+      "row_index": 230,
+      "csv_line": 232,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 158
+    },
+    {
+      "error_id": "INJ-SD1050-SE-005",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0079",
+      "row_index": 231,
+      "csv_line": 233,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 208
+    },
+    {
+      "error_id": "INJ-SD1050-SE-006",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0097",
+      "row_index": 232,
+      "csv_line": 234,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 148
+    },
+    {
+      "error_id": "INJ-SD1050-SE-007",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0062",
+      "row_index": 233,
+      "csv_line": 235,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 142
+    },
+    {
+      "error_id": "INJ-SD1050-SE-008",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0002",
+      "row_index": 234,
+      "csv_line": 236,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 187
+    },
+    {
+      "error_id": "INJ-SD1050-SE-009",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0011",
+      "row_index": 235,
+      "csv_line": 237,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 97
+    },
+    {
+      "error_id": "INJ-SD1050-SE-010",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0017",
+      "row_index": 236,
+      "csv_line": 238,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 124
+    },
+    {
+      "error_id": "INJ-SD1050-SE-011",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0073",
+      "row_index": 237,
+      "csv_line": 239,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 71
+    },
+    {
+      "error_id": "INJ-SD1050-TA-012",
+      "rule_id": "SD1050",
+      "rule_message": "Non-unique value for ETCD within ELEMENT",
+      "category": "SP01",
+      "primitive": "duplicate_with_mutation",
+      "domain": "TA",
+      "usubjid": null,
+      "row_index": 9,
+      "csv_line": 11,
+      "seq_value": null,
+      "variables_modified": {
+        "ETCD": {
+          "original": "FU",
+          "injected": "INCONSISTENT_CD"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated row with ETCD changed on the copy",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD1009-SE-001",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0094",
+      "row_index": 145,
+      "csv_line": 147,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 145
+    },
+    {
+      "error_id": "INJ-SD1009-SE-002",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0036",
+      "row_index": 32,
+      "csv_line": 34,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 32
+    },
+    {
+      "error_id": "INJ-SD1009-SE-003",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0070",
+      "row_index": 112,
+      "csv_line": 114,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 112
+    },
+    {
+      "error_id": "INJ-SD1009-SE-004",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0072",
+      "row_index": 46,
+      "csv_line": 48,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 46
+    },
+    {
+      "error_id": "INJ-SD1009-SE-005",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0064",
+      "row_index": 154,
+      "csv_line": 156,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 154
+    },
+    {
+      "error_id": "INJ-SD1009-SE-006",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0001",
+      "row_index": 1,
+      "csv_line": 3,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 1
+    },
+    {
+      "error_id": "INJ-SD1009-SE-007",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0100",
+      "row_index": 186,
+      "csv_line": 188,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 186
+    },
+    {
+      "error_id": "INJ-SD1009-SE-008",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0021",
+      "row_index": 191,
+      "csv_line": 193,
+      "seq_value": "1",
+      "variables_modified": {
+        "ETCD": {
+          "original": "SCRN",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 191
+    },
+    {
+      "error_id": "INJ-SD1009-SE-009",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "SE",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0099",
+      "row_index": 184,
+      "csv_line": 186,
+      "seq_value": "2",
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 184
+    },
+    {
+      "error_id": "INJ-SD1009-TA-010",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "TA",
+      "usubjid": null,
+      "row_index": 4,
+      "csv_line": 6,
+      "seq_value": null,
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 4
+    },
+    {
+      "error_id": "INJ-SD1009-TE-011",
+      "rule_id": "SD1009",
+      "rule_message": "Invalid value for ETCD",
+      "category": "SP01",
+      "primitive": "set_invalid_value",
+      "domain": "TE",
+      "usubjid": null,
+      "row_index": 2,
+      "csv_line": 4,
+      "seq_value": null,
+      "variables_modified": {
+        "ETCD": {
+          "original": "TRT",
+          "injected": "ABCDEFGHI"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 2
+    },
+    {
+      "error_id": "INJ-SD1060-SV-001",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0079",
+      "row_index": 791,
+      "csv_line": 793,
+      "seq_value": "3",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 768
+    },
+    {
+      "error_id": "INJ-SD1060-SV-002",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0035",
+      "row_index": 792,
+      "csv_line": 794,
+      "seq_value": "11",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 26
+    },
+    {
+      "error_id": "INJ-SD1060-SV-003",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0017",
+      "row_index": 793,
+      "csv_line": 795,
+      "seq_value": "8",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 461
+    },
+    {
+      "error_id": "INJ-SD1060-SV-004",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0011",
+      "row_index": 794,
+      "csv_line": 796,
+      "seq_value": "11",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 354
+    },
+    {
+      "error_id": "INJ-SD1060-SV-005",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0043",
+      "row_index": 795,
+      "csv_line": 797,
+      "seq_value": "4",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 45
+    },
+    {
+      "error_id": "INJ-SD1060-SV-006",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0007",
+      "row_index": 796,
+      "csv_line": 798,
+      "seq_value": "3",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 618
+    },
+    {
+      "error_id": "INJ-SD1060-SV-007",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0006",
+      "row_index": 797,
+      "csv_line": 799,
+      "seq_value": "10",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 340
+    },
+    {
+      "error_id": "INJ-SD1060-SV-008",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0062",
+      "row_index": 798,
+      "csv_line": 800,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 525
+    },
+    {
+      "error_id": "INJ-SD1060-SV-009",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0022",
+      "row_index": 799,
+      "csv_line": 801,
+      "seq_value": "5",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 639
+    },
+    {
+      "error_id": "INJ-SD1060-SV-010",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0052",
+      "row_index": 800,
+      "csv_line": 802,
+      "seq_value": "7",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 69
+    },
+    {
+      "error_id": "INJ-SD1060-SV-011",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0010",
+      "row_index": 801,
+      "csv_line": 803,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 435
+    },
+    {
+      "error_id": "INJ-SD1060-SV-012",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-ITA_SITE01-0006",
+      "row_index": 802,
+      "csv_line": 804,
+      "seq_value": "5",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 335
+    },
+    {
+      "error_id": "INJ-SD1060-SV-013",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-ESP_SITE01-0045",
+      "row_index": 803,
+      "csv_line": 805,
+      "seq_value": "6",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 181
+    },
+    {
+      "error_id": "INJ-SD1060-SV-014",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0030",
+      "row_index": 804,
+      "csv_line": 806,
+      "seq_value": "4",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 219
+    },
+    {
+      "error_id": "INJ-SD1060-SV-015",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0009",
+      "row_index": 805,
+      "csv_line": 807,
+      "seq_value": "6",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 99
+    },
+    {
+      "error_id": "INJ-SD1060-SV-016",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0016",
+      "row_index": 806,
+      "csv_line": 808,
+      "seq_value": "8",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 397
+    },
+    {
+      "error_id": "INJ-SD1060-SV-017",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0024",
+      "row_index": 807,
+      "csv_line": 809,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 481
+    },
+    {
+      "error_id": "INJ-SD1060-SV-018",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0005",
+      "row_index": 808,
+      "csv_line": 810,
+      "seq_value": "3",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 429
+    },
+    {
+      "error_id": "INJ-SD1060-SV-019",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0046",
+      "row_index": 809,
+      "csv_line": 811,
+      "seq_value": "7",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 232
+    },
+    {
+      "error_id": "INJ-SD1060-SV-020",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0084",
+      "row_index": 810,
+      "csv_line": 812,
+      "seq_value": "3",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 421
+    },
+    {
+      "error_id": "INJ-SD1060-SV-021",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0046",
+      "row_index": 811,
+      "csv_line": 813,
+      "seq_value": "4",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 229
+    },
+    {
+      "error_id": "INJ-SD1060-SV-022",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0078",
+      "row_index": 812,
+      "csv_line": 814,
+      "seq_value": "5",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 667
+    },
+    {
+      "error_id": "INJ-SD1060-SV-023",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0051",
+      "row_index": 813,
+      "csv_line": 815,
+      "seq_value": "10",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 519
+    },
+    {
+      "error_id": "INJ-SD1060-SV-024",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-GBR_SITE01-0057",
+      "row_index": 814,
+      "csv_line": 816,
+      "seq_value": "12",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 315
+    },
+    {
+      "error_id": "INJ-SD1060-SV-025",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0047",
+      "row_index": 815,
+      "csv_line": 817,
+      "seq_value": "10",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 59
+    },
+    {
+      "error_id": "INJ-SD1060-SV-026",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0068",
+      "row_index": 816,
+      "csv_line": 818,
+      "seq_value": "5",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 756
+    },
+    {
+      "error_id": "INJ-SD1060-SV-027",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0095",
+      "row_index": 817,
+      "csv_line": 819,
+      "seq_value": "11",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 607
+    },
+    {
+      "error_id": "INJ-SD1060-SV-028",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-DEU_SITE01-0088",
+      "row_index": 818,
+      "csv_line": 820,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 165
+    },
+    {
+      "error_id": "INJ-SD1060-SV-029",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0028",
+      "row_index": 819,
+      "csv_line": 821,
+      "seq_value": "8",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 213
+    },
+    {
+      "error_id": "INJ-SD1060-SV-030",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0041",
+      "row_index": 820,
+      "csv_line": 822,
+      "seq_value": "12",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 661
+    },
+    {
+      "error_id": "INJ-SD1060-SV-031",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE01-0031",
+      "row_index": 821,
+      "csv_line": 823,
+      "seq_value": "2",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 644
+    },
+    {
+      "error_id": "INJ-SD1060-SV-032",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE01-0084",
+      "row_index": 822,
+      "csv_line": 824,
+      "seq_value": "8",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 426
+    },
+    {
+      "error_id": "INJ-SD1060-SV-033",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0024",
+      "row_index": 823,
+      "csv_line": 825,
+      "seq_value": "12",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 492
+    },
+    {
+      "error_id": "INJ-SD1060-SV-034",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-JPN_SITE02-0010",
+      "row_index": 824,
+      "csv_line": 826,
+      "seq_value": "4",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 438
+    },
+    {
+      "error_id": "INJ-SD1060-SV-035",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-KOR_SITE01-0080",
+      "row_index": 825,
+      "csv_line": 827,
+      "seq_value": "6",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 579
+    },
+    {
+      "error_id": "INJ-SD1060-SV-036",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0076",
+      "row_index": 826,
+      "csv_line": 828,
+      "seq_value": "3",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 762
+    },
+    {
+      "error_id": "INJ-SD1060-SV-037",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0023",
+      "row_index": 827,
+      "csv_line": 829,
+      "seq_value": "8",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 717
+    },
+    {
+      "error_id": "INJ-SD1060-SV-038",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-USA_SITE02-0089",
+      "row_index": 828,
+      "csv_line": 830,
+      "seq_value": "2",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 786
+    },
+    {
+      "error_id": "INJ-SD1060-SV-039",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-CHN_SITE01-0035",
+      "row_index": 829,
+      "csv_line": 831,
+      "seq_value": "8",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 23
+    },
+    {
+      "error_id": "INJ-SD1060-SV-040",
+      "rule_id": "SD1060",
+      "rule_message": "Duplicate VISITNUM",
+      "category": "SP01",
+      "primitive": "duplicate_record",
+      "domain": "SV",
+      "usubjid": "MS200095-0022-VISION-FRA_SITE01-0090",
+      "row_index": 830,
+      "csv_line": 832,
+      "seq_value": "12",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['USUBJID', 'VISITNUM']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 266
+    }
+  ],
+  "summary_by_rule": {
+    "SD1031": 3,
+    "SD0019": 45,
+    "SD0020": 45,
+    "SD1368": 5,
+    "SD0067": 11,
+    "SD1012": 11,
+    "SD1027": 11,
+    "SD1050": 12,
+    "SD1009": 11,
+    "SD1060": 40
+  },
+  "summary_by_category": {
+    "GO2": 3,
+    "MDAP": 90,
+    "SP01": 101
+  },
+  "summary_by_domain": {
+    "SV": 41,
+    "DS": 1,
+    "IE": 1,
+    "TS": 90,
+    "SM": 5,
+    "SE": 53,
+    "TA": 2,
+    "TE": 1
+  },
+  "summary_status": {
+    "injected": 194,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}

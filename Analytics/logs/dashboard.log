@@ -1,0 +1,1458 @@
+2026-08-09 13:09:55,536 - INFO - Discovered 27 files
+2026-08-09 13:09:55,733 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:09:55,882 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:09:56,016 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:09:56,217 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:09:56,408 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:09:56,609 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:09:56,808 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:09:56,974 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:09:57,219 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:09:57,428 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:09:57,562 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:09:57,735 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:09:57,928 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:09:58,063 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:09:58,254 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:09:58,508 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:09:58,742 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:09:59,010 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:09:59,193 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:09:59,354 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:09:59,501 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:09:59,644 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:09:59,760 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:09:59,875 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:09:59,986 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:10:00,153 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:10:00,311 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:10:06,486 - INFO - Valid files: 27
+2026-08-09 13:10:06,487 - WARNING - Skipped files: 0
+2026-08-09 13:10:06,487 - INFO - Records processed: 3387
+2026-08-09 13:10:06,489 - INFO - Batches analyzed: 27
+2026-08-09 13:10:06,489 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:10:32,960 - INFO - Discovered 28 files
+2026-08-09 13:10:33,225 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:10:33,421 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:10:33,666 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:10:33,880 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:10:34,058 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:10:34,270 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:10:34,467 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:10:34,650 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:10:34,877 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:10:35,112 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:10:35,293 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:10:35,500 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:10:35,754 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:10:35,962 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:10:36,262 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:10:36,511 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:10:36,675 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:10:36,994 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:10:37,139 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:10:37,335 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:10:37,555 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:10:37,697 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:10:37,867 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:10:38,099 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:10:38,307 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:10:38,581 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:10:39,006 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:10:39,249 - INFO - Comparison_B36_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:10:45,868 - INFO - Valid files: 28
+2026-08-09 13:10:45,869 - WARNING - Skipped files: 0
+2026-08-09 13:10:45,869 - INFO - Records processed: 3527
+2026-08-09 13:10:45,870 - INFO - Batches analyzed: 28
+2026-08-09 13:10:45,870 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:10:56,479 - INFO - Discovered 27 files
+2026-08-09 13:10:56,673 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:10:56,807 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:10:56,932 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:10:57,073 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:10:57,191 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:10:57,334 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:10:57,477 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:10:57,597 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:10:57,748 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:10:57,874 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:10:58,014 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:10:58,152 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:10:58,301 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:10:58,439 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:10:58,642 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:10:58,843 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:10:58,979 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:10:59,182 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:10:59,310 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:10:59,431 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:10:59,557 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:10:59,716 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:10:59,837 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:10:59,943 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:11:00,060 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:11:00,215 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:11:00,364 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:11:05,471 - INFO - Valid files: 27
+2026-08-09 13:11:05,471 - WARNING - Skipped files: 0
+2026-08-09 13:11:05,472 - INFO - Records processed: 3387
+2026-08-09 13:11:05,473 - INFO - Batches analyzed: 27
+2026-08-09 13:11:05,473 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:13:07,146 - INFO - Discovered 27 files
+2026-08-09 13:13:07,414 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:07,443 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:13:07,677 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:07,713 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:13:07,930 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:13:07,961 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:13:08,264 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:13:08,301 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:13:08,595 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:13:08,618 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:13:09,000 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:09,037 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:13:09,412 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:09,442 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:13:09,737 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:09,768 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:13:10,065 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:10,095 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:13:10,322 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:10,354 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:13:10,658 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:10,686 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:13:11,014 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:11,047 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:13:11,368 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:11,400 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:13:11,742 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:11,769 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:13:12,142 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:12,165 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:13:12,525 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:12,551 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:13:12,841 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:12,863 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:13:13,232 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:13,254 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:13:13,454 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:13,475 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:13:13,675 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:13,696 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:13:13,980 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:14,000 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:13:14,213 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:14,235 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:13:14,441 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:14,464 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:13:14,664 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:14,681 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:13:14,887 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:14,912 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:13:15,185 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:15,206 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:13:15,448 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:15,470 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:13:21,815 - INFO - Valid files: 27
+2026-08-09 13:13:21,815 - WARNING - Skipped files: 0
+2026-08-09 13:13:21,815 - INFO - Records processed: 3387
+2026-08-09 13:13:21,816 - INFO - Batches analyzed: 27
+2026-08-09 13:13:21,816 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:13:55,687 - INFO - Discovered 28 files
+2026-08-09 13:13:55,917 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:55,946 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:13:56,144 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:56,169 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:13:56,326 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:13:56,347 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:13:56,559 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:13:56,576 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:13:56,745 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:13:56,764 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:13:56,978 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:56,997 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:13:57,199 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:57,217 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:13:57,411 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:57,433 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:13:57,607 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:57,624 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:13:57,806 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:57,825 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:13:58,000 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:58,020 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:13:58,246 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:58,265 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:13:58,584 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:58,622 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:13:58,935 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:58,956 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:13:59,394 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:13:59,437 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:14:00,058 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:00,096 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:14:00,475 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:00,508 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:14:01,033 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:01,060 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:14:01,404 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:01,442 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:14:01,883 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:01,932 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:14:02,475 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:02,535 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:14:02,856 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:02,878 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:14:03,081 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:03,102 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:14:03,291 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:03,308 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:14:03,474 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:03,494 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:14:03,855 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:03,877 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:14:04,101 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:04,120 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:14:04,387 - WARNING - Comparison_B36_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:04,408 - INFO - Comparison_B36_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:14:10,860 - INFO - Valid files: 28
+2026-08-09 13:14:10,861 - WARNING - Skipped files: 0
+2026-08-09 13:14:10,861 - INFO - Records processed: 3527
+2026-08-09 13:14:10,863 - INFO - Batches analyzed: 28
+2026-08-09 13:14:10,863 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:14:21,878 - INFO - Discovered 27 files
+2026-08-09 13:14:22,127 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:22,147 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:14:22,333 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:22,353 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:14:22,560 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:14:22,590 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:14:22,839 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:14:22,855 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:14:23,020 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:14:23,041 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:14:23,250 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:23,267 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:14:23,504 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:23,525 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:14:23,702 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:23,719 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:14:23,903 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:23,922 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:14:24,097 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:24,115 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:14:24,293 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:24,313 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:14:24,524 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:24,543 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:14:24,760 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:24,779 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:14:24,977 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:24,996 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:14:25,268 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:25,289 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:14:25,598 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:25,617 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:14:25,880 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:25,901 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:14:26,173 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:26,194 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:14:26,364 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:26,382 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:14:26,566 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:26,581 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:14:26,752 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:26,771 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:14:26,932 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:26,951 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:14:27,115 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:27,133 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:14:27,368 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:27,389 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:14:27,577 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:27,599 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:14:27,861 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:27,882 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:14:28,119 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:14:28,139 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:14:33,832 - INFO - Valid files: 27
+2026-08-09 13:14:33,833 - WARNING - Skipped files: 0
+2026-08-09 13:14:33,833 - INFO - Records processed: 3387
+2026-08-09 13:14:33,834 - INFO - Batches analyzed: 27
+2026-08-09 13:14:33,834 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:21:28,083 - INFO - Discovered 27 files
+2026-08-09 13:21:28,345 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:28,370 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:21:28,577 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 13:21:28,597 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:21:28,885 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:21:28,908 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:21:29,174 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:21:29,197 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:21:29,496 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:21:29,519 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:21:29,826 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:29,851 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:21:30,151 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:30,180 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:21:30,412 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:30,437 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:21:30,679 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:30,705 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:21:30,923 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:30,942 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:21:31,220 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:31,240 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:21:31,508 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:31,530 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:21:31,804 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:31,828 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:21:32,055 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:32,075 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:21:32,384 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:32,404 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:21:32,730 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:32,757 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:21:32,975 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:32,996 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:21:33,318 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:33,344 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:21:33,590 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 13:21:33,609 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:21:33,803 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:33,825 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:21:34,036 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:34,058 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:21:34,261 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:34,292 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:21:34,520 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:34,543 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:21:34,729 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:34,748 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:21:34,933 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:34,954 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:21:35,211 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:35,238 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:21:35,511 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:21:35,532 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:21:42,797 - INFO - Valid files: 27
+2026-08-09 13:21:42,797 - WARNING - Skipped files: 0
+2026-08-09 13:21:42,797 - INFO - Records processed: 3387
+2026-08-09 13:21:42,799 - INFO - Batches analyzed: 27
+2026-08-09 13:21:42,799 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:22:10,761 - INFO - Discovered 28 files
+2026-08-09 13:22:11,016 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:11,036 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:22:11,220 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 13:22:11,242 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:22:11,393 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:22:11,411 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:22:11,631 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:22:11,654 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:22:11,838 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:22:11,855 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:22:12,071 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:12,094 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:22:12,279 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:12,300 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:22:12,477 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:12,499 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:22:12,737 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:12,769 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:22:12,952 - WARNING - Comparison_B104_Run12.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:22:12,968 - INFO - Comparison_B104_Run12.xlsx processed successfully (82 records)
+2026-08-09 13:22:13,152 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:13,170 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:22:13,362 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:13,380 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:22:13,714 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:13,733 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:22:14,028 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:14,046 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:22:14,236 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:14,252 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:22:14,565 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:14,586 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:22:14,978 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:15,000 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:22:15,185 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:15,204 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:22:15,501 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:15,524 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:22:15,717 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 13:22:15,734 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:22:15,912 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:15,929 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:22:16,099 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:16,119 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:22:16,353 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:16,372 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:22:16,620 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:16,653 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:22:16,938 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:16,969 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:22:17,210 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:17,233 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:22:17,499 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:17,522 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:22:17,810 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:17,839 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:22:24,539 - INFO - Valid files: 28
+2026-08-09 13:22:24,540 - WARNING - Skipped files: 0
+2026-08-09 13:22:24,540 - INFO - Records processed: 3469
+2026-08-09 13:22:24,541 - INFO - Batches analyzed: 28
+2026-08-09 13:22:24,541 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:22:37,638 - INFO - Discovered 27 files
+2026-08-09 13:22:37,927 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:37,958 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:22:38,147 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 13:22:38,170 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:22:38,387 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:22:38,415 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:22:38,640 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:22:38,660 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:22:38,904 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:22:38,924 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:22:39,182 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:39,210 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:22:39,490 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:39,511 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:22:39,684 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:39,703 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:22:39,918 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:39,945 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:22:40,237 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:40,267 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:22:40,582 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:40,605 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:22:40,942 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:40,969 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:22:41,276 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:41,300 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:22:41,518 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:41,538 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:22:41,798 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:41,819 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:22:42,092 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:42,111 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:22:42,350 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:42,385 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:22:42,791 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:42,812 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:22:42,990 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 13:22:43,030 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:22:43,226 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:43,253 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:22:43,530 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:43,552 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:22:43,748 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:43,774 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:22:43,997 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:44,015 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:22:44,168 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:44,185 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:22:44,340 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:44,361 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:22:44,581 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:44,601 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:22:44,805 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:22:44,828 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:22:57,362 - INFO - Valid files: 27
+2026-08-09 13:22:57,364 - WARNING - Skipped files: 0
+2026-08-09 13:22:57,365 - INFO - Records processed: 3387
+2026-08-09 13:22:57,366 - INFO - Batches analyzed: 27
+2026-08-09 13:22:57,367 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:28:50,045 - INFO - Discovered 27 files
+2026-08-09 13:28:50,267 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:50,299 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:28:50,509 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 13:28:50,537 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:28:50,757 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:28:50,778 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:28:50,992 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:28:51,023 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:28:51,188 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:28:51,211 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:28:51,469 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:51,493 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:28:51,693 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:51,712 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:28:51,884 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:51,910 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:28:52,158 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:52,180 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:28:52,401 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:52,427 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:28:52,620 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:52,646 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:28:52,872 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:52,902 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:28:53,235 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:53,254 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:28:53,449 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:53,470 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:28:53,720 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:53,744 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:28:54,012 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:54,035 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:28:54,237 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:54,262 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:28:54,619 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:54,644 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:28:54,819 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 13:28:54,837 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:28:55,057 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:55,082 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:28:55,272 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:55,295 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:28:55,468 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:55,491 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:28:55,661 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:55,686 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:28:55,845 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:55,867 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:28:56,035 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:56,051 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:28:56,257 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:56,280 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:28:56,476 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:28:56,498 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:29:04,889 - INFO - Valid files: 27
+2026-08-09 13:29:04,890 - WARNING - Skipped files: 0
+2026-08-09 13:29:04,891 - INFO - Records processed: 3387
+2026-08-09 13:29:04,895 - INFO - Batches analyzed: 27
+2026-08-09 13:29:04,896 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 13:56:53,868 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Analytics\data\static\VR3_batches.xlsx
+2026-08-09 13:56:53,872 - INFO - Discovered 27 files
+2026-08-09 13:56:54,174 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:54,214 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 13:56:54,500 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 13:56:54,521 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 13:56:54,775 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 13:56:54,805 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 13:56:55,052 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 13:56:55,081 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 13:56:55,302 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 13:56:55,328 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:56:55,700 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:55,734 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 13:56:55,979 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:56,005 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 13:56:56,171 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:56,190 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 13:56:56,408 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:56,430 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 13:56:56,655 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:56,677 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 13:56:56,865 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:56,885 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 13:56:57,091 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:57,111 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 13:56:57,329 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:57,350 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 13:56:57,555 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:57,573 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:56:57,810 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:57,841 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 13:56:58,248 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:58,280 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 13:56:58,581 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:58,610 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 13:56:58,937 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:58,962 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 13:56:59,175 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 13:56:59,197 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 13:56:59,380 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:59,404 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 13:56:59,602 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:59,622 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 13:56:59,833 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:56:59,867 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:57:00,223 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:57:00,253 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 13:57:00,437 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:57:00,460 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 13:57:00,628 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:57:00,650 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 13:57:00,922 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:57:00,946 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 13:57:01,212 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 13:57:01,235 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 13:57:09,370 - INFO - Valid files: 27
+2026-08-09 13:57:09,370 - WARNING - Skipped files: 0
+2026-08-09 13:57:09,370 - INFO - Records processed: 3387
+2026-08-09 13:57:09,371 - INFO - Batches analyzed: 27
+2026-08-09 13:57:09,371 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 14:01:03,186 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Analytics\data\static\VR3_batches.xlsx
+2026-08-09 14:01:03,190 - INFO - Discovered 27 files
+2026-08-09 14:01:03,446 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:03,469 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 14:01:03,637 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 14:01:03,658 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 14:01:03,819 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 14:01:03,841 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 14:01:04,033 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 14:01:04,053 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 14:01:04,203 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 14:01:04,219 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 14:01:04,432 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:04,453 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 14:01:04,638 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:04,655 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 14:01:04,901 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:04,919 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 14:01:05,101 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:05,120 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 14:01:05,304 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:05,326 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 14:01:05,508 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:05,527 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 14:01:05,759 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:05,777 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 14:01:05,979 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:06,010 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 14:01:06,202 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:06,220 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 14:01:06,464 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:06,485 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 14:01:06,786 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:06,809 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 14:01:06,987 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:07,013 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 14:01:07,266 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:07,290 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 14:01:07,470 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 14:01:07,491 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 14:01:07,655 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:07,679 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 14:01:07,838 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:07,861 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 14:01:08,078 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:08,095 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 14:01:08,300 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:08,351 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 14:01:08,501 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:08,520 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 14:01:08,693 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:08,709 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 14:01:08,925 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:08,949 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 14:01:09,147 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:01:09,165 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 14:01:15,237 - INFO - Valid files: 27
+2026-08-09 14:01:15,237 - WARNING - Skipped files: 0
+2026-08-09 14:01:15,238 - INFO - Records processed: 3387
+2026-08-09 14:01:15,239 - INFO - Batches analyzed: 27
+2026-08-09 14:01:15,240 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-09 14:42:23,745 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Analytics\data\static\VR3_batches.xlsx
+2026-08-09 14:42:23,757 - INFO - Discovered 27 files
+2026-08-09 14:42:24,120 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:24,157 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-09 14:42:24,388 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-09 14:42:24,407 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-09 14:42:24,611 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-09 14:42:24,634 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-09 14:42:24,856 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-09 14:42:24,887 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-09 14:42:25,148 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-09 14:42:25,174 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-09 14:42:25,525 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:25,554 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-09 14:42:25,938 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:25,964 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-09 14:42:26,186 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:26,209 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-09 14:42:26,453 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:26,480 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-09 14:42:26,711 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:26,731 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-09 14:42:26,943 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:26,971 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-09 14:42:27,214 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:27,242 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-09 14:42:27,565 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:27,601 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-09 14:42:27,819 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:27,846 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-09 14:42:28,137 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:28,167 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-09 14:42:28,525 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:28,547 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-09 14:42:28,742 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:28,763 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-09 14:42:29,395 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:29,429 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-09 14:42:29,651 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-09 14:42:29,676 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-09 14:42:29,942 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:29,972 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-09 14:42:30,177 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:30,205 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-09 14:42:30,412 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:30,432 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-09 14:42:30,601 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:30,623 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-09 14:42:30,800 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:30,821 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-09 14:42:31,045 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:31,072 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-09 14:42:31,305 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:31,328 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-09 14:42:31,746 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-09 14:42:31,775 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-09 14:42:40,451 - INFO - Valid files: 27
+2026-08-09 14:42:40,451 - WARNING - Skipped files: 0
+2026-08-09 14:42:40,452 - INFO - Records processed: 3387
+2026-08-09 14:42:40,454 - INFO - Batches analyzed: 27
+2026-08-09 14:42:40,454 - INFO - Dashboard generated successfully: E:\Care2Data\Analytics\output\analytics_dashboard.html
+2026-08-10 10:41:53,791 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 10:41:53,796 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 10:41:53,816 - INFO - Discovered 34 files
+2026-08-10 10:41:54,004 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:54,043 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 10:41:54,209 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-10 10:41:54,241 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 10:41:54,469 - INFO - Comparison_B03_Run1.xlsx processed successfully (104 records)
+2026-08-10 10:41:54,605 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-10 10:41:54,632 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 10:41:54,784 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-10 10:41:54,812 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 10:41:54,966 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-10 10:41:54,995 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 10:41:55,175 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:55,204 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 10:41:55,372 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:55,402 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 10:41:55,560 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:55,599 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 10:41:55,789 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:55,823 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 10:41:56,003 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:56,035 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 10:41:56,232 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:56,262 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 10:41:56,473 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:56,503 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 10:41:56,703 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:56,733 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 10:41:56,898 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:56,928 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 10:41:57,184 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:57,215 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 10:41:57,466 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:57,497 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 10:41:57,669 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:57,698 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 10:41:57,961 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:58,001 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 10:41:58,175 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-10 10:41:58,203 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 10:41:58,367 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:58,406 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 10:41:58,609 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:58,644 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 10:41:58,820 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:58,855 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 10:41:59,048 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:59,087 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 10:41:59,285 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:59,331 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 10:41:59,480 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:59,510 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 10:41:59,727 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:59,757 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 10:41:59,953 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:41:59,984 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 10:42:00,131 - WARNING - Comparison_B28_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:42:00,162 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 10:42:00,353 - WARNING - Comparison_B29_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:42:00,384 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 10:42:00,612 - WARNING - Comparison_B30_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:42:00,639 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 10:42:00,785 - WARNING - Comparison_B31_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:42:00,817 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 10:42:00,988 - WARNING - Comparison_B32_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:42:01,029 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 10:42:01,235 - WARNING - Comparison_B33_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:42:01,267 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 10:42:12,665 - INFO - Valid files: 34
+2026-08-10 10:42:12,665 - WARNING - Skipped files: 0
+2026-08-10 10:42:12,666 - INFO - Records processed: 4030
+2026-08-10 10:42:12,667 - INFO - Batches analyzed: 33
+2026-08-10 10:42:12,667 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 10:45:33,859 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 10:45:33,863 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 10:45:33,883 - INFO - Discovered 34 files
+2026-08-10 10:45:34,065 - WARNING - Comparison_B01_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:34,111 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 10:45:34,266 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Records Count Higher
+2026-08-10 10:45:34,300 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 10:45:34,617 - INFO - Comparison_B03_Run1.xlsx processed successfully (104 records)
+2026-08-10 10:45:34,786 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Define.xml, Dictionary Rule, Not Rule Level, Not in Scope, Pass - Interpretation difference issue covered in mail
+2026-08-10 10:45:34,838 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 10:45:35,090 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation in mail
+2026-08-10 10:45:35,127 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 10:45:35,456 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass - Interpretation Difference
+2026-08-10 10:45:35,511 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 10:45:35,733 - WARNING - Comparison_B06_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:35,775 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 10:45:36,330 - WARNING - Comparison_B07_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:36,366 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 10:45:36,548 - WARNING - Comparison_B08_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:36,585 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 10:45:36,811 - WARNING - Comparison_B09_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:36,853 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 10:45:37,050 - WARNING - Comparison_B10_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:37,085 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 10:45:37,288 - WARNING - Comparison_B11_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:37,332 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 10:45:37,550 - WARNING - Comparison_B12_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:37,597 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 10:45:37,799 - WARNING - Comparison_B13_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:37,831 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 10:45:38,012 - WARNING - Comparison_B14_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:38,046 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 10:45:38,270 - WARNING - Comparison_B15_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:38,309 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 10:45:38,570 - WARNING - Comparison_B16_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:38,610 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 10:45:38,800 - WARNING - Comparison_B17_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:38,837 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 10:45:39,159 - WARNING - Comparison_B18_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:39,211 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 10:45:39,406 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope, Pass Record Count Hogher
+2026-08-10 10:45:39,450 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 10:45:39,627 - WARNING - Comparison_B20_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:39,658 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 10:45:39,842 - WARNING - Comparison_B21_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:39,875 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 10:45:40,050 - WARNING - Comparison_B22_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:40,090 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 10:45:40,266 - WARNING - Comparison_B23_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:40,300 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 10:45:40,440 - WARNING - Comparison_B24_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:40,475 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 10:45:40,624 - WARNING - Comparison_B25_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:40,659 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 10:45:40,858 - WARNING - Comparison_B26_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:40,899 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 10:45:41,096 - WARNING - Comparison_B27_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:41,131 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 10:45:41,302 - WARNING - Comparison_B28_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:41,333 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 10:45:41,545 - WARNING - Comparison_B29_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:41,573 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 10:45:41,736 - WARNING - Comparison_B30_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:41,771 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 10:45:41,909 - WARNING - Comparison_B31_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:41,937 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 10:45:42,106 - WARNING - Comparison_B32_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:42,139 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 10:45:42,345 - WARNING - Comparison_B33_Run1.xlsx - unrecognized statuses retained: Cross Check With Dictionary for Results, Define.xml, Not Rule Level, Not in Scope
+2026-08-10 10:45:42,379 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 10:45:52,075 - INFO - Valid files: 34
+2026-08-10 10:45:52,075 - WARNING - Skipped files: 0
+2026-08-10 10:45:52,076 - INFO - Records processed: 4030
+2026-08-10 10:45:52,077 - INFO - Batches analyzed: 33
+2026-08-10 10:45:52,077 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:15:36,959 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:15:36,963 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:15:36,984 - INFO - Discovered 34 files
+2026-08-10 12:15:37,378 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:15:37,561 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Records Count Higher
+2026-08-10 12:15:37,593 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:15:37,893 - INFO - Comparison_B03_Run1.xlsx processed successfully (104 records)
+2026-08-10 12:15:38,052 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Dictionary Rule, Pass - Interpretation difference issue covered in mail
+2026-08-10 12:15:38,087 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:15:38,265 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation in mail
+2026-08-10 12:15:38,298 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:15:38,487 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation Difference
+2026-08-10 12:15:38,515 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:15:38,732 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:15:38,954 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:15:39,154 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:15:39,375 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:15:39,688 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:15:39,948 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:15:40,236 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:15:40,924 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:15:41,565 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:15:41,986 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:15:42,402 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:15:42,690 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:15:43,124 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:15:43,330 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Pass Record Count Hogher
+2026-08-10 12:15:43,368 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:15:43,599 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:15:43,833 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:15:44,065 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:15:44,424 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:15:44,666 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:15:44,883 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:15:45,162 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:15:45,512 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:15:45,784 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:15:46,073 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:15:46,300 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:15:46,518 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:15:46,853 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:15:47,308 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:16:00,067 - INFO - Valid files: 34
+2026-08-10 12:16:00,067 - WARNING - Skipped files: 0
+2026-08-10 12:16:00,068 - INFO - Records processed: 4030
+2026-08-10 12:16:00,069 - INFO - Batches analyzed: 33
+2026-08-10 12:16:00,069 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:16:01,193 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:16:01,199 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:16:01,229 - INFO - Discovered 34 files
+2026-08-10 12:16:01,584 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:16:01,783 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Records Count Higher
+2026-08-10 12:16:01,828 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:16:02,117 - INFO - Comparison_B03_Run1.xlsx processed successfully (104 records)
+2026-08-10 12:16:02,268 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Dictionary Rule, Pass - Interpretation difference issue covered in mail
+2026-08-10 12:16:02,296 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:16:02,461 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation in mail
+2026-08-10 12:16:02,494 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:16:02,682 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation Difference
+2026-08-10 12:16:02,716 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:16:02,935 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:16:03,239 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:16:03,735 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:16:04,111 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:16:04,411 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:16:04,740 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:16:05,210 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:16:05,479 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:16:05,736 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:16:06,058 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:16:06,415 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:16:06,676 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:16:07,081 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:16:07,265 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Pass Record Count Hogher
+2026-08-10 12:16:07,296 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:16:07,490 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:16:07,690 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:16:07,885 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:16:08,065 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:16:08,265 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:16:08,524 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:16:08,780 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:16:09,004 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:16:09,199 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:16:09,451 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:16:09,663 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:16:09,844 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:16:10,179 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:16:10,420 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:16:23,923 - INFO - Valid files: 34
+2026-08-10 12:16:23,923 - WARNING - Skipped files: 0
+2026-08-10 12:16:23,923 - INFO - Records processed: 4030
+2026-08-10 12:16:23,926 - INFO - Batches analyzed: 33
+2026-08-10 12:16:23,927 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:31:04,315 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:31:04,328 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:31:04,363 - INFO - Discovered 33 files
+2026-08-10 12:31:04,761 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:31:04,994 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Records Count Higher
+2026-08-10 12:31:05,039 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:31:05,287 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Dictionary Rule, Pass - Interpretation difference issue covered in mail
+2026-08-10 12:31:05,331 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:31:05,520 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation in mail
+2026-08-10 12:31:05,560 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:31:05,739 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation Difference
+2026-08-10 12:31:05,771 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:31:06,022 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:31:06,291 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:31:06,499 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:31:06,714 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:31:06,941 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:31:07,200 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:31:07,472 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:31:07,881 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:31:08,125 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:31:08,438 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:31:08,728 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:31:08,937 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:31:09,247 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:31:09,422 - WARNING - Comparison_B19_Run1.xlsx - unrecognized statuses retained: Pass Record Count Hogher
+2026-08-10 12:31:09,458 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:31:09,657 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:31:09,851 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:31:10,160 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:31:10,371 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:31:10,571 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:31:10,779 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:31:11,056 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:31:11,283 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:31:11,466 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:31:11,692 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:31:11,873 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:31:12,036 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:31:12,251 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:31:12,515 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:31:22,068 - INFO - Valid files: 33
+2026-08-10 12:31:22,068 - WARNING - Skipped files: 0
+2026-08-10 12:31:22,069 - INFO - Records processed: 3926
+2026-08-10 12:31:22,070 - INFO - Batches analyzed: 33
+2026-08-10 12:31:22,070 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:34:23,503 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:34:23,507 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:34:23,532 - INFO - Discovered 33 files
+2026-08-10 12:34:23,773 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:34:24,095 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Records Count Higher
+2026-08-10 12:34:24,126 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:34:24,273 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Dictionary Rule, Pass - Interpretation difference issue covered in mail
+2026-08-10 12:34:24,302 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:34:24,465 - WARNING - Comparison_B04_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation in mail
+2026-08-10 12:34:24,497 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:34:24,656 - WARNING - Comparison_B05_Run1.xlsx - unrecognized statuses retained: Pass - Interpretation Difference
+2026-08-10 12:34:24,687 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:34:24,978 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:34:25,201 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:34:25,373 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:34:25,579 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:34:25,796 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:34:26,032 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:34:26,245 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:34:26,479 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:34:26,705 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:34:26,935 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:34:27,328 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:34:27,557 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:34:27,910 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:34:28,242 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:34:28,438 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:34:28,646 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:34:28,829 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:34:29,125 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:34:29,296 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:34:29,473 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:34:29,822 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:34:30,071 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:34:30,282 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:34:30,509 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:34:30,771 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:34:30,978 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:34:31,202 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:34:31,418 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:34:40,690 - INFO - Valid files: 33
+2026-08-10 12:34:40,690 - WARNING - Skipped files: 0
+2026-08-10 12:34:40,691 - INFO - Records processed: 3926
+2026-08-10 12:34:40,692 - INFO - Batches analyzed: 33
+2026-08-10 12:34:40,692 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:39:39,434 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:39:39,439 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:39:39,468 - INFO - Discovered 33 files
+2026-08-10 12:39:39,725 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:39:39,884 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Records Count Higher
+2026-08-10 12:39:39,916 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:39:40,064 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Dictionary Rule
+2026-08-10 12:39:40,097 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:39:40,304 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:39:40,551 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:39:40,831 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:39:41,050 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:39:41,352 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:39:41,596 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:39:41,812 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:39:42,015 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:39:42,269 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:39:42,522 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:39:42,854 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:39:43,214 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:39:43,554 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:39:43,778 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:39:44,104 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:39:44,389 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:39:44,584 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:39:44,772 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:39:44,966 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:39:45,153 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:39:45,412 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:39:45,602 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:39:45,838 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:39:46,073 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:39:46,288 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:39:46,524 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:39:46,786 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:39:46,955 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:39:47,202 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:39:47,457 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:39:57,509 - INFO - Valid files: 33
+2026-08-10 12:39:57,509 - WARNING - Skipped files: 0
+2026-08-10 12:39:57,510 - INFO - Records processed: 3926
+2026-08-10 12:39:57,511 - INFO - Batches analyzed: 33
+2026-08-10 12:39:57,511 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:40:07,529 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:40:07,534 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:40:07,557 - INFO - Discovered 33 files
+2026-08-10 12:40:07,806 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:40:07,977 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Records Count Higher
+2026-08-10 12:40:08,014 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:40:08,153 - WARNING - Comparison_B03_Run3.xlsx - unrecognized statuses retained: Dictionary Rule
+2026-08-10 12:40:08,180 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:40:08,365 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:40:08,543 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:40:08,782 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:40:09,005 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:40:09,181 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:40:09,432 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:40:09,672 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:40:09,862 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:40:10,080 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:40:10,324 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:40:10,533 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:40:10,849 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:40:11,206 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:40:11,452 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:40:11,868 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:40:12,176 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:40:12,359 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:40:12,563 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:40:12,757 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:40:12,950 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:40:13,141 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:40:13,311 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:40:13,540 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:40:13,762 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:40:13,957 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:40:14,225 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:40:14,471 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:40:14,744 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:40:14,971 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:40:15,238 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:40:28,098 - INFO - Valid files: 33
+2026-08-10 12:40:28,099 - WARNING - Skipped files: 0
+2026-08-10 12:40:28,099 - INFO - Records processed: 3926
+2026-08-10 12:40:28,100 - INFO - Batches analyzed: 33
+2026-08-10 12:40:28,100 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:43:52,880 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:43:52,884 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:43:52,909 - INFO - Discovered 33 files
+2026-08-10 12:43:53,147 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:43:53,380 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass - Record Count Higher
+2026-08-10 12:43:53,421 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:43:53,670 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:43:53,859 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:43:54,063 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:43:54,360 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:43:54,595 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:43:54,782 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:43:55,003 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:43:55,228 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:43:55,483 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:43:55,701 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:43:55,930 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:43:56,140 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:43:56,385 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:43:56,751 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:43:56,969 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:43:57,275 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:43:57,760 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:43:57,998 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:43:58,209 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:43:58,400 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:43:58,606 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:43:58,787 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:43:59,032 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:43:59,305 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:43:59,608 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:43:59,872 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:44:00,173 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:44:00,397 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:44:00,567 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:44:00,751 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:44:00,982 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:44:10,212 - INFO - Valid files: 33
+2026-08-10 12:44:10,213 - WARNING - Skipped files: 0
+2026-08-10 12:44:10,213 - INFO - Records processed: 3926
+2026-08-10 12:44:10,214 - INFO - Batches analyzed: 33
+2026-08-10 12:44:10,215 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:44:35,706 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:44:35,711 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:44:35,734 - INFO - Discovered 33 files
+2026-08-10 12:44:36,139 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:44:36,386 - WARNING - Comparison_B02_Run1.xlsx - unrecognized statuses retained: Pass  Record Count Higher
+2026-08-10 12:44:36,420 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:44:36,719 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:44:36,917 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:44:37,112 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:44:37,335 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:44:37,708 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:44:37,904 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:44:38,105 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:44:38,301 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:44:38,532 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:44:38,745 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:44:39,007 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:44:39,214 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:44:39,430 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:44:39,726 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:44:39,935 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:44:40,207 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:44:40,478 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:44:40,684 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:44:40,953 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:44:41,146 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:44:41,412 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:44:41,634 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:44:41,837 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:44:42,136 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:44:42,397 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:44:42,582 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:44:42,770 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:44:42,958 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:44:43,159 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:44:43,375 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:44:43,630 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:44:54,086 - INFO - Valid files: 33
+2026-08-10 12:44:54,087 - WARNING - Skipped files: 0
+2026-08-10 12:44:54,087 - INFO - Records processed: 3926
+2026-08-10 12:44:54,088 - INFO - Batches analyzed: 33
+2026-08-10 12:44:54,089 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 12:45:29,102 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 12:45:29,107 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 12:45:29,135 - INFO - Discovered 33 files
+2026-08-10 12:45:29,460 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 12:45:29,725 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 12:45:30,084 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 12:45:30,314 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 12:45:30,537 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:45:30,809 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 12:45:31,077 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 12:45:31,286 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:45:31,486 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 12:45:31,679 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 12:45:31,870 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 12:45:32,072 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 12:45:32,324 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 12:45:32,529 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:45:32,754 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 12:45:33,081 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 12:45:33,313 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 12:45:33,604 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 12:45:33,883 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 12:45:34,194 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:45:34,420 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 12:45:34,641 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:45:34,821 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 12:45:34,991 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 12:45:35,168 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 12:45:35,422 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 12:45:35,637 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 12:45:35,823 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 12:45:36,010 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 12:45:36,197 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 12:45:36,355 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 12:45:36,552 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 12:45:36,756 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 12:45:45,919 - INFO - Valid files: 33
+2026-08-10 12:45:45,919 - WARNING - Skipped files: 0
+2026-08-10 12:45:45,919 - INFO - Records processed: 3926
+2026-08-10 12:45:45,920 - INFO - Batches analyzed: 33
+2026-08-10 12:45:45,921 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 15:49:42,667 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 15:49:42,674 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 15:49:42,697 - INFO - Discovered 33 files; selected 33 latest files; excluded 0 older runs
+2026-08-10 15:49:43,120 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 15:49:43,548 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 15:49:43,944 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 15:49:44,257 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 15:49:44,676 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 15:49:45,008 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 15:49:45,404 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 15:49:45,624 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 15:49:45,876 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 15:49:46,126 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 15:49:46,355 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 15:49:46,629 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 15:49:46,911 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 15:49:47,157 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 15:49:47,439 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 15:49:47,848 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 15:49:48,140 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 15:49:48,637 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 15:49:49,034 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 15:49:49,273 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 15:49:49,516 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 15:49:49,772 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 15:49:50,063 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 15:49:50,293 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 15:49:50,512 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 15:49:50,789 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 15:49:51,090 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 15:49:51,329 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 15:49:51,697 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 15:49:51,931 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 15:49:52,171 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 15:49:52,547 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 15:49:52,832 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 15:50:04,029 - INFO - Valid files: 33
+2026-08-10 15:50:04,029 - WARNING - Skipped files: 0
+2026-08-10 15:50:04,029 - INFO - Records processed: 3926
+2026-08-10 15:50:04,030 - INFO - Batches analyzed: 33
+2026-08-10 15:50:04,031 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 15:51:01,543 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 15:51:01,547 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 15:51:01,570 - INFO - Discovered 33 files; selected 33 latest files; excluded 0 older runs
+2026-08-10 15:51:01,930 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 15:51:02,277 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 15:51:02,591 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 15:51:02,903 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 15:51:03,154 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 15:51:03,551 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 15:51:03,864 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 15:51:04,176 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 15:51:04,673 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 15:51:04,992 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 15:51:05,263 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 15:51:05,618 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 15:51:05,920 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 15:51:06,212 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 15:51:06,599 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 15:51:07,115 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 15:51:07,594 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 15:51:08,152 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 15:51:08,707 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 15:51:08,976 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 15:51:09,224 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 15:51:09,431 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 15:51:09,634 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 15:51:09,828 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 15:51:10,013 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 15:51:10,265 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 15:51:10,531 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 15:51:10,739 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 15:51:10,946 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 15:51:11,150 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 15:51:11,341 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 15:51:11,579 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 15:51:11,830 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 15:51:30,239 - INFO - Valid files: 33
+2026-08-10 15:51:30,240 - WARNING - Skipped files: 0
+2026-08-10 15:51:30,240 - INFO - Records processed: 3926
+2026-08-10 15:51:30,243 - INFO - Batches analyzed: 33
+2026-08-10 15:51:30,250 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 16:04:01,839 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 16:04:01,898 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 16:04:01,977 - INFO - Discovered 33 files; selected 33 latest files; excluded 0 older runs
+2026-08-10 16:04:02,423 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 16:04:02,695 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 16:04:03,102 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 16:04:03,307 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 16:04:03,512 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:04:03,768 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 16:04:04,012 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 16:04:04,206 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:04:04,419 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 16:04:04,627 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 16:04:04,835 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 16:04:05,058 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 16:04:05,293 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 16:04:05,490 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 16:04:05,752 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 16:04:06,048 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 16:04:06,292 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 16:04:06,931 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 16:04:07,305 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 16:04:07,532 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 16:04:07,757 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 16:04:07,996 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 16:04:08,225 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 16:04:08,426 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 16:04:08,624 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 16:04:08,889 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 16:04:09,146 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 16:04:09,341 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 16:04:09,551 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 16:04:09,750 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:04:09,940 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 16:04:10,155 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 16:04:10,411 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 16:04:22,388 - INFO - Valid files: 33
+2026-08-10 16:04:22,389 - WARNING - Skipped files: 0
+2026-08-10 16:04:22,389 - INFO - Records processed: 3926
+2026-08-10 16:04:22,390 - INFO - Batches analyzed: 33
+2026-08-10 16:04:22,390 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 16:06:00,724 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 16:06:00,728 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 16:06:00,746 - INFO - Discovered 33 files; selected 33 latest files; excluded 0 older runs
+2026-08-10 16:06:01,063 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 16:06:01,334 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 16:06:01,599 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 16:06:01,801 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 16:06:01,990 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:06:02,237 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 16:06:02,456 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 16:06:02,647 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:06:02,901 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 16:06:03,121 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 16:06:03,330 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 16:06:03,576 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 16:06:03,866 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 16:06:04,089 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 16:06:04,399 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 16:06:05,035 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 16:06:05,286 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 16:06:06,056 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 16:06:06,401 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 16:06:06,962 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 16:06:07,220 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 16:06:07,480 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 16:06:07,752 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 16:06:07,980 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 16:06:08,179 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 16:06:08,428 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 16:06:08,663 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 16:06:08,863 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 16:06:09,078 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 16:06:09,284 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:06:09,468 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 16:06:09,697 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 16:06:09,968 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 16:06:21,233 - INFO - Valid files: 33
+2026-08-10 16:06:21,234 - WARNING - Skipped files: 0
+2026-08-10 16:06:21,234 - INFO - Records processed: 3926
+2026-08-10 16:06:21,235 - INFO - Batches analyzed: 33
+2026-08-10 16:06:21,235 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html
+2026-08-10 16:07:06,267 - INFO - Loaded 353 applicable Batch/Rule mappings across 34 batches from E:\Care2Data\Test Automation\Data\Static\VR3_Batches.xlsx
+2026-08-10 16:07:06,281 - INFO - Discovered 34 batch folders in E:\Care2Data\Test Automation\Data\Batches
+2026-08-10 16:07:06,397 - INFO - Discovered 33 files; selected 33 latest files; excluded 0 older runs
+2026-08-10 16:07:07,068 - INFO - Comparison_B01_Run1.xlsx processed successfully (140 records)
+2026-08-10 16:07:07,494 - INFO - Comparison_B02_Run1.xlsx processed successfully (95 records)
+2026-08-10 16:07:07,972 - INFO - Comparison_B03_Run3.xlsx processed successfully (82 records)
+2026-08-10 16:07:08,332 - INFO - Comparison_B04_Run1.xlsx processed successfully (106 records)
+2026-08-10 16:07:08,571 - INFO - Comparison_B05_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:07:08,891 - INFO - Comparison_B06_Run1.xlsx processed successfully (148 records)
+2026-08-10 16:07:09,153 - INFO - Comparison_B07_Run1.xlsx processed successfully (134 records)
+2026-08-10 16:07:09,374 - INFO - Comparison_B08_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:07:09,625 - INFO - Comparison_B09_Run1.xlsx processed successfully (119 records)
+2026-08-10 16:07:09,897 - INFO - Comparison_B10_Run1.xlsx processed successfully (115 records)
+2026-08-10 16:07:10,165 - INFO - Comparison_B11_Run1.xlsx processed successfully (109 records)
+2026-08-10 16:07:10,502 - INFO - Comparison_B12_Run1.xlsx processed successfully (131 records)
+2026-08-10 16:07:10,773 - INFO - Comparison_B13_Run1.xlsx processed successfully (149 records)
+2026-08-10 16:07:11,004 - INFO - Comparison_B14_Run1.xlsx processed successfully (102 records)
+2026-08-10 16:07:11,276 - INFO - Comparison_B15_Run1.xlsx processed successfully (164 records)
+2026-08-10 16:07:11,645 - INFO - Comparison_B16_Run1.xlsx processed successfully (239 records)
+2026-08-10 16:07:11,891 - INFO - Comparison_B17_Run1.xlsx processed successfully (138 records)
+2026-08-10 16:07:12,210 - INFO - Comparison_B18_Run1.xlsx processed successfully (268 records)
+2026-08-10 16:07:12,558 - INFO - Comparison_B19_Run1.xlsx processed successfully (113 records)
+2026-08-10 16:07:12,754 - INFO - Comparison_B20_Run1.xlsx processed successfully (100 records)
+2026-08-10 16:07:12,970 - INFO - Comparison_B21_Run1.xlsx processed successfully (102 records)
+2026-08-10 16:07:13,170 - INFO - Comparison_B22_Run1.xlsx processed successfully (90 records)
+2026-08-10 16:07:13,440 - INFO - Comparison_B23_Run1.xlsx processed successfully (90 records)
+2026-08-10 16:07:13,803 - INFO - Comparison_B24_Run1.xlsx processed successfully (66 records)
+2026-08-10 16:07:13,988 - INFO - Comparison_B25_Run1.xlsx processed successfully (72 records)
+2026-08-10 16:07:14,213 - INFO - Comparison_B26_Run1.xlsx processed successfully (167 records)
+2026-08-10 16:07:14,455 - INFO - Comparison_B27_Run1.xlsx processed successfully (160 records)
+2026-08-10 16:07:14,784 - INFO - Comparison_B28_Run1.xlsx processed successfully (99 records)
+2026-08-10 16:07:15,013 - INFO - Comparison_B29_Run1.xlsx processed successfully (100 records)
+2026-08-10 16:07:15,230 - INFO - Comparison_B30_Run1.xlsx processed successfully (94 records)
+2026-08-10 16:07:15,421 - INFO - Comparison_B31_Run1.xlsx processed successfully (67 records)
+2026-08-10 16:07:15,651 - INFO - Comparison_B32_Run1.xlsx processed successfully (103 records)
+2026-08-10 16:07:15,915 - INFO - Comparison_B33_Run1.xlsx processed successfully (76 records)
+2026-08-10 16:07:27,217 - INFO - Valid files: 33
+2026-08-10 16:07:27,218 - WARNING - Skipped files: 0
+2026-08-10 16:07:27,218 - INFO - Records processed: 3926
+2026-08-10 16:07:27,219 - INFO - Batches analyzed: 33
+2026-08-10 16:07:27,219 - INFO - Dashboard generated successfully: E:\Care2Data\Test Automation\Data\output\analytics_dashboard.html

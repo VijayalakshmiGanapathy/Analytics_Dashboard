@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-07-25T18:03:15.286297",
+  "seed": 42,
+  "mode": "compound",
+  "source_dir": "/tmp/sdtm_uploads_q3vheiiy",
+  "profile": "all",
+  "rate": 0.05,
+  "density_cap": 5,
+  "rules_available": 467,
+  "rules_injectable": 6,
+  "rules_skipped": 0,
+  "rules_injected": 6,
+  "total_mutations": 6,
+  "skipped_rules": [],
+  "errors": [
+    {
+      "error_id": "INJ-SD1221-TS-001",
+      "rule_id": "SD1221",
+      "rule_message": "Invalid TSVAL value for PLANSUB",
+      "category": "TS01",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 23,
+      "csv_line": 25,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVAL": {
+          "original": "636",
+          "injected": "INVALID"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 24
+    },
+    {
+      "error_id": "INJ-SD1225-TS-001",
+      "rule_id": "SD1225",
+      "rule_message": "Multiple SEXPOP records",
+      "category": "TS02I1/TS02V1",
+      "primitive": "duplicate_record",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 45,
+      "csv_line": 47,
+      "seq_value": "1",
+      "variables_modified": {
+        "__row__": {
+          "original": "unique",
+          "injected": "duplicated"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "duplicated key_fields=['TSPARMCD']",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 31
+    },
+    {
+      "error_id": "INJ-SD2223-TS-001",
+      "rule_id": "SD2223",
+      "rule_message": "Missing PCLAS Trial Summary Parameter",
+      "category": "TS02I1/TS02V1",
+      "primitive": "delete_row",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSPARMCD": {
+          "original": "PCLAS",
+          "injected": "(row deleted)"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 20
+    },
+    {
+      "error_id": "INJ-SD2244-TS-001",
+      "rule_id": "SD2244",
+      "rule_message": "Invalid TSVCDREF value for FCNTRY",
+      "category": "TS03",
+      "primitive": "set_invalid_value",
+      "domain": "TS",
+      "usubjid": null,
+      "row_index": 8,
+      "csv_line": 10,
+      "seq_value": "1",
+      "variables_modified": {
+        "TSVCDREF": {
+          "original": "GENC",
+          "injected": "ISO"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": 8
+    },
+    {
+      "error_id": "INJ-SD0057-DM-001",
+      "rule_id": "SD0057",
+      "rule_message": "SDTM Expected variable not found",
+      "category": "ALL1",
+      "primitive": "drop_column",
+      "domain": "DM",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "ACTARMUD": {
+          "original": "present",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": null,
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    },
+    {
+      "error_id": "INJ-SD1299-CM-001",
+      "rule_id": "SD1299",
+      "rule_message": "No timing variables are present in dataset",
+      "category": "GO2",
+      "primitive": "drop_columns",
+      "domain": "CM",
+      "usubjid": null,
+      "row_index": null,
+      "csv_line": null,
+      "seq_value": null,
+      "variables_modified": {
+        "EPOCH": {
+          "original": "present",
+          "injected": "removed"
+        },
+        "CMSTDTC": {
+          "original": "present",
+          "injected": "removed"
+        },
+        "CMENDTC": {
+          "original": "present",
+          "injected": "removed"
+        },
+        "CMSTDY": {
+          "original": "present",
+          "injected": "removed"
+        },
+        "CMENDY": {
+          "original": "present",
+          "injected": "removed"
+        }
+      },
+      "re_derived": {},
+      "expected_co_violations": [],
+      "notes": "dropped 5 columns",
+      "status": "injected",
+      "failure_reason": null,
+      "clean_row_index": null
+    }
+  ],
+  "summary_by_rule": {
+    "SD1221": 1,
+    "SD1225": 1,
+    "SD2223": 1,
+    "SD2244": 1,
+    "SD0057": 1,
+    "SD1299": 1
+  },
+  "summary_by_category": {
+    "TS01": 1,
+    "TS02I1/TS02V1": 2,
+    "TS03": 1,
+    "ALL1": 1,
+    "GO2": 1
+  },
+  "summary_by_domain": {
+    "TS": 4,
+    "DM": 1,
+    "CM": 1
+  },
+  "summary_status": {
+    "injected": 6,
+    "overwritten": 0,
+    "failed_self_validation": 0
+  },
+  "warnings": [
+    "Re-derivation skipped: ConformanceLayer not importable. Derived fields (--DY, EPOCH) may not reflect injected errors."
+  ]
+}
